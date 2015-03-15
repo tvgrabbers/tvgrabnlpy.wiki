@@ -1,0 +1,19 @@
+###Bugfix voor verandering op tvgids.tv
+Sinds 1 maart 2015 geeft tvgids.tv de huidige datum iets anders weer, waardoor de fetch faalt. De laatste stabiele versie 2.0.4 is aangepast.
+De stabiele versie van 2.1 bevat de patch.
+
+###tv_grab_nl_py
+
+tv_grab_nl_py is een [XMLTV](http://xmltv.org)-compatibele grabber voor Nederlandse en Vlaamse televisie die [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [TeVeBlad.be](http://www.teveblad.be) en [RTL.nl](http://www.rtl.nl) als bron gebruikt.
+
+Prettige eigenschappen zijn:
+  * detailinformatie wordt gecached
+  * categorie-informatie wordt geconverteerd zodat de kleurcodering werkt in de EPG van MythTV
+  * instelbaar aantal dagen dat met detailinformatie wordt opgehaald
+  * links naar [[zenderlogo's|Logos]] worden automatisch toegevoegd
+
+###English Summary
+
+tv_grab_nl_py is an [XMLTV](http://xmltv.org)-compatible grabber for Dutch and Flemish television that uses [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [TeVeBlad.be](http://www.teveblad.be) and [RTL.nl](http://www.rtl.nl) as a source.
+
+
