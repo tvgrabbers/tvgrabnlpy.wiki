@@ -15,6 +15,11 @@ Prettige eigenschappen zijn:
   * instelbaar aantal dagen dat met detailinformatie wordt opgehaald
   * links naar [[zenderlogo's|Logos]] worden automatisch toegevoegd
 
+Sinds versie 2:
+  * meerdere bronnen
+  * meer kanalen
+  * meer configuratie mogelijkheden
+
 ###English Summary
 
 tv_grab_nl_py is an [XMLTV](http://xmltv.org)-compatible grabber for Dutch and Flemish television that uses [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [TeVeBlad.be](http://www.teveblad.be) and [RTL.nl](http://www.rtl.nl) as a source.
