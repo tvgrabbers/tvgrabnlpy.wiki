@@ -7,7 +7,7 @@ Enkele veelgestelde vragen en antwoorden
 Waarschijnlijk gebruikte je eerst tv_grab_nl? Gebruik de --compat flag of edit het script en zet compat = 1. Dit zorgt ervoor dat de xmltvid volgens tv_grab_nl standaard wordt doorgegeven.
 
 ###Wordt de functionaliteit minder als je --compat gebruikt?
-Nee, het enige verschil is de naamgeving van de kanalen. Standaard zijn dat de kanaalnummers (bijvoorbeeld 31 voor RTL5). In compatibiliteit mode (--compat) wordt dit gewijzigd in "34.tvgids.nl", omdat het oorspronkelijke tv_grab_nl dat ook zo deed. Als je eerste tv_grab_nl gebruikte en nu geen --compat gebruikt, zal je de kanalen in MythTV handmatig opnieuw installen.
+Nee, het enige verschil is de naamgeving van de kanalen. Standaard zijn dat de kanaalnummers (bijvoorbeeld 31 voor RTL5). In compatibiliteit mode (--compat) wordt dit gewijzigd in "31.tvgids.nl", omdat het oorspronkelijke tv_grab_nl dat ook zo deed. Als je eerste tv_grab_nl gebruikte en nu geen --compat gebruikt, zal je de kanalen in MythTV handmatig opnieuw installen.
 
 ###De logo's worden niet opgehaald.
 Het is niet tv_grab_nl_py die de logos ophaalt. Het script vermeld enkel in de gegenereerde xml file waar de logos te vinden zijn. Voor het downloaden van de logos word de commandline tool wget gebruikt. De wget tool verstuurt geen headers, en daar struikelt tvgids over.
