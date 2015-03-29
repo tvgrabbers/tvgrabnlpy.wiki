@@ -5,7 +5,7 @@ Met trots kondigen wij de nieuwe versie 2 release aan.
 
  [[Installatie instructies|Installatie]]
 
-[[Problemen en foutenmeldingen|issues]]
+ [Problemen en foutenmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)
 
  [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)
 
