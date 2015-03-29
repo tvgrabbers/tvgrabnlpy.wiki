@@ -41,15 +41,15 @@
 
   * Optioneel kun je cron gebruiken om dagelijks de informatie te verversen:
     * Save het volgende stukje in ~/bin/mythfilldatabasecron
-```
-#!/bin/bash
-export QTDIR=/usr/lib/qt3
-/usr/local/bin/mythfilldatabase
-```
-  * Edit de crontab: crontab -e en voeg een regel toe met:
-```
-24 05 * * * /home/paul/bin/mythfilldatabasecron
-```
+    ```
+    #!/bin/bash
+    export QTDIR=/usr/lib/qt3
+    /usr/local/bin/mythfilldatabase
+    ```
+    * Edit de crontab: crontab -e en voeg een regel toe met:
+    ```
+    24 05 * * * /home/paul/bin/mythfilldatabasecron
+    ```
 
   * Alternatief kun je het volgende script gebruiken. Als je dan quiet uitzet (--verbose, of quiet = False in het configuratiebestand)  en je cron hebt ingesteld om resultaat te mailen, krijg je het verslag per mail. Ook kun je zo verschillende configuraties gebruiken.
 ```
