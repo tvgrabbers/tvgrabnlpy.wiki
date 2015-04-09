@@ -1,5 +1,4 @@
-###We zijn onze wiki nog aan het omzetten
-Ga naar de [oude Wiki](https://code.google.com/p/tvgrabnlpy/w/list)
+###De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google.com/p/tvgrabnlpy/w/list) kijken
 
 ###Bugfix voor verandering op tvgids.tv
 Sinds 1 maart 2015 geeft tvgids.tv de huidige datum iets anders weer, waardoor de fetch faalt. De laatste stabiele versie 2.0.4 is aangepast.
