@@ -34,17 +34,17 @@ fast = False
 fast = True
 ```
 Nu worden van alle kanalen, behalve van sky-sports-1 de detail gegevens opgehaald.
-Wanneer je vervolgens tv_grab_nl.py met de -f of --[[fast|Over_de_configuratie#fast]] optie draait, worden alle kanalen zonder details opgehaald. Geef je daarentegen de -s of--slow optie mee, dan worden voor alle kanalen de details opgehaald. INCLUSIEF die van sky-sports-1.
+Wanneer je vervolgens tv_grab_nl.py met de -f of --[[fast|Over_de_configuratie#fast]] optie draait, worden alle kanalen zonder details opgehaald. Geef je daarentegen de -s of--[[slow|Over_de_configuratie#fast]]optie mee, dan worden voor alle kanalen de details opgehaald. INCLUSIEF die van sky-sports-1.
 
-Kort samengevat: Je gebruikt het configuratiebestand (of meerdere configuratiebestanden) om de standaard waarden aan jouw voorkeuren aan te passen. De commandline gebruik je voor ad-hoc instellingen, om het configuratiebestand aan te wijzen. `-C <bestand>` of `--config-file <bestand>` of voor de informatie opties bijvoorbeeld -h of --help.
+Kort samengevat: Je gebruikt het configuratiebestand (of meerdere configuratiebestanden) om de standaard waarden aan jouw voorkeuren aan te passen. De commandline gebruik je voor ad-hoc instellingen, om het configuratiebestand aan te wijzen. `-C <bestand>` of --[[config-file|Over_de_configuratie#config_file]] `<bestand>` of voor de informatie opties bijvoorbeeld -h of --[[help|Over_de_configuratie#help]].
 
 ##Het Configuratiebestand tv_grab_nl_py.conf
 Elke regel, die vooraf gegaan wordt door een `#` wordt genegeerd.  Verder heb je een aantal secties. Een sectie header staat tussen blokhaken `[...]`. Tot dat de eerste bekende sectie wordt gevonden, wordt alles genegeerd. Wanneer een onbekende sectie wordt gevonden, wordt opnieuw alles genegeerd. Wanneer je dus ergens een `[` neerzet, dan worden de volgende regels, totdat er een geldige sectieheader gevonden wordt, genegeerd. De sectiesheaders zijn:  
 
-*`[Configuration]`*  
+**`[Configuration]`**  
 Dit bevat de algemene instellingen en de standaard instellingen voor de kanalen. Deze laatste kun je verderop per kanaal wijzigen  
 
-*`[Channels]`*  
+**`[Channels]`**  
 (in versie 2.0 heette dit nog `[tvgids.nl Channels]`)
 Een typische regel ziet er als volgt uit:
 ```
@@ -76,7 +76,7 @@ Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7
   * De locatie en naam van het icoon op de boven genoemde sites. Wanneer je zelf een icoon wilt invoegen, dan moet je hier de complete url invullen.
 Je kunt een kanaal verwijderen door, of de regel te verwijderen, of een hekje (‘#’) ervoor te plaatsen. Het voordeel van het laatste is, dat bij een volgende scan eventuele aangepaste waarden worden meegenomen.
 
-*`[Channel <kanaal-ID>]`*  
+**`[Channel <kanaal-ID>]`**  
 Hier kun je per kanaal de opties instellen.  
 Het kanaal ID moet altijd het eerste niet blanco ID zijn. Anders wordt het niet herkend.  
 Deze secties moeten altijd na de voorgaande twee komen. De actieve kanalen en de standaard instellingen moeten bekend zijn!  
