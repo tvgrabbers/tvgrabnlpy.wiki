@@ -1,3 +1,10 @@
+[[Home|Home]]  
+[[Over de Installatie|Installatie]]  
+[[Over de configuratie|Over_de_configuratie]]  
+[[Een aantal handige Links|Links]]  
+[[Vaker gestelde vragen en antwoorden|FAQ]]  
+[[Versie 2|Versie_2]]  
+[[De beschikbare Logos|Logos]]  
 
 #Over de configuratie
 In de oude grabber was de configuratie simpel. Je haalde de eerste keer de kanalen binnen, haalde de ongewenste kanalen uit het configuratie bestand en dat was het grotendeels. Daarnaast kon je met commandline opties een paar dingen sturen.
