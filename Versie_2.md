@@ -1,8 +1,3 @@
-
-#Introductie
-
-Met trots kondigen wij de nieuwe versie 2 release aan.
-
  [[Home|Home]]  
  [[Over de Installatie|Installatie]]  
  [[Over de configuratie|Over_de_configuratie]]  
@@ -13,6 +8,10 @@ Met trots kondigen wij de nieuwe versie 2 release aan.
  [Problemen en foutmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
  [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
  [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
+
+#Introductie
+
+Met trots kondigen wij de nieuwe versie 2 release aan.
 
 #Details
 
