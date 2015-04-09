@@ -7,6 +7,9 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 [[Vaker gestelde vragen en antwoorden|FAQ]]  
 [[Versie 2|Versie_2]]  
 [[De beschikbare Logos|Logos]]  
+[Problemen en foutmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
+[Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
+[Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###Bugfix voor verandering op tvgids.tv
 Sinds 1 maart 2015 geeft tvgids.tv de huidige datum iets anders weer, waardoor de fetch faalt. De laatste stabiele versie 2.0.4 is aangepast.
