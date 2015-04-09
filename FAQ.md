@@ -4,10 +4,10 @@
 Enkele veelgestelde vragen en antwoorden
 
 ###Er komt geen data binnen via mythfilldatabase, en hij download wel alles.
-Waarschijnlijk gebruikte je eerst tv_grab_nl? Gebruik de --compat flag of edit het script en zet compat = 1. Dit zorgt ervoor dat de xmltvid volgens tv_grab_nl standaard wordt doorgegeven.
+Waarschijnlijk gebruikte je eerst tv_grab_nl? Gebruik de --[[compat|Over_de_configuratie#compat]] flag of edit het script en zet [[compat|Over_de_configuratie#compat]] = 1. Dit zorgt ervoor dat de xmltvid volgens tv_grab_nl standaard wordt doorgegeven.
 
-###Wordt de functionaliteit minder als je --compat gebruikt?
-Nee, het enige verschil is de naamgeving van de kanalen. Standaard zijn dat de kanaalnummers (bijvoorbeeld 31 voor RTL5). In compatibiliteit mode (--compat) wordt dit gewijzigd in "31.tvgids.nl", omdat het oorspronkelijke tv_grab_nl dat ook zo deed. Als je eerste tv_grab_nl gebruikte en nu geen --compat gebruikt, zal je de kanalen in MythTV handmatig opnieuw installen.
+###Wordt de functionaliteit minder als je --[[compat|Over_de_configuratie#compat]] gebruikt?
+Nee, het enige verschil is de naamgeving van de kanalen. Standaard zijn dat de kanaalnummers (bijvoorbeeld 31 voor RTL5). In compatibiliteit mode (--[[compat|Over_de_configuratie#compat]]) wordt dit gewijzigd in "31.tvgids.nl", omdat het oorspronkelijke tv_grab_nl dat ook zo deed. Als je eerste tv_grab_nl gebruikte en nu geen --compat gebruikt, zal je de kanalen in MythTV handmatig opnieuw installen.
 
 ###De logo's worden niet opgehaald.
 Het is niet tv_grab_nl_py die de logos ophaalt. Het script vermeld enkel in de gegenereerde xml file waar de logos te vinden zijn. Voor het downloaden van de logos word de commandline tool wget gebruikt. De wget tool verstuurt geen headers, en daar struikelt tvgids over.
@@ -29,18 +29,18 @@ Het blijkt dat de XMLTV package het script /usr/bin/tv_grab_nl bevat. Dit is een
 TVGids.nl wordt om 4:00 's nachts ververst. Zorg dat je je grabber na die tijd laat draaien. Eventueel kan je hem twee keer per dag laten draaien: 's nachts en 's middags (tvgids.nl past in de loop van de dag de programmagids aan als het nodig is.). Met versie 2 wordt er van de andere bronnen voor meer dagen opgehaald. Deze verversen hun informatie deels iets later in de nacht. Tussen 12 uur 's nachts en ca. 5 kun je meldingen langs zien komen dat de datum niet klopt!
 
 ###Hoe lang duurt een volledige run typisch? Hij is nu al een uur bezig. Is dat normaal?
-Ja. Het ophalen van de globale gids kost ongeveer 2 seconde per kanaal per dag (met name door een vertraging van 1 a 2 seconde on tvgids.nl niet te veel te belasten), dus bij 30 kanalen voor 4 dagen (vandaag en 3 dagen vooruit) ben je 4 minuten verder. Voor de `--fast` optie ben je daarmee klaar. Normaal gesproken wil je ook nog de detailgegevens per programma ophalen. Een kanaal zend typisch tussen 30 en 40 programma's per dag uit, dus met een kleine 2 seconden per stuk kost dat ook ongeveer een minuut per kanaal per dag. Bij een volledige run (zonder caching) ben je dan met 30 televisiekanalen over 4 dagen dus 30*4 = 120 minuten verder. Als je caching aan hebt staan zijn 3 van die 4 dagen over het algemeen gecached, en kost dat dus nog maar een half uur.
+Ja. Het ophalen van de globale gids kost ongeveer 2 seconde per kanaal per dag (met name door een vertraging van 1 a 2 seconde on tvgids.nl niet te veel te belasten), dus bij 30 kanalen voor 4 dagen (vandaag en 3 dagen vooruit) ben je 4 minuten verder. Voor de --[[fast|Over_de_configuratie#fast]] optie ben je daarmee klaar. Normaal gesproken wil je ook nog de detailgegevens per programma ophalen. Een kanaal zend typisch tussen 30 en 40 programma's per dag uit, dus met een kleine 2 seconden per stuk kost dat ook ongeveer een minuut per kanaal per dag. Bij een volledige run (zonder caching) ben je dan met 30 televisiekanalen over 4 dagen dus 30*4 = 120 minuten verder. Als je caching aan hebt staan zijn 3 van die 4 dagen over het algemeen gecached, en kost dat dus nog maar een half uur.
 
 ###Binnenhalen van de TV-gids kost erg veel tijd, kan dat niet sneller?
 Ja, dat is wel mogelijk, maar dan moet je de manier waarop het script wordt aangeroepen een klein beetje aanpassen. tv_grab_nl_py is in staat om gebruik te maken van een cache-file, zodat de onveranderde programma informatie niet opnieuw hoeft te worden gehaald. De cache-file moet wel telkens dezelfde file zijn. Een voorbeeld van de volledige aanroep voor 3 dagen met cache-file is:  
 `tv_grab_nl.py --days 3 --cache tvgids.cache`
 
 ###Zelfs met cache is TV-gids erg traag, kan het nog sneller?
-Ja, je kan de `--fast` optie gebruiken. Dan worden alleen de basisgegevens van de programma's ingelezen, maar niet de details.
+Ja, je kan de --[[fast|Over_de_configuratie#fast]] optie gebruiken. Dan worden alleen de basisgegevens van de programma's ingelezen, maar niet de details.
 Ook kan je nog de vertraging die is ingebakken in het programma aanpassen: `nice_time = [0, 1]`, maar als je daarna geblokkeerd wordt door tvgids, kom dan niet bij ons aankloppen dat het niet werkt. Het beste is om te zorgen dat elke nacht rustig alle gegevens ophaalt. Op dat moment heeft tvgids het rustig, en dan liggen de gegevens 's ochtends voor je klaar.
 
 ###Hoe zorg ik dat het programma elke nacht de gegevens ophaalt?
-Zie de [Installatie_versie2](https://code.google.com/p/tvgrabnlpy/wiki/Installatie_versie2) pagina of de scripts voor [MythTV](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/mythtv/update_epg.sh) en [EyeTV](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/eyetv/update_eyetv_guide.sh) [met Launchagent](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/eyetv/update_eyetv_guide.plist)die met de code meegeleverd worden.
+Zie de [[Installatie|Installatie_versie2]] pagina of de scripts voor [MythTV](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/mythtv/update_epg.sh) en [EyeTV](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/eyetv/update_eyetv_guide.sh) [met Launchagent](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/eyetv/update_eyetv_guide.plist)die met de code meegeleverd worden.
 
 ###Waarom zetten jullie de gegevens van alle zenders niet gewoon online? Dan wordt tvgids.nl niet zo belast.
 Dat mag helaas niet, vanwege een juridisch ronduit ingewikkelde situatie in Nederland met betrekking tot de programmagegevens. Je mag als gebruiker deze gegevens zonder problemen van een website afhalen, mits het maar geen overlast geeft (vandaar dat we willen zorgen dat het script een site niet overbelast en aanraden 's nachts de gegevens op te halen), maar je mag deze gegevens niet zelf publiceren of openbaar maken. Wij mogen dat dus ook niet. Gek genoeg vallen de programmagegevens niet onder auteursrecht of het databankenrecht, maar zijn apart beschermd in (artikel 59 van) de Mediawet.
@@ -89,7 +89,7 @@ Deze foutmelding is afkomstig van mythfilldatabase, en is erg verwarrend omdat d
   * Let op de naam van het programma: `tv_grab_nl_py` of `tv_grab_nl.py`
   * Zorg dat de "executable" bit van het programma aan staat. Deze kan je aanzetten met `chmod 755 tv_grab_nl.py`
 Alternatief kun je het proces in tweeën splitsen. Eerst haal je de gegeven op naar een bestand en dan importeer je dat bestand met:
-`mythfilldatabase --syslog local5 --file --xmlfile /tmp/xml_output --sourceid 1`Zie ook [Installatie_versie2](https://code.google.com/p/tvgrabnlpy/wiki/Installatie_versie2)
+`mythfilldatabase --syslog local5 --file --xmlfile /tmp/xml_output --sourceid 1`Zie ook [[Installatie|Installatie_versie2]]
 
 ###Welke versie moet ik downloaden? De stabiele of development versie?
 Het verschil zit hem er in dat de "stabiele" versie wat meer zal achterlopen, maar (hopelijk) geen dingen stuk maakt. Je zal soms alleen een paar weken geduld moeten hebben als tvgids.nl haar website aanpast. Bij de development versie zal je wel sneller nieuwe features krijgen, maar heb je kans dat je zelf dingen moet oplossen, zoals de cache file weggooien, of de configuratie aanpassen. Het is sterk aan te raden alleen development versies te gebruiken als je geabonneerd bent op de [mailing lijst](https://groups.google.com/forum/#!forum/tvgrabnlpy).
