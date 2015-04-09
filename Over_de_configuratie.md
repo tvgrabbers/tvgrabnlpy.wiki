@@ -14,7 +14,7 @@ De eerste vraag kun je beantwoorden door in je log bestand te kijken. Daarin wor
 De volgorde is:
   * De programma defaults
   * De algemene instellingen in het configuratie bestand. De `[Configuration]` sectie. Deze moet altijd bovenaan onder de twee header regels staan
-  * De kanaal instellingen in het configuratie bestand. Om te beginnen de `[Channels]` sectie, die direct onder de `[Configuration]` sectie maar boven alle andere moet volgen. En vervolgens de secties per kanaal: `[Channel 1]` of `[Channel rtl-telekids]` voor kannalen die geen numeriek ID van tvgids.nl hebben.  
+  * De kanaal instellingen in het configuratie bestand. Om te beginnen de `[Channels]` sectie, die direct onder de `[Configuration]` sectie maar boven alle andere moet volgen. En vervolgens de secties per kanaal: `[Channel 1]` of `[Channel rtl-telekids]` voor kanalen die geen numeriek ID van tvgids.nl hebben.  
   Secties voor niet bekende of gedeactiveerde kanalen worden genegeerd, evenals onbekende secties. Alles onder zo’n  onbekende sectie header wordt behandeld alsof je er een ‘#’ voor gezet hebt. Totdat er opnieuw een bekende header gevonden wordt.
   De eerste twee regels van het configuratie bestand:
 ```
@@ -34,7 +34,7 @@ fast = False
 fast = True
 ```
 Nu worden van alle kanalen, behalve van sky-sports-1 de detail gegevens opgehaald.
-Wanneer je vervolgens tv_grab_nl.py met de -f of --fast optie draait, worden alle kanalen zonder details opgehaald. Geef je daarentegen de -s of--slow optie mee, dan worden voor alle kanalen de details opgehaald. INCLUSIEF die van sky-sports-1.
+Wanneer je vervolgens tv_grab_nl.py met de -f of --[[fast|Over_de_configuratie#fast]] optie draait, worden alle kanalen zonder details opgehaald. Geef je daarentegen de -s of--slow optie mee, dan worden voor alle kanalen de details opgehaald. INCLUSIEF die van sky-sports-1.
 
 Kort samengevat: Je gebruikt het configuratiebestand (of meerdere configuratiebestanden) om de standaard waarden aan jouw voorkeuren aan te passen. De commandline gebruik je voor ad-hoc instellingen, om het configuratiebestand aan te wijzen. `-C <bestand>` of `--config-file <bestand>` of voor de informatie opties bijvoorbeeld -h of --help.
 
