@@ -18,7 +18,7 @@ Prettige eigenschappen zijn:
 Sinds versie 2:
   * meerdere bronnen
   * meer kanalen
-  * meer configuratie mogelijkheden
+  * meer [[configuratie mogelijkheden|Over_de_configuratie]]
   * tot 14 dagen programma informatie!
   * deels seizoen/episode informatie
 
