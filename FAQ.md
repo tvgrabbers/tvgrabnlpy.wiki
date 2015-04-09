@@ -1,3 +1,10 @@
+[[Home|Home]]  
+[[Over de Installatie|Installatie]]  
+[[Over de configuratie|Over_de_configuratie]]  
+[[Een aantal handige Links|Links]]  
+[[Vaker gestelde vragen en antwoorden|FAQ]]  
+[[Versie 2|Versie_2]]  
+[[De beschikbare Logos|Logos]]  
 
 ## Veel Voorkomende Problemen
 <wiki:toc max_depth="3" />
