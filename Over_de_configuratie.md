@@ -5,6 +5,9 @@
 [[Vaker gestelde vragen en antwoorden|FAQ]]  
 [[Versie 2|Versie_2]]  
 [[De beschikbare Logos|Logos]]  
+[Problemen en foutmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
+[Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
+[Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 #Over de configuratie
 In de oude grabber was de configuratie simpel. Je haalde de eerste keer de kanalen binnen, haalde de ongewenste kanalen uit het configuratie bestand en dat was het grotendeels. Daarnaast kon je met commandline opties een paar dingen sturen.
