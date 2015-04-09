@@ -40,7 +40,7 @@ Ja, je kan de --[[fast|Over_de_configuratie#fast]] optie gebruiken. Dan worden a
 Ook kan je nog de vertraging die is ingebakken in het programma aanpassen: `nice_time = [0, 1]`, maar als je daarna geblokkeerd wordt door tvgids, kom dan niet bij ons aankloppen dat het niet werkt. Het beste is om te zorgen dat elke nacht rustig alle gegevens ophaalt. Op dat moment heeft tvgids het rustig, en dan liggen de gegevens 's ochtends voor je klaar.
 
 ###Hoe zorg ik dat het programma elke nacht de gegevens ophaalt?
-Zie de [[Installatie|Installatie_versie2]] pagina of de scripts voor [MythTV](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/mythtv/update_epg.sh) en [EyeTV](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/eyetv/update_eyetv_guide.sh) [met Launchagent](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/eyetv/update_eyetv_guide.plist)die met de code meegeleverd worden.
+Zie de [[Installatie|Installatie]] pagina of de scripts voor [MythTV](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/mythtv/update_epg.sh) en [EyeTV](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/eyetv/update_eyetv_guide.sh) [met Launchagent](https://github.com/tvgrabbers/tvgrabnlpy/blob/master/eyetv/update_eyetv_guide.plist)die met de code meegeleverd worden.
 
 ###Waarom zetten jullie de gegevens van alle zenders niet gewoon online? Dan wordt tvgids.nl niet zo belast.
 Dat mag helaas niet, vanwege een juridisch ronduit ingewikkelde situatie in Nederland met betrekking tot de programmagegevens. Je mag als gebruiker deze gegevens zonder problemen van een website afhalen, mits het maar geen overlast geeft (vandaar dat we willen zorgen dat het script een site niet overbelast en aanraden 's nachts de gegevens op te halen), maar je mag deze gegevens niet zelf publiceren of openbaar maken. Wij mogen dat dus ook niet. Gek genoeg vallen de programmagegevens niet onder auteursrecht of het databankenrecht, maar zijn apart beschermd in (artikel 59 van) de Mediawet.
@@ -89,7 +89,7 @@ Deze foutmelding is afkomstig van mythfilldatabase, en is erg verwarrend omdat d
   * Let op de naam van het programma: `tv_grab_nl_py` of `tv_grab_nl.py`
   * Zorg dat de "executable" bit van het programma aan staat. Deze kan je aanzetten met `chmod 755 tv_grab_nl.py`
 Alternatief kun je het proces in tweeën splitsen. Eerst haal je de gegeven op naar een bestand en dan importeer je dat bestand met:
-`mythfilldatabase --syslog local5 --file --xmlfile /tmp/xml_output --sourceid 1`Zie ook [[Installatie|Installatie_versie2]]
+`mythfilldatabase --syslog local5 --file --xmlfile /tmp/xml_output --sourceid 1`Zie ook [[Installatie|Installatie]]
 
 ###Welke versie moet ik downloaden? De stabiele of development versie?
 Het verschil zit hem er in dat de "stabiele" versie wat meer zal achterlopen, maar (hopelijk) geen dingen stuk maakt. Je zal soms alleen een paar weken geduld moeten hebben als tvgids.nl haar website aanpast. Bij de development versie zal je wel sneller nieuwe features krijgen, maar heb je kans dat je zelf dingen moet oplossen, zoals de cache file weggooien, of de configuratie aanpassen. Het is sterk aan te raden alleen development versies te gebruiken als je geabonneerd bent op de [mailing lijst](https://groups.google.com/forum/#!forum/tvgrabnlpy).
