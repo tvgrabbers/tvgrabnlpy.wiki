@@ -3,13 +3,16 @@
 
 Met trots kondigen wij de nieuwe versie 2 release aan.
 
- [[Installatie instructies|Installatie]]
-
- [Problemen en foutmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)
-
- [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)
-
- [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)
+ [[Home|Home]]  
+ [[Over de Installatie|Installatie]]  
+ [[Over de configuratie|Over_de_configuratie]]  
+ [[Een aantal handige Links|Links]]  
+ [[Vaker gestelde vragen en antwoorden|FAQ]]  
+ [[Versie 2|Versie_2]]  
+ [[De beschikbare Logos|Logos]]  
+ [Problemen en foutmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
+ [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
+ [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 #Details
 
