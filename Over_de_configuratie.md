@@ -450,7 +450,7 @@ flikken gent = Flikken
 cagney & lacey = Cagney and Lacey
 george gently = Inspector George Gently
 vpro tegenlicht = Tegenlicht
-``
+```
 
 ###De `[teveblad.be genres]` sectie
 TeVeBlad.be heeft vergelijkbaar aan tvgids.nl een vaste groep genres, die goed overlapt, maar deels iets andere namen gebruikt. Dit is de vertaal lijst van deze genres, waarbij eventueel een tvgids.nl subgenre achter de dubbele punt bijgevoegd kan worden.
