@@ -307,7 +307,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden:  (integer) 0-14  
  Default: 14  
 
- Het aantal dagen om op te halen. Dit begint te tellen bij de offset. Offset=1, days=1 betekent dus alleen van morgen. De eerste 4 dagen komen van tvgids.nl, de rest van tvgids.tv. Uiteraard mits het kanaal daar bekend is. Wanneer het alleen op tvgids.tv bekend is worden daar alle dagen opgehaald. Zie ook de append_tvgidstv optie bij de kanaal instellingen.
+ Het aantal dagen om op te halen. Dit begint te tellen bij de offset. Offset=1, days=1 betekent dus alleen van morgen. De eerste 4 dagen komen van tvgids.nl, de rest van tvgids.tv. Uiteraard mits het kanaal daar bekend is. Wanneer het alleen op tvgids.tv bekend is worden daar alle dagen opgehaald. Zie ook de [[append_tvgidstv|Over_de_configuratie#append_tvgidstv]] optie bij de kanaal instellingen.
 
 ###slowdays
  Locatie: Commandline. Algemeen, Kanaal  
