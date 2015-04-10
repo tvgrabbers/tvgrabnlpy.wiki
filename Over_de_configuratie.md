@@ -408,18 +408,106 @@ Sorry voor de spelfout, maar die zag ik pas na de commit.
 Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit de beschrijving op tvgids.nl. Wanneer je voor een kanaal de voorkeur geeft aan een bepaalde bron, dan stel je dat hiermee in. Wanneer deze niet leeg is, dan wordt deze gebruikt. Anders wordt de langst beschikbare gebruikt.
 
 ##tv_grab_nl_py.set
-Volgt binnenkort
+
+Dit bestand bevat allerlei vertaal tabellen. Enerzijds om de verschillende bronnen in overeenstemming te brengen en anderzijds naar de Engelse namen die in MythTV gebruikt worden. Wanneer je tv_grab_nl_py tezamen met een ander programma gebruikt, dan kun je dat hier ook aanpassen. Wanneer je structurele verschillen tegenkomt voor deze andere programma's, dan kun je ons ook een aangepast bestand met toelichting geven. We voegen dat dan bij als alternatief.
+Bij elke grab wordt dit bestand ingelezen en aan het eind weer met mogelijke wijzigingen weggeschreven.
+
 ###De `[role translation]` sectie
+Dit zijn de vertalingen van de door met name tvgids.nl gebruikte roltitels. Links de door de websites gebruikte namen en rechts de in de output gebruikte namen. Deze tabel wordt niet automatisch aangevuld met nieuwe roltitels. Wanneer ik ze tegenkom, dan voeg ik ze toe aan de default. Hier onder de standaardwaarden.
+```
+acteurs = actor
+commentaar = commentator
+componist = composer
+presentatie = presenter
+regie = director
+regisseur = director
+scenario = writer
+scenario schrijver = writer
+```
 
 ###De `[no title split list]` sectie
+Toen we nog alleen tvgids.nl als bron hadden, hadden we geen subtitels/episodetitels. Deze werden nog al eens door een dubbele put gescheiden achter de titel gevoegd. Wanneer het geen film is en er geen subtitel bekend is, wordt daarom gekeken of de titel misschien op deze dubbele punt gesplitst kan worden.  
+Dit gebeurt ook vaak bij spin-off series, waar het een onderdeel van de titel is en die wil je dus niet gesplitst hebben. Een aantal bekende zijn:
+```
+csi: miami
+csi: new york
+law & order: special victims unit
+ncis: los angeles
+ncis: new orleans
+```
+Je kunt deze lijst zelf aanvullen.
 
 ###De `[remove group name list]` sectie
+Sommige zenders/omroepen hebben thema uitzendingen. De titel van deze uitzendingen bestaat dan uit deze thematitel een dubbele punt en de echte naam. Een voorbeeld is `KRO detectives`, maar je hebt ook regelmatig thema reeksen van speelfilms, zoals bijvoorbeeld onlangs `Première`. Een voordeel is dat je voor opnameregels de thematitel kunt kiezen, mits de titel door titel split gesplitst is. De echte titel is dan de subtitel. Een nadeel is dat er geen automatische herkenning mogelijk is voor metadata. Ook wordt de titel niet gesplitst als er nu via TeVeBlad.be of RTL.nl wel een subtitel is. En als derde voegen niet alle bronnen die thematitel in, waardoor het samenvoegen van de verschillende bronnen lastig is. (al proberen we hier wel naar te kijken). Dit is een lijst van thematitels, die standaard van elke titel verwijderd worden. Je kunt deze zelf bewerken/aanvullen.
 
 ###De `[rename title list]` sectie
+Het gebeurt nogal eens dat er meerdere serietitels circuleren of dat een zender/omroep/bron z'n eigen interpretatie van een titel gebruikt. Dit maakt het samenvoegen van de bronnen lastig, maar ook het opstellen van opname regels. Een aantal voorbeelden. De rechter titel is de titel die in de output gebruikt wordt in de opmaak zoals jij aangeeft. De linker titel wordt automatisch naar kleine letters omgezet. Je kunt naar behoefte bewerken/aanvullen.
+```
+inspector banks = DCI Banks
+navy ncis = NCIS
+commissaris witse = Witse
+flikken gent = Flikken
+cagney & lacey = Cagney and Lacey
+george gently = Inspector George Gently
+vpro tegenlicht = Tegenlicht
+``
 
 ###De `[teveblad.be genres]` sectie
+TeVeBlad.be heeft vergelijkbaar aan tvgids.nl een vaste groep genres, die goed overlapt, maar deels iets andere namen gebruikt. Dit is de vertaal lijst van deze genres, waarbij eventueel een tvgids.nl subgenre achter de dubbele punt bijgevoegd kan worden.
+```
+amusement = amusement: 
+andere = overige: 
+documentaire = informatief: documentaire
+film = film: 
+kinderen = jeugd: 
+kunst & cultuur = kunst en cultuur: 
+magazine = magazine: 
+muziek = muziek: 
+nieuws = nieuws/actualiteiten: 
+reality = informatief: realityprogramma
+serie = serie/soap: 
+sport = sport: 
+```
 
 ###De `[tvgids.tv genres]` sectie
+De tvgids.tv genres zijn veel chaotischer en lijken, gezien de regelmatig voorkomende typefouten, ad-hoc gebruikt te worden. Ook lijkt de editor van Discovery Channel bedacht te hebben, dat dit veld zeer geschikt is voor een subtitel of korte beschrijving. Sinds kort lijkt de TLC editor dit ook op te pakken. We behandelen deze dus als subgenres.  
+We proberen deze subgenres op sleutelwoorden te matchen aan de tvgids.nl genres, waarbij we dit als subgenre behouden. Ook is er een korte lijst in het programma van matches. Dit zijn vooral veel sporten. Wanneer er geen match gevonden wordt, dan wordt het genre op `Overige` gezet. Alle nieuwe matches worden aan deze lijst toegevoegd en kun je eventueel bewerken. Regelmatig update ik deze lijst. Op dit moment is dit die startlijst:
+```
+euromillions = Amusement
+erotisch magazine = Amusement
+reality-reeks = Amusement
+keno = Amusement
+loterij = Amusement
+spektakel = Amusement
+informatief programma = Informatief
+reportage = Informatief
+biografie = Informatief
+schooltelevisie = Informatief
+peuterprogramma = Jeugd
+kleuterprogramma = Jeugd
+tekenfilm = Jeugd
+animatiereeks = Jeugd
+theatershow = Kunst en Cultuur
+concert = Muziek
+musical = Muziek
+weerbericht = Nieuws/Actualiteiten
+verkeersinfo = Nieuws/Actualiteiten
+actualiteitenmagazine = Nieuws/Actualiteiten
+actuele reportage = Nieuws/Actualiteiten
+praatprogramma over de actualiteit = Nieuws/Actualiteiten
+voetbal = Sport
+darts = Sport
+golf = Sport
+wielrennen op de weg = Sport
+baanwielrennen = Sport
+tennis = Sport
+veldrijden = Sport
+volleybal = Sport
+motorcross = Sport
+religieuze uitzending = Religieus
+docusoap = Informatief
+sitcom = Serie/Soap
+```
 
 ###De `[genre conversion table]` sectie
 
