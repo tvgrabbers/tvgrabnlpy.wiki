@@ -77,7 +77,7 @@ Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7
   * Het ID op tvgids.tv. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
   * Het ID op rtl.nl. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
   * Het ID op teveblad.be. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
-  * De icoon bron:
+  * [[De icoon bron|Logos]]:
     * 0: 'http://graphics.tudelft.nl/~paul/logos/gif/64x64/' Mooie 64x64 iconen in gif format.
     * 1: 'http://static.tvgids.nl/gfx/zenders/' Mini iconen ook in gif format
     * 2: 'http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/' mooie 64x64 iconen, die op teveblad.be gebruikt worden. In jpg format
@@ -274,7 +274,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden: Boolean  
  Default: True
 
- Voeg, voor zover bekend, de url naar een kanaal icoon toe aan de xml output. Zie eerder bij de beschrijving van de [Channels] sectie.
+ Voeg, voor zover bekend, de url naar een kanaal icoon toe aan de xml output. Zie eerder bij de beschrijving van de [Channels] sectie. [[Dit|Logos]] zijn de logo's.
  
 ###use_utc
  Locatie: Commandline. Algemeen  
