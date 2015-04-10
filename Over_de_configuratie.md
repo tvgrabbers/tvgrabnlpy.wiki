@@ -401,7 +401,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 ###prefered_description
  Locatie: Kanaal  
  Waarden: (integer) -1-3  
- Default: het eerste niet blanko ID in de volgorde:3, 0, 1, 2 en voor de kanalen in groep 2 en 8: 2, 0, 1
+ Default: De langste beschrijving die is aangetroffen
  Vanaf versie 2.1.5  
  
 Sorry voor de spelfout, maar die zag ik pas na de commit.  
