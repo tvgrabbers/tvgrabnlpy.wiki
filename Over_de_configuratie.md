@@ -24,7 +24,7 @@ De eerste vraag kun je beantwoorden door in je log bestand te kijken. Daarin wor
 De volgorde is:
   * De programma defaults
   * De algemene instellingen in het configuratie bestand. De `[Configuration]` sectie. Deze moet altijd bovenaan onder de twee header regels staan
-  * De kanaal instellingen in het configuratie bestand. Om te beginnen de `[Channels]` sectie, die direct onder de `[Configuration]` sectie maar boven alle andere moet volgen. En vervolgens de secties per kanaal: `[Channel 1]` of `[Channel rtl-telekids]` voor kanalen die geen numeriek ID van tvgids.nl hebben.  
+  * De kanaal instellingen in het configuratie bestand. Om te beginnen de `[Channels]` sectie, die direct onder de `[Configuration]` sectie maar boven alle andere moet volgen. En vervolgens de secties per kanaal: `[Channel 1]` of `[Channel RTL-telekids]` voor kanalen die geen numeriek ID van TVgids.nl hebben.  
   Secties voor niet bekende of gedeactiveerde kanalen worden genegeerd, evenals onbekende secties. Alles onder zo’n  onbekende sectie header wordt behandeld alsof je er een ‘#’ voor gezet hebt. Totdat er opnieuw een bekende header gevonden wordt.
   De eerste twee regels van het configuratie bestand:
 ```
@@ -55,7 +55,7 @@ Elke regel, die vooraf gegaan wordt door een `#` wordt genegeerd.  Verder heb je
 Dit bevat de algemene instellingen en de standaard instellingen voor de kanalen. Deze laatste kun je verderop per kanaal wijzigen  
 
 **`[Channels]`**  
-(in versie 2.0 heette dit nog `[tvgids.nl Channels]`)
+(in versie 2.0 heette dit nog `[TVgids.nl Channels]`)
 Een typische regel ziet er als volgt uit:
 ```
 NPO 2;1;2;nederland-2;;npo-2;2;1165803/npo-2.jpg
@@ -73,15 +73,15 @@ Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7
     * 8 'Vlaams Overig',
     * 9 'Internationaal',
     * 10 'Overig'
-  * Het ID op tvgids.nl. Om dit kanaal niet van deze bron op te halen, verwijder je het ID. Wanneer dit het eerste ID was, moet je ook de bijbehorende sectie naam met kanaal instellingen aanpassen naar het eerste niet blanco ID in deze lijst.
-  * Het ID op tvgids.tv. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
-  * Het ID op rtl.nl. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
-  * Het ID op teveblad.be. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
+  * Het ID op TVgids.nl. Om dit kanaal niet van deze bron op te halen, verwijder je het ID. Wanneer dit het eerste ID was, moet je ook de bijbehorende sectie naam met kanaal instellingen aanpassen naar het eerste niet blanco ID in deze lijst.
+  * Het ID op TVgids.tv. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
+  * Het ID op RTL.nl. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
+  * Het ID op TeVeblad.be. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
   * [[De icoon bron|Logos]]:
     * 0: 'http://graphics.tudelft.nl/~paul/logos/gif/64x64/' Mooie 64x64 iconen in gif format.
-    * 1: 'http://static.tvgids.nl/gfx/zenders/' Mini iconen ook in gif format
-    * 2: 'http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/' mooie 64x64 iconen, die op teveblad.be gebruikt worden. In jpg format
-    * 3: 'http://staticfiles.rtl.nl/styles/img/logos/' Grote iconen van de RTL site in png format
+    * 1: 'http://static.TVgids.nl/gfx/zenders/' Mini iconen ook in gif format
+    * 2: 'http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/' mooie 64x64 iconen, die op TeVeblad.be gebruikt worden. In jpg format
+    * 3: 'http://staticfiles.RTL.nl/styles/img/logos/' Grote iconen van de RTL site in png format
     * 99: Een door jou zelf geleverd icoon.
   * De locatie en naam van het icoon op de boven genoemde sites. Wanneer je zelf een icoon wilt invoegen, dan moet je hier de complete url invullen.
 Je kunt een kanaal verwijderen door, of de regel te verwijderen, of een hekje (‘#’) ervoor te plaatsen. Het voordeel van het laatste is, dat bij een volgende scan eventuele aangepaste waarden worden meegenomen.
@@ -256,9 +256,9 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Default: 1000
  Vanaf versie 2.1
 
- De details die opgehaald worden, worden in een cache bestand ~/.xmltv/program_cache bewaard. Voor elke detail fetch, wordt hier gekeken of de gegevens al bekend zijn . Aan het begin van elke run worden de gegevens van voor vandaag verwijderd. Tussendoor wordt de cache opgeslagen. Dit gebeurt op de achtergrond terwijl het ophalen van de gegevens gewoon door gaat, maar duurt wel even. Elke fetch duurt ongeveer een seconde. Dit om de bron niet te overbelasten. Een waarde van 1000 betekent dus ongeveer elke 500 seconden = ruim 8 minuten ( 500 van tvgids.nl en 500 van tvgids.tv). Wanneer je de samenvattingen (4) in het log aan hebt staan, wordt regelmatig de lengte van de wachtrij weergegeven.
+ De details die opgehaald worden, worden in een cache bestand ~/.xmltv/program_cache bewaard. Voor elke detail fetch, wordt hier gekeken of de gegevens al bekend zijn . Aan het begin van elke run worden de gegevens van voor vandaag verwijderd. Tussendoor wordt de cache opgeslagen. Dit gebeurt op de achtergrond terwijl het ophalen van de gegevens gewoon door gaat, maar duurt wel even. Elke fetch duurt ongeveer een seconde. Dit om de bron niet te overbelasten. Een waarde van 1000 betekent dus ongeveer elke 500 seconden = ruim 8 minuten ( 500 van TVgids.nl en 500 van TVgids.tv). Wanneer je de samenvattingen (4) in het log aan hebt staan, wordt regelmatig de lengte van de wachtrij weergegeven.
 
- Om precies te zijn is dit iets ingewikkelder. Details kunnen van tvgids.nl en van tvgids.tv  gehaald worden. De gegevens van tvgids.nl zijn veel completer, maar zijn er maar voor vier dagen en voor minder kanalen. Wanneer er dus een tvgids.nl pagina bekend is, dan heeft dit altijd de voorkeur. Dus zelfs wanneer er al eerder van tvgids.tv een detail pagina is opgehaald en in de cache zit, dan wordt een tvgids.nl pagina toch opgehaald! Wanneer een tvgids.nl detail fetch faalt( meestal omdat hij niet bestaat, de ‘Internal Server Error’ fouten), dan wordt opnieuw in de cache gekeken en wordt eventueel alsnog een tvgids.tv pagina opgehaald.
+ Om precies te zijn is dit iets ingewikkelder. Details kunnen van TVgids.nl en van TVgids.tv  gehaald worden. De gegevens van TVgids.nl zijn veel completer, maar zijn er maar voor vier dagen en voor minder kanalen. Wanneer er dus een TVgids.nl pagina bekend is, dan heeft dit altijd de voorkeur. Dus zelfs wanneer er al eerder van TVgids.tv een detail pagina is opgehaald en in de cache zit, dan wordt een TVgids.nl pagina toch opgehaald! Wanneer een TVgids.nl detail fetch faalt( meestal omdat hij niet bestaat, de ‘Internal Server Error’ fouten), dan wordt opnieuw in de cache gekeken en wordt eventueel alsnog een TVgids.tv pagina opgehaald.
  
 ###compat
  Locatie: Commandline. Algemeen, Kanaal  
@@ -266,7 +266,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden: Boolean  
  Default: False
 
- Voeg in de xml output '.tvgids.nl'  toe aan het kanaal ID. Dit is hoe tv_grab_nl het deed en is voor compatibiliteit hiermee. Normaal (en voor nieuwe kanalen) kun je dit uit laten staan.
+ Voeg in de xml output '.TVgids.nl'  toe aan het kanaal ID. Dit is hoe tv_grab_nl het deed en is voor compatibiliteit hiermee. Normaal (en voor nieuwe kanalen) kun je dit uit laten staan.
  
 ###logos
  Locatie: Commandline. Algemeen, Kanaal  
@@ -290,7 +290,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden: Boolean  
  Default: False  
 
- Haal wel of niet detail gegevens op van tvgids.nl of tvgids.tv. Dit zijn met name de beschrijving en 't genre, maar ook acteurs, regiseur e.d. Sommige van deze gegevens worden ook in de basisgegevens van TeVeBlad.be en RTL.nl aangeleverd.
+ Haal wel of niet detail gegevens op van TVgids.nl of TVgids.tv. Dit zijn met name de beschrijving en 't genre, maar ook acteurs, regiseur e.d. Sommige van deze gegevens worden ook in de basisgegevens van TeVeblad.be en RTL.nl aangeleverd.
  
 ###offset
  Locatie: Commandline. Algemeen  
@@ -307,7 +307,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden:  (integer) 0-14  
  Default: 14  
 
- Het aantal dagen om op te halen. Dit begint te tellen bij de offset. Offset=1, days=1 betekent dus alleen van morgen. De eerste 4 dagen komen van tvgids.nl, de rest van tvgids.tv. Uiteraard mits het kanaal daar bekend is. Wanneer het alleen op tvgids.tv bekend is worden daar alle dagen opgehaald. Zie ook de [[append_tvgidstv|Over_de_configuratie#append_tvgidstv]] optie bij de kanaal instellingen.
+ Het aantal dagen om op te halen. Dit begint te tellen bij de offset. Offset=1, days=1 betekent dus alleen van morgen. De eerste 4 dagen komen van TVgids.nl, de rest van TVgids.tv. Uiteraard mits het kanaal daar bekend is. Wanneer het alleen op TVgids.tv bekend is worden daar alle dagen opgehaald. Zie ook de [[append_TVgidstv|Over_de_configuratie#append_TVgidstv]] optie bij de kanaal instellingen.
 
 ###slowdays
  Locatie: Commandline. Algemeen, Kanaal  
@@ -317,14 +317,14 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 
  Het aantal dagen waarvan detailgegevens opgehaald worden. Dit kan nooit groter zijn dan days. Als het onbepaald is (None), wordt dit gelijk gesteld aan days. Behalve natuurlijk in fast mode. Dan wordt deze instelling genegeerd. Wanneer je deze op iets anders dan None of de waarde van days insteld, dan wordt automatisch naar slow mode overgeschakeld.
  
-###rtldays
+###RTLdays
  Locatie: Commandline. Algemeen  
- Commandline: `--rtldays , -r <0-14>`  
+ Commandline: `--RTLdays , -r <0-14>`  
  Waarden: (integer) 0-14  
  Default: 14  
  Vanaf versie 2.0  
 
- Het aantal dagen dat van rtl.nl wordt opgehaald. Dit kan nooit groter zijn dan days. Feitelijk staan op rtl.nl van veel verder(maanden) in de toekomst gegevens. Ik heb dit echter zelf op dit maximum (gelijk aan tvgids.tv) gesteld.
+ Het aantal dagen dat van RTL.nl wordt opgehaald. Dit kan nooit groter zijn dan days. Feitelijk staan op RTL.nl van veel verder(maanden) in de toekomst gegevens. Ik heb dit echter zelf op dit maximum (gelijk aan TVgids.tv) gesteld.
  
 ###tevedays
  Locatie: Commandline. Algemeen  
@@ -333,7 +333,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Default: 8
  Vanaf versie 2.0  
 
- Het aantal dagen dat van teveblad.be wordt opgehaald. Dit kan nooit groter zijn dan days.
+ Het aantal dagen dat van TeVeblad.be wordt opgehaald. Dit kan nooit groter zijn dan days.
  
 ###mark_HD
  Locatie: Commandline. Algemeen, Kanaal  
@@ -342,7 +342,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Default: False  
  Vanaf versie 2.0  
 
- Op tvgids.nl en teveblad.be worden programma’s gemarkeerd, die ook in HD beschikbaar zijn. Wanneer je uitsluitend analoog opneemt/kijkt, dan is dit niet relevant. Deze optie bepaalt of het in de xml output wordt opgenomen.
+ Op TVgids.nl en TeVeblad.be worden programma’s gemarkeerd, die ook in HD beschikbaar zijn. Wanneer je uitsluitend analoog opneemt/kijkt, dan is dit niet relevant. Deze optie bepaalt of het in de xml output wordt opgenomen.
  
 ###cattrans
  Locatie: Commandline. Algemeen, Kanaal  
@@ -352,7 +352,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 
  Met deze optie kun je de laatste vertaalslag van de genres/subgenres uitzetten.
 
- tvgids.nl, tvgids.tv en teveblad.be geven een genre/categorie van het programma aan. Tvgids.nl ook een subgenre/subcategorie. rtl.nl kent geen genres. De genres van tvgids.tv en teveblad.be worden intern naar een tvgids.nl genre/subgenre vertaald. Het MythTV webinterface kan op grond van genres de programma’s een kleur geven. Tot op zekere hoogte kent het ook de niet Engelse namen, maar de Engelse  lijst is completer. Bovendien is het aantal genres dat tvgids.nl en teveblad.be kennen beperkt. Alle series zijn bijvoorbeeld ‘Drama’(tvgids.nl) of ‘serie’ (teveblad.be) en bij tvgids.nl wordt het type in het subgenre aangegeven. Tvgids.tv daarentegen kent alleen eindeloos veel  subgenres en is erg chaotisch. En dan heb ik het nog niet over de typefouten. Tvgids.tv genres behandel ik dan ook als sugenres, die ik aan een tvgids.nl genre probeer te koppelen.  Deze vertalingen gebeuren op grond van de lijsten in ‘tv_grab_nl_py.set’. Daarnaast probeert tv_gids_nl_py onbekende genres/subgenres op grond van sleutelwoorden te herkennen en voegt deze vervolgens toe aan de lijst. Ongewenste vertalingen kun je zelf in ‘tv_grab_nl_py.set’ aanpassen. Wanneer je niet met MythTV werkt, maar met een ander programma, dat andere genres kent, dan kun je dit ook veranderen.
+ TVgids.nl, TVgids.tv en TeVeblad.be geven een genre/categorie van het programma aan. TVgids.nl ook een subgenre/subcategorie. RTL.nl kent geen genres. De genres van TVgids.tv en TeVeblad.be worden intern naar een TVgids.nl genre/subgenre vertaald. Het MythTV webinterface kan op grond van genres de programma’s een kleur geven. Tot op zekere hoogte kent het ook de niet Engelse namen, maar de Engelse  lijst is completer. Bovendien is het aantal genres dat TVgids.nl en TeVeblad.be kennen beperkt. Alle series zijn bijvoorbeeld ‘Drama’(TVgids.nl) of ‘serie’ (TeVeblad.be) en bij TVgids.nl wordt het type in het subgenre aangegeven. TVgids.tv daarentegen kent alleen eindeloos veel  subgenres en is erg chaotisch. En dan heb ik het nog niet over de typefouten. TVgids.tv genres behandel ik dan ook als sugenres, die ik aan een TVgids.nl genre probeer te koppelen.  Deze vertalingen gebeuren op grond van de lijsten in ‘tv_grab_nl_py.set’. Daarnaast probeert tv_gids_nl_py onbekende genres/subgenres op grond van sleutelwoorden te herkennen en voegt deze vervolgens toe aan de lijst. Ongewenste vertalingen kun je zelf in ‘tv_grab_nl_py.set’ aanpassen. Wanneer je niet met MythTV werkt, maar met een ander programma, dat andere genres kent, dan kun je dit ook veranderen.
 
 ###overlap_strategy
  Locatie: Commandline. Algemeen, Kanaal  
@@ -366,7 +366,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden: een integer waarde `<minuten>`  
  Default: 10
 
- Dit is alleen relevant voor de tijdgegevens van tvgids.nl. Bij de andere bronnen wordt geen eindtijd gegeven. Deze berekent tv_grab_nl_py zelf. (bij tvgids.tv staat de eindtijd wel op de detail pagina, maar die wordt genegeerd) De eind tijd van het laatste programma wordt op 6:00 uur (tvgids.tv) of 7:00 uur(rtl.nl/teveblad.be) gezet of op 23:59 wanneer het na die tijd begint.
+ Dit is alleen relevant voor de tijdgegevens van TVgids.nl. Bij de andere bronnen wordt geen eindtijd gegeven. Deze berekent tv_grab_nl_py zelf. (bij TVgids.tv staat de eindtijd wel op de detail pagina, maar die wordt genegeerd) De eind tijd van het laatste programma wordt op 6:00 uur (TVgids.tv) of 7:00 uur(RTL.nl/TeVeblad.be) gezet of op 23:59 wanneer het na die tijd begint.
 
  Soms sluit de begintijd van een programma niet aan op de eindtijd van het vorige programma. Ze kunnen overlappen of er kan een gat zitten. Dit kan betekenen dat er tijdelijk geen uitzending is. Of dat ze een van tweeën hebben aangepast en de ander niet. Deze twee opties samen bepalen wat te doen.
   * avarage: neem het gemiddelde
@@ -388,15 +388,15 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Default: het eerste niet blanko ID in de volgorde:3, 0, 1, 2 en voor de kanalen in groep 2 en 8: 2, 0, 1
  Vanaf versie 2.1  
 
-  Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen rtl.nl, voor Vlaamse kanalen teveblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default
+  Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen TeVeblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default
   
-###append_tvgidstv  
+###append_TVgidstv  
  Locatie: Kanaal  
  Waarden: Boolean  
  Default: True
  Vanaf versie 2.1  
  
-  Wanneer een kanaal zowel op tvgids.nl en op tvgids.tv beschikbaar is, dan worden voor de eerste vier dagen geen gegevens van tvgids.tv gehaald. Feitelijk kijkt de tvgids.tv thread voor elke fetch of die dag al op tvgids.nl beschikbaar is. Voor het eerste kanaal is er dus enige overlap. Voor met name Veronica wil je dit niet. Veronica deelt een kanaal met Disney XD. Op tvgids.nl worden hierover geen details gegeven. Op tvgids.tv wel!
+  Wanneer een kanaal zowel op TVgids.nl en op TVgids.tv beschikbaar is, dan worden voor de eerste vier dagen geen gegevens van TVgids.tv gehaald. Feitelijk kijkt de TVgids.tv thread voor elke fetch of die dag al op TVgids.nl beschikbaar is. Voor het eerste kanaal is er dus enige overlap. Voor met name Veronica wil je dit niet. Veronica deelt een kanaal met Disney XD. Op TVgids.nl worden hierover geen details gegeven. Op TVgids.tv wel!
   
 ###prefered_description
  Locatie: Kanaal  
@@ -405,7 +405,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Vanaf versie 2.1.5  
  
 Sorry voor de spelfout, maar die zag ik pas na de commit.  
-Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit de beschrijving op tvgids.nl. Wanneer je voor een kanaal de voorkeur geeft aan een bepaalde bron, dan stel je dat hiermee in. Wanneer deze niet leeg is, dan wordt deze gebruikt. Anders wordt de langst beschikbare gebruikt.
+Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit de beschrijving op TVgids.nl. Wanneer je voor een kanaal de voorkeur geeft aan een bepaalde bron, dan stel je dat hiermee in. Wanneer deze niet leeg is, dan wordt deze gebruikt. Anders wordt de langst beschikbare gebruikt.
 
 ##tv_grab_nl_py.set
 
@@ -413,7 +413,7 @@ Dit bestand bevat allerlei vertaal tabellen. Enerzijds om de verschillende bronn
 Bij elke grab wordt dit bestand ingelezen en aan het eind weer met mogelijke wijzigingen weggeschreven.
 
 ###De `[role translation]` sectie
-Dit zijn de vertalingen van de door met name tvgids.nl gebruikte roltitels. Links de door de websites gebruikte namen en rechts de in de output gebruikte namen. Deze tabel wordt niet automatisch aangevuld met nieuwe roltitels. Wanneer ik ze tegenkom, dan voeg ik ze toe aan de default. Hier onder de standaardwaarden.
+Dit zijn de vertalingen van de door met name TVgids.nl gebruikte roltitels. Links de door de websites gebruikte namen en rechts de in de output gebruikte namen. Deze tabel wordt niet automatisch aangevuld met nieuwe roltitels. Wanneer ik ze tegenkom, dan voeg ik ze toe aan de default. Hier onder de standaardwaarden.
 ```
 acteurs = actor
 commentaar = commentator
@@ -426,7 +426,7 @@ scenario schrijver = writer
 ```
 
 ###De `[no title split list]` sectie
-Toen we nog alleen tvgids.nl als bron hadden, hadden we geen subtitels/episodetitels. Deze werden nog al eens door een dubbele put gescheiden achter de titel gevoegd. Wanneer het geen film is en er geen subtitel bekend is, wordt daarom gekeken of de titel misschien op deze dubbele punt gesplitst kan worden.  
+Toen we nog alleen TVgids.nl als bron hadden, hadden we geen subtitels/episodetitels. Deze werden nog al eens door een dubbele put gescheiden achter de titel gevoegd. Wanneer het geen film is en er geen subtitel bekend is, wordt daarom gekeken of de titel misschien op deze dubbele punt gesplitst kan worden.  
 Dit gebeurt ook vaak bij spin-off series, waar het een onderdeel van de titel is en die wil je dus niet gesplitst hebben. Een aantal bekende zijn:
 ```
 csi: miami
@@ -438,7 +438,7 @@ ncis: new orleans
 Je kunt deze lijst zelf aanvullen.
 
 ###De `[remove group name list]` sectie
-Sommige zenders/omroepen hebben thema uitzendingen. De titel van deze uitzendingen bestaat dan uit deze thematitel een dubbele punt en de echte naam. Een voorbeeld is `KRO detectives`, maar je hebt ook regelmatig thema reeksen van speelfilms, zoals bijvoorbeeld onlangs `Première`. Een voordeel is dat je voor opnameregels de thematitel kunt kiezen, mits de titel door titel split gesplitst is. De echte titel is dan de subtitel. Een nadeel is dat er geen automatische herkenning mogelijk is voor metadata. Ook wordt de titel niet gesplitst als er nu via TeVeBlad.be of RTL.nl wel een subtitel is. En als derde voegen niet alle bronnen die thematitel in, waardoor het samenvoegen van de verschillende bronnen lastig is. (al proberen we hier wel naar te kijken). Dit is een lijst van thematitels, die standaard van elke titel verwijderd worden. Je kunt deze zelf bewerken/aanvullen.
+Sommige zenders/omroepen hebben thema uitzendingen. De titel van deze uitzendingen bestaat dan uit deze thematitel een dubbele punt en de echte naam. Een voorbeeld is `KRO detectives`, maar je hebt ook regelmatig thema reeksen van speelfilms, zoals bijvoorbeeld onlangs `Première`. Een voordeel is dat je voor opnameregels de thematitel kunt kiezen, mits de titel door titel split gesplitst is. De echte titel is dan de subtitel. Een nadeel is dat er geen automatische herkenning mogelijk is voor metadata. Ook wordt de titel niet gesplitst als er nu via TeVeblad.be of RTL.nl wel een subtitel is. En als derde voegen niet alle bronnen die thematitel in, waardoor het samenvoegen van de verschillende bronnen lastig is. (al proberen we hier wel naar te kijken). Dit is een lijst van thematitels, die standaard van elke titel verwijderd worden. Je kunt deze zelf bewerken/aanvullen.
 
 ###De `[rename title list]` sectie
 Het gebeurt nogal eens dat er meerdere serietitels circuleren of dat een zender/omroep/bron z'n eigen interpretatie van een titel gebruikt. Dit maakt het samenvoegen van de bronnen lastig, maar ook het opstellen van opname regels. Een aantal voorbeelden. De rechter titel is de titel die in de output gebruikt wordt in de opmaak zoals jij aangeeft. De linker titel wordt automatisch naar kleine letters omgezet. Je kunt naar behoefte bewerken/aanvullen.
@@ -452,8 +452,8 @@ george gently = Inspector George Gently
 vpro tegenlicht = Tegenlicht
 ```
 
-###De `[teveblad.be genres]` sectie
-TeVeBlad.be heeft vergelijkbaar aan tvgids.nl een vaste groep genres, die goed overlapt, maar deels iets andere namen gebruikt. Dit is de vertaal lijst van deze genres, waarbij eventueel een tvgids.nl subgenre achter de dubbele punt bijgevoegd kan worden.
+###De `[TeVeblad.be genres]` sectie
+TeVeblad.be heeft vergelijkbaar aan TVgids.nl een vaste groep genres, die goed overlapt, maar deels iets andere namen gebruikt. Dit is de vertaal lijst van deze genres, waarbij eventueel een TVgids.nl subgenre achter de dubbele punt bijgevoegd kan worden.
 ```
 amusement = amusement: 
 andere = overige: 
@@ -469,9 +469,9 @@ serie = serie/soap:
 sport = sport: 
 ```
 
-###De `[tvgids.tv genres]` sectie
-De tvgids.tv genres zijn veel chaotischer en lijken, gezien de regelmatig voorkomende typefouten, ad-hoc gebruikt te worden. Ook lijkt de editor van Discovery Channel bedacht te hebben, dat dit veld zeer geschikt is voor een subtitel of korte beschrijving. Sinds kort lijkt de TLC editor dit ook op te pakken. We behandelen deze dus als subgenres.  
-We proberen deze subgenres op sleutelwoorden te matchen aan de tvgids.nl genres, waarbij we dit als subgenre behouden. Ook is er een korte lijst in het programma van matches. Dit zijn vooral veel sporten. Wanneer er geen match gevonden wordt, dan wordt het genre op `Overige` gezet. Alle nieuwe matches worden aan deze lijst toegevoegd en kun je eventueel bewerken. Regelmatig update ik deze lijst. Op dit moment is dit die startlijst:
+###De `[TVgids.tv genres]` sectie
+De TVgids.tv genres zijn veel chaotischer en lijken, gezien de regelmatig voorkomende typefouten, ad-hoc gebruikt te worden. Ook lijkt de editor van Discovery Channel bedacht te hebben, dat dit veld zeer geschikt is voor een subtitel of korte beschrijving. Sinds kort lijkt de TLC editor dit ook op te pakken. We behandelen deze dus als subgenres.  
+We proberen deze subgenres op sleutelwoorden te matchen aan de TVgids.nl genres, waarbij we dit als subgenre behouden. Ook is er een korte lijst in het programma van matches. Dit zijn vooral veel sporten. Wanneer er geen match gevonden wordt, dan wordt het genre op `Overige` gezet. Alle nieuwe matches worden aan deze lijst toegevoegd en kun je eventueel bewerken. Regelmatig update ik deze lijst. Op dit moment is dit die staRTLijst:
 ```
 euromillions = Amusement
 erotisch magazine = Amusement
@@ -510,4 +510,31 @@ sitcom = Serie/Soap
 ```
 
 ###De `[genre conversion table]` sectie
-
+Dit is de vertaal tabel, die gebruikt wordt door de [[cattrans|Over_de_configuratie#cattrans]] optie. Wanneer deze uit staat, dan wordt deze tabel niet gebruikt.  
+Van de verschillende bronnen levert TVgids.nl de meest uitgebreide genre informatie. RTL.nl levert geen en TeVeblad.be en TVgids.tv worden hier naartoe vertaald. Enerzijds is dit een beperkte lijst van hoofdgenres vrijwel gelijk aan TeVeblad.be en anderzijds een uitgebreide lijst van subgenres, die aanzienlijk minder chaotisch is dan van TVgids.tv. Deze hoofdgenres zijn:
+```
+amusement  
+film  
+serie/soap  
+informatief  
+sport  
+jeugd  
+kunst en cultuur of kunst/cultuur 
+magazine  
+muziek  
+nieuws/actualiteiten  
+overige  
+```
+en volgens hun site, maar ik ben ze nog niet of amper als hoofdgenre tegengekomen. Wel als subgenre:
+```
+natuur
+religieus
+documentaire
+wetenschap
+comedy
+misdaad
+theater
+erotiek
+animatie
+```
+De XMLTV standaard kent alleen een genre en geen subgenre. Deze tabel vertaald genre/subgenre naar een enkel genre. Standaard zijn dat de genres die in MythTV herkend worden, maar je kunt dit veranderen naar elke set die je wilt. Aan het begin van de tabel staan alle hoofdgenres met het standaard genre dat voor de output gebruikt wordt. Daaronder staan alle combinaties. Wanneer er achter het '=' teken niets staat dan wordt de standaard van het hoofdgenre gebruikt. Nieuwe combinaties worden aan de lijst toegevoegd. Wanneer je een bepaalde combinatie anders wilt vertalen, dan vul je deze vertaling achter het '=' teken in. Onbekende (nieuwe) hoofdgenres worden naar 'Unknown' vertaald. (de eerste regel `: = Unknown`). Je kunt zo af en toe controleren of er nieuwe combinaties zijn, die je anders wilt vertalen dan naar de vertaling van het hoofdgenre.
