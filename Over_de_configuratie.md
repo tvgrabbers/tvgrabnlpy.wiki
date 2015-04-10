@@ -471,7 +471,7 @@ sport = sport:
 
 ###De `[TVgids.tv genres]` sectie
 De TVgids.tv genres zijn veel chaotischer en lijken, gezien de regelmatig voorkomende typefouten, ad-hoc gebruikt te worden. Ook lijkt de editor van Discovery Channel bedacht te hebben, dat dit veld zeer geschikt is voor een subtitel of korte beschrijving. Sinds kort lijkt de TLC editor dit ook op te pakken. We behandelen deze dus als subgenres.  
-We proberen deze subgenres op sleutelwoorden te matchen aan de TVgids.nl genres, waarbij we dit als subgenre behouden. Ook is er een korte lijst in het programma van matches. Dit zijn vooral veel sporten. Wanneer er geen match gevonden wordt, dan wordt het genre op `Overige` gezet. Alle nieuwe matches worden aan deze lijst toegevoegd en kun je eventueel bewerken. Regelmatig update ik deze lijst. Op dit moment is dit die staRTLijst:
+We proberen deze subgenres op sleutelwoorden te matchen aan de TVgids.nl genres, waarbij we dit als subgenre behouden. Ook is er een korte lijst in het programma van matches. Dit zijn vooral veel sporten. Wanneer er geen match gevonden wordt, dan wordt het genre op `Overige` gezet. Alle nieuwe matches worden aan deze lijst toegevoegd en kun je eventueel bewerken. Regelmatig update ik deze lijst. Op dit moment is dit die startlijst:
 ```
 euromillions = Amusement
 erotisch magazine = Amusement
