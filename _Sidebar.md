@@ -39,4 +39,4 @@
 [[verbose|Over_de_configuratie#quiet]]  
 [[version|Over_de_configuratie#version]]  
 
-[[tv_grab_nl_py.set|Over_de_configuratie#tv_grab_nl_py]]
+[[tv_grab_nl_py.set|Over_de_configuratie#tv_grab_nl_py.set]]
