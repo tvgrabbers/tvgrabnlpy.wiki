@@ -523,14 +523,14 @@ kunst en cultuur of kunst/cultuur
 magazine  
 muziek  
 nieuws/actualiteiten  
+natuur
+wetenschap
+religieus
+documentaire
 overige  
 ```
 en volgens hun site, maar ik ben ze nog niet of amper als hoofdgenre tegengekomen. Wel als subgenre:
 ```
-natuur
-religieus
-documentaire
-wetenschap
 comedy
 misdaad
 theater
