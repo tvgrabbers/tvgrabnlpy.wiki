@@ -44,7 +44,7 @@ fast = False
 fast = True
 ```
 Nu worden van alle kanalen, behalve van sky-sports-1 de detail gegevens opgehaald.
-Wanneer je vervolgens tv_grab_nl.py met de -f of --[[fast|Over_de_configuratie#fast]] optie draait, worden alle kanalen zonder details opgehaald. Geef je daarentegen de -s of--[[slow|Over_de_configuratie#fast]]optie mee, dan worden voor alle kanalen de details opgehaald. INCLUSIEF die van sky-sports-1.
+Wanneer je vervolgens tv_grab_nl.py met de -f of --[[fast|Over_de_configuratie#fast]] optie draait, worden alle kanalen zonder details opgehaald. Geef je daarentegen de -s of--[[slow|Over_de_configuratie#fast]] optie mee, dan worden voor alle kanalen de details opgehaald. INCLUSIEF die van sky-sports-1.
 
 Kort samengevat: Je gebruikt het configuratiebestand (of meerdere configuratiebestanden) om de standaard waarden aan jouw voorkeuren aan te passen. De commandline gebruik je voor ad-hoc instellingen, om het configuratiebestand aan te wijzen. `-C <bestand>` of --[[config-file|Over_de_configuratie#config_file]] `<bestand>` of voor de informatie opties bijvoorbeeld -h of --[[help|Over_de_configuratie#help]].
 
@@ -62,7 +62,7 @@ NPO 2;1;2;nederland-2;;npo-2;2;1165803/npo-2.jpg
 ```
 Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7 ‘;’s bevat wordt genegeerd!
   * De eerste is de naam van het kanaal. Deze naam wordt in de xml output gebruikt en kun je naar behoefte aanpassen. Zolang er maar geen ‘;’s in voor komen. Standaard wordt de naam die de eerste bron levert, gebruikt.
-  * De groep:  Dit wordt alleen gebruikt om de kanalen in de configuratie te groeperen. Je kunt dit rustig veranderen. Bij een volgende scan wordt dit kanaal dan in de nieuwe groep geplaatst.
+  * De groep:  Dit wordt voornamelijk gebruikt om de kanalen in de configuratie te groeperen. Je kunt dit rustig veranderen. Bij een volgende scan wordt dit kanaal dan in de nieuwe groep geplaatst. Daarnaast wordt dit gebruikt om de Vlaamse kanalen te herkennen. Voor kanalen in groep 2 en 8 wordt standaard (dus als je de optie [[prime_source|Over_de_configuratie#prime_source]] niet hebt ingesteld) TeVeblad.be voor de begin en eind tijden gebruikt.
     * 1 'Nederlands',
     * 2 'Vlaams',
     * 3 'Engels',
@@ -83,7 +83,8 @@ Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7
     * 2: 'http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/' mooie 64x64 iconen, die op TeVeblad.be gebruikt worden. In jpg format
     * 3: 'http://staticfiles.RTL.nl/styles/img/logos/' Grote iconen van de RTL site in png format
     * 99: Een door jou zelf geleverd icoon.
-  * De locatie en naam van het icoon op de boven genoemde sites. Wanneer je zelf een icoon wilt invoegen, dan moet je hier de complete url invullen.
+  * De locatie en naam van het icoon op de boven genoemde sites. Wanneer je zelf een icoon wilt invoegen, dan moet je hier de complete url invullen.  
+
 Je kunt een kanaal verwijderen door, of de regel te verwijderen, of een hekje (‘#’) ervoor te plaatsen. Het voordeel van het laatste is, dat bij een volgende scan eventuele aangepaste waarden worden meegenomen.
 
 **`[Channel <kanaal-ID>]`**  
@@ -92,15 +93,20 @@ Het kanaal ID moet altijd het eerste niet blanco ID zijn. Anders wordt het niet 
 Deze secties moeten altijd na de voorgaande twee komen. De actieve kanalen en de standaard instellingen moeten bekend zijn!  
 Secties voor niet geactiveerde kanalen kun je rustig laten staan. Ze worden genegeerd.  
 
-Secties en opties kunnen zonder problemen meerdere keren voorkomen. De laatste optie geldt. Wanneer je bijvoorbeeld voor alle kanalen `mark_HD` wilt uitzetten, dan kun je helemaal aan het eind toevoegen:
+Secties en opties kunnen zonder problemen meerdere keren voorkomen. De laatste optie geldt. De volgorde is dus van belang. Kanaal specifieke instellingen kunnen pas herkend worden, nadat het kanaal in een `[Channels]` sectie is gedefinieerd. En algemene instellingen in een `[Configuration]` sectie overrulen alle eerdere regels met deze opties.  
+Wanneer je bijvoorbeeld voor alle kanalen `mark_HD` wilt uitzetten, dan kun je helemaal aan het eind toevoegen:
 ```
 [Configuration]
 mark_HD = False
 ```
-Alle eerdere instellingen van `mark_HD` worden dan overrulled. Het zelfde effect krijg je door op de commandline een optie mee te geven. Alleen kun je deze specifieke optie daar alleen maar aanzetten. 
+Alle eerdere instellingen van `mark_HD` worden dan overrulled. Het zelfde effect krijg je door op de commandline een optie mee te geven. Alleen kun je deze specifieke optie daar alleen maar aanzetten.  
+
+Theoretisch kan je voor elk kanaal een aparte `[Channels]` sectie definiëren met de kanaal definitie gevolgd door de `[Channel <kanaal-ID>]` sectie met de specifieke kanaal instellingen.  
 
 ##De opties op een rij
-Voor de boolean opties betekent geen waarde, True, On of 1 dat deze aan staat. Alle andere waarden betekenen uit. In het log kun je controlleren welke de gebruikte waarden zijn.
+Voor de boolean opties betekent: geen waarde, True, On of 1 dat deze aan staat. Alle andere waarden betekenen uit. Op de commandline zet het toevoegen van de optie de waarde doorgaans van False op True. Voor sommige zijn er ook tegengestelde opties die de waarde van True op False zetten. Deze kun je niet in het configuratiebestand gebruiken!  
+Voor de numerieke kanaal opties wordt doorgaans de waarde -1 als 'gebruik de standaard waarde' herkend. Maar je kunt eenduidiger de optie verwijderen of met een '#' uitschakelen.
+In het log kun je controleren welke de gebruikte waarden zijn.
 
 ###help
  Locatie: Commandline  
@@ -162,14 +168,14 @@ allatonce
  Vanaf versie 2.0
  
  Dit is de som van een of meer van de volgende waarden en bepaalt samen met de volgende twee opties wat er naar het log en naar het scherm geschreven wordt. Ik zelf gebruik 7
-  *  0 Nothing (use quiet mode to turns of screen output, but keep a log)
-  *  1 include Errors and Warnings
-  *  2 include page fetches
-  *  4 include summaries
-  *  8 include detail fetches to the screen
-  * 16 include detail fetches to the log
-  * 32 include matchlogging (see match_log_level below)
-  * 64 Title renames
+  *  0 Log niets (gebruik [[quiet|Over_de_configuratie#quiet]] mode om de scherm output uit te zetten, maar een log te behouden)
+  *  1 Log fouten en waarschuwingen
+  *  2 Log het ophalen van algemene pagina's
+  *  4 Log samenvattingen
+  *  8 Toon het ophalen van de detail pagina's op het scherm
+  * 16 Toon het ophalen van de detail pagina's in het log
+  * 32 Log de resultaten van het samenvoegen van de verschillende bronnen (zie [[match_log_level|Over_de_configuratie#match_log_level]] hieronder)
+  * 64 Log alle titel manipulaties volgens de tabellen in [[tv_grab_nl_py.set|Over_de_configuratie#tv_grab_nl_pyset]]
   
 ###match_log_level  
  Locatie: Algemeen  
@@ -179,10 +185,10 @@ allatonce
 
  De waarde 32 hierboven moet meegegeven zijn om iets te doen.
  Het geeft de details weer van de source merges.
-  * 0 = Log Nothing (just the overview)
-  * 1 = log not matched programs
-  * 2 = log left over programs
-  * 4 = Log matches
+  * 0 = Log niets (alleen de samenvatting als dat hierboven geselecteerd is)
+  * 1 = Log niet overeen komende programs
+  * 2 = Log resterende programs
+  * 4 = Log succesvolle matches
   
 ###quiet
  Locatie: Commandline. Algemeen  
@@ -198,15 +204,17 @@ allatonce
  Waarden: Boolean  
  Default: False  
 
-Haal de kanaal gegevens bij de verschillende bronnen op en creëer een configuratiebestand. Wanneer het al bestaat, hernoem dit tot .old en gebruik de erin gevonden instellingen als basis.
+Haal de kanaal gegevens bij de verschillende bronnen op en creëer een configuratiebestand. Wanneer het al bestaat, hernoem dit tot .old en gebruik de er in gevonden instellingen als basis. Specificieer eventueel met [[--config_file|Over_de_configuratie#config_file]] een pad en bestandsnaam
   
 ###config_file
  Locatie: Commandline  
  Commandline: `--config-file, -C <bestand>`  
- Waarden: Pad en bestandsnaam of None  
+ Waarden: Pad en bestandsnaam  
  Default: `[HOME]/.xmltv/tv_grab_nl_py.conf`
 
-Gebruik dit configuratie bestand
+Gebruik dit configuratie bestand. Voor het log wordt deze waarde met de toevoeging '.log' gebruikt. Gebruik je de standaard, dan wordt eerst '.conf' eraf gehaald. Dus `[HOME]/.xmltv/tv_grab_nl_py.log`.  
+Wanneer er onvoldoende rechten zijn of het bestand niet bestaat, volgt een fatale fout.  
+Wanneer je dit in combinatie met [[--configure|Over_de_configuratie#configure]] gebruikt, dan wordt de configuratie naar dit bestand geschreven.
   
 ###save_options
  Locatie: Commandline  
@@ -223,7 +231,7 @@ Sla de huidige opties op in het configuratiebestand
  Waarden: Pad en bestandsnaam of None  
  Default: None
  
- Standaard wordt de XML output naar het scherm gestuurd (de waarde None). Geef hier alternatief een bestandsnaam en een pad. Beiden worden, wanneer ze niet bestaan, aangemaakt. Wanneer er onvoldoende rechten zijn volgt een fatale fout.
+ Standaard wordt de XML output naar het scherm gestuurd (de waarde None). Geef hier alternatief een bestandsnaam en een pad. Beiden worden, wanneer ze niet bestaan, aangemaakt. Wanneer er onvoldoende rechten zijn, volgt een fatale fout.
 
 ###cache
  Locatie: Commandline  
@@ -253,7 +261,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Locatie: Commandline. Algemeen  
  Commandline: `--cache-save-interval ,-S <aantal>`  
  Waarden: een integer waarde  
- Default: 1000
+ Default: 1000  
  Vanaf versie 2.1
 
  De details die opgehaald worden, worden in een cache bestand ~/.xmltv/program_cache bewaard. Voor elke detail fetch, wordt hier gekeken of de gegevens al bekend zijn . Aan het begin van elke run worden de gegevens van voor vandaag verwijderd. Tussendoor wordt de cache opgeslagen. Dit gebeurt op de achtergrond terwijl het ophalen van de gegevens gewoon door gaat, maar duurt wel even. Elke fetch duurt ongeveer een seconde. Dit om de bron niet te overbelasten. Een waarde van 1000 betekent dus ongeveer elke 500 seconden = ruim 8 minuten ( 500 van TVgids.nl en 500 van TVgids.tv). Wanneer je de samenvattingen (4) in het log aan hebt staan, wordt regelmatig de lengte van de wachtrij weergegeven.
@@ -274,7 +282,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden: Boolean  
  Default: True
 
- Voeg, voor zover bekend, de url naar een kanaal icoon toe aan de xml output. Zie eerder bij de beschrijving van de [Channels] sectie. [[Dit|Logos]] zijn de logo's.
+ Voeg, voor zover bekend, de url naar een kanaal icoon toe aan de xml output. Zie eerder bij de beschrijving van de `[Channels]` sectie. [[Dit zijn de logo's|Logos]].
  
 ###use_utc
  Locatie: Commandline. Algemeen  
@@ -282,7 +290,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden: Boolean  
  Default: True
 
- Gebruik utc tijd voor de programma tijden in de xml output. Normaal wordt er een tijdsverschil van +0100 of +0200(zomertijd) toegevoeg voor de CET(Berlijn) tijdzone.
+ Gebruik utc tijd voor de programma tijden in de xml output. Normaal wordt er een tijdsverschil van +0100 of +0200(zomertijd) toegevoeg voor de CET(= Central European Time: Berlijn/Amsterdam) tijdzone.
  
 ###fast
  Locatie: Commandline. Algemeen, Kanaal  
@@ -317,9 +325,9 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 
  Het aantal dagen waarvan detailgegevens opgehaald worden. Dit kan nooit groter zijn dan days. Als het onbepaald is (None), wordt dit gelijk gesteld aan days. Behalve natuurlijk in fast mode. Dan wordt deze instelling genegeerd. Wanneer je deze op iets anders dan None of de waarde van days insteld, dan wordt automatisch naar slow mode overgeschakeld.
  
-###RTLdays
+###rtldays
  Locatie: Commandline. Algemeen  
- Commandline: `--RTLdays , -r <0-14>`  
+ Commandline: `--rtldays , -r <0-14>`  
  Waarden: (integer) 0-14  
  Default: 14  
  Vanaf versie 2.0  
@@ -330,7 +338,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Locatie: Commandline. Algemeen  
  Commandline: `--tevedays , -b <0-8>`  
  Waarden: (integer) 0-8  
- Default: 8
+ Default: 8  
  Vanaf versie 2.0  
 
  Het aantal dagen dat van TeVeblad.be wordt opgehaald. Dit kan nooit groter zijn dan days.
@@ -352,7 +360,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 
  Met deze optie kun je de laatste vertaalslag van de genres/subgenres uitzetten.
 
- TVgids.nl, TVgids.tv en TeVeblad.be geven een genre/categorie van het programma aan. TVgids.nl ook een subgenre/subcategorie. RTL.nl kent geen genres. De genres van TVgids.tv en TeVeblad.be worden intern naar een TVgids.nl genre/subgenre vertaald. Het MythTV webinterface kan op grond van genres de programma’s een kleur geven. Tot op zekere hoogte kent het ook de niet Engelse namen, maar de Engelse  lijst is completer. Bovendien is het aantal genres dat TVgids.nl en TeVeblad.be kennen beperkt. Alle series zijn bijvoorbeeld ‘Drama’(TVgids.nl) of ‘serie’ (TeVeblad.be) en bij TVgids.nl wordt het type in het subgenre aangegeven. TVgids.tv daarentegen kent alleen eindeloos veel  subgenres en is erg chaotisch. En dan heb ik het nog niet over de typefouten. TVgids.tv genres behandel ik dan ook als sugenres, die ik aan een TVgids.nl genre probeer te koppelen.  Deze vertalingen gebeuren op grond van de lijsten in ‘tv_grab_nl_py.set’. Daarnaast probeert tv_gids_nl_py onbekende genres/subgenres op grond van sleutelwoorden te herkennen en voegt deze vervolgens toe aan de lijst. Ongewenste vertalingen kun je zelf in ‘tv_grab_nl_py.set’ aanpassen. Wanneer je niet met MythTV werkt, maar met een ander programma, dat andere genres kent, dan kun je dit ook veranderen.
+ TVgids.nl, TVgids.tv en TeVeblad.be geven een genre/categorie van het programma aan. TVgids.nl ook een subgenre/subcategorie. RTL.nl kent geen genres. De genres van TVgids.tv en TeVeblad.be worden intern naar een TVgids.nl genre/subgenre vertaald. Het MythTV webinterface kan op grond van genres de programma’s een kleur geven. Tot op zekere hoogte kent het ook de niet Engelse namen, maar de Engelse  lijst is completer. Bovendien is het aantal genres dat TVgids.nl en TeVeblad.be kennen beperkt. Alle series zijn bijvoorbeeld ‘Drama’ (TVgids.nl) of ‘serie’ (TeVeblad.be) en bij TVgids.nl wordt het type in het subgenre aangegeven. TVgids.tv daarentegen kent alleen eindeloos veel  subgenres en is erg chaotisch. En dan heb ik het nog niet over de typefouten. TVgids.tv genres behandel ik dan ook als sugenres, die ik aan een TVgids.nl genre probeer te koppelen.  Deze vertalingen gebeuren op grond van de lijsten in ‘tv_grab_nl_py.set’. Daarnaast probeert tv_gids_nl_py onbekende genres/subgenres op grond van sleutelwoorden te herkennen en voegt deze vervolgens toe aan de lijst. Ongewenste vertalingen kun je zelf in ‘tv_grab_nl_py.set’ aanpassen. Wanneer je niet met MythTV werkt, maar met een ander programma, dat andere genres kent, dan kun je dit ook veranderen.
 
 ###overlap_strategy
  Locatie: Commandline. Algemeen, Kanaal  
@@ -366,13 +374,13 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden: een integer waarde `<minuten>`  
  Default: 10
 
- Dit is alleen relevant voor de tijdgegevens van TVgids.nl. Bij de andere bronnen wordt geen eindtijd gegeven. Deze berekent tv_grab_nl_py zelf. (bij TVgids.tv staat de eindtijd wel op de detail pagina, maar die wordt genegeerd) De eind tijd van het laatste programma wordt op 6:00 uur (TVgids.tv) of 7:00 uur(RTL.nl/TeVeblad.be) gezet of op 23:59 wanneer het na die tijd begint.
+ Dit is alleen relevant voor de tijdgegevens van TVgids.nl. Bij de andere bronnen wordt geen eindtijd gegeven. Deze berekent tv_grab_nl_py zelf. (bij TVgids.tv staat de eindtijd wel op de detail pagina, maar die wordt genegeerd) De eind tijd van het laatste programma wordt op 6:00 uur (TVgids.tv) of 7:00 uur (RTL.nl/TeVeblad.be) gezet of op 23:59 wanneer het na die tijd begint.
 
  Soms sluit de begintijd van een programma niet aan op de eindtijd van het vorige programma. Ze kunnen overlappen of er kan een gat zitten. Dit kan betekenen dat er tijdelijk geen uitzending is. Of dat ze een van tweeën hebben aangepast en de ander niet. Deze twee opties samen bepalen wat te doen.
   * avarage: neem het gemiddelde
   * stop: neem de eindtijd en pas de begintijd aan
   * start: neem de begintijd en pas de eindtijd aan
-  * none (of een ongeldige waarde): doe niets. Wanneer het verschil groter is dan’max_overlap’ wordt ook niets gedaan.
+  * none (of een ongeldige waarde): doe niets. Wanneer het verschil groter is dan 'max_overlap' wordt ook niets gedaan.
   
 ###desc_length
  Locatie: Commandline. Algemeen, Kanaal  
@@ -385,12 +393,12 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 ###prime_source
  Locatie: Kanaal  
  Waarden: (integer) -1-3  
- Default: het eerste niet blanko ID in de volgorde:3, 0, 1, 2 en voor de kanalen in groep 2 en 8: 2, 0, 1
+ Default: het eerste niet blanko ID in de volgorde:3, 0, 1, 2 en voor de kanalen in groep 2 en 8: 2, 0, 1  
  Vanaf versie 2.1  
 
   Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen TeVeblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default
   
-###append_TVgidstv  
+###append_tvgidstv  
  Locatie: Kanaal  
  Waarden: Boolean  
  Default: True
@@ -426,7 +434,7 @@ scenario schrijver = writer
 ```
 
 ###De `[no title split list]` sectie
-Toen we nog alleen TVgids.nl als bron hadden, hadden we geen subtitels/episodetitels. Deze werden nog al eens door een dubbele put gescheiden achter de titel gevoegd. Wanneer het geen film is en er geen subtitel bekend is, wordt daarom gekeken of de titel misschien op deze dubbele punt gesplitst kan worden.  
+Toen we nog alleen TVgids.nl als bron hadden, hadden we geen subtitels/episodetitels. Deze werden nog al eens door een dubbele punt gescheiden achter de titel gevoegd. Wanneer het geen film is en er geen subtitel bekend is, wordt daarom gekeken of de titel misschien op deze dubbele punt gesplitst kan worden.  
 Dit gebeurt ook vaak bij spin-off series, waar het een onderdeel van de titel is en die wil je dus niet gesplitst hebben. Een aantal bekende zijn:
 ```
 csi: miami
