@@ -23,11 +23,11 @@
   * Haal de lijst met tv kanalen op: `tv_grab_nl_py --configure of: tv_grab_nl --configure` al naar gelang hoe een en ander gesymlinked is.
   * De lijst wordt standaard neergezet in: `${HOME}/.xmltv/tv_grab_nl_py.conf`, als die directory niet bestaat dan wordt deze automatisch aangemaakt. Alternatief is de `--config-file` optie.
   * OMDAT EEN COMPLETE FETCH MEER DAN EEN DAG DUURT, STAAN VANAF VERSIE 2.1 BIJ EEN VERSE CONFIGURATIE ALLE KANALEN DISABLED! Je moet dus alvorens iets binnen te kunnen halen, bij de gewenste kanalen '# ' ervoor weghalen!
-  * <voor versie 2 en later> Wanneer je altijd andere dan de standaard opties wilt gebruiken, kun je dat in het configuratie bestand aanpassen.  `tv_grab_nl_py --save-options` plaatst deze daar. Door tegelijkertijd andere opties mee te geven, pas je deze in het configuratie bestand aan. Je kunt dit altijd opnieuw doen of het configuratie bestand met de hand bewerken.
-  * Vanaf versie 2.1 kun je ook per kanaal de configuratie aanpassen. Zie het configuratie bestand voor een toelichting. Dit is geheel vernieuwd.
+  * <voor versie 2 en later> Wanneer je altijd andere dan de standaard opties wilt gebruiken, kun je dat in het configuratie bestand aanpassen.  `tv_grab_nl_py --save-options` plaatst deze daar. Door tegelijkertijd andere opties mee te geven, pas je deze in het configuratie bestand aan. Je kunt dit altijd opnieuw doen of het configuratie bestand met de hand bewerken. Hiernaast zie je een lijst van alle beschikbare opties.
+  * Vanaf versie 2.1 kun je ook per kanaal de configuratie aanpassen. Zie het configuratie bestand of [[over de configuratie|Over_de_configuratie]] voor een toelichting. Dit is geheel vernieuwd.
   * Indien je een oud configuratie bestand hebt, wordt dat de eerste keer automatisch bijgewerkt, inclusief de met een # uitgeschakelde of ontbrekende kanalen. Deze worden uitgeschakeld in de configuratie geplaatst.
     In de toekomst komt er mogelijk een gebruikersvriendelijkere methode.
-  * Edit de gedownloade lijst, haal de regels met kanalen die je niet wilt grabben weg of zet er een # voor
+  * Edit de gedownloade lijst, haal voor de regels met kanalen die je wilt ophalen het '#' weg
   * ALLE KANALEN (176) VOLEDIG VOOR EEN DAG BINNENHALEN KOSTE MIJ CA. 2 UUR EN 20 MINUTEN! Kanalen die je niet belangrijk vindt, maar waarvan je wel de programmering wilt hebben, kun je individueel in FAST mode zetten. Je krijgt dan merendeels geen beschrijvingen en genre info, maar het gaat veel sneller.
 
 ##Opties
