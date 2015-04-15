@@ -11,6 +11,9 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###Door een bug in de debugging code in versie 2.1
+kan de grabber, bij een fout op een detail pagina van tvgids.nl, hangen. Dit kan resulteren in een zeer hoge processor belasting, totdat je de grabber killed `pkill python2`. Kijk bij dit commando wel uit dat je tegelijkertijd geen andere python2 code killed. Dit is gefixed in [versie 2.1.5](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.5-p20150415), die op dit moment nog in Beta staat. 
+
 ###Bugfix voor verandering op tvgids.tv
 Sinds 1 maart 2015 geeft tvgids.tv de huidige datum iets anders weer, waardoor de fetch faalt. De laatste stabiele versie 2.0.4 is aangepast.
 De stabiele versie van 2.1 bevat de patch.
