@@ -83,6 +83,7 @@ Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7
     * 2: 'http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/' mooie 64x64 iconen, die op TeVeblad.be gebruikt worden. In jpg format
     * 3: 'http://staticfiles.RTL.nl/styles/img/logos/' Grote iconen van de RTL site in png format
     * 99: Een door jou zelf geleverd icoon.
+    * -1: Geen Icoon bron.
   * De locatie en naam van het icoon op de boven genoemde sites. Wanneer je zelf een icoon wilt invoegen, dan moet je hier de complete url invullen.  
 
 Je kunt een kanaal verwijderen door, of de regel te verwijderen, of een hekje (‘#’) ervoor te plaatsen. Het voordeel van het laatste is, dat bij een volgende scan eventuele aangepaste waarden worden meegenomen.
