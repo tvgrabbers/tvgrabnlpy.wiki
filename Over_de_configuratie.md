@@ -95,7 +95,7 @@ Deze secties moeten altijd na de voorgaande twee komen. De actieve kanalen en de
 Secties voor niet geactiveerde kanalen kun je rustig laten staan. Ze worden genegeerd.  
 
 Secties en opties kunnen zonder problemen meerdere keren voorkomen. De laatste optie geldt. De volgorde is dus van belang. Kanaal specifieke instellingen kunnen pas herkend worden, nadat het kanaal in een `[Channels]` sectie is gedefinieerd. En algemene instellingen in een `[Configuration]` sectie overrulen alle eerdere regels met deze opties.  
-Er is echter één maar. Op het moment dat een regel met een kanaal definitie wordt gelezen, dan wordt dit kanaal ingesteld met de op dat moment bekende algemene instellingen. Een latere wijziging van een algemene instelling, die je ook apart voor een kanaaal kunt instellen. Heeft op de al ingestelde kanalen geen invloed.  
+Er is echter één maar. Op het moment dat een regel met een kanaal definitie wordt gelezen, dan wordt dit kanaal ingesteld met de op dat moment bekende algemene instellingen. Een latere wijziging van een algemene instelling, die je ook apart voor een kanaaal kunt instellen, heeft op de al ingestelde kanalen geen invloed.  
 Theoretisch kan je voor elk kanaal een aparte `[Channels]` sectie definiëren met de kanaal definitie gevolgd door de `[Channel <kanaal-ID>]` sectie met de specifieke kanaal instellingen.  
 
 ##De opties op een rij
