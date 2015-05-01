@@ -12,7 +12,7 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###Door een bug in de debugging code in versie 2.1
-kan de grabber, bij een fout op een detail pagina van tvgids.nl, hangen. Dit kan resulteren in een zeer hoge processor belasting, totdat je de grabber killed `pkill python2`. Kijk bij dit commando wel uit dat je tegelijkertijd geen andere python2 code killed. Dit is gefixed in [versie 2.1.5]( https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.5-p20150417), die op dit moment nog in Beta staat.  
+kan de grabber, bij een fout op een detail pagina van tvgids.nl, hangen. Dit kan resulteren in een zeer hoge processor belasting, totdat je de grabber killed `pkill python2`. Kijk bij dit commando wel uit dat je tegelijkertijd geen andere python2 code killed. Dit is gefixed in [versie 2.1.5]( https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.5), deze is zojuist stabiel gezet.  
 Op dit moment (1 mei) falen alle detail grabs op tvgids.nl. Ook zijn er issues met de datum validatie op teveblad.be. Daar wordt aangewerkt, maar met versie 2.1.5 zou hij niet moeten hangen.
 
 ###Bugfix voor verandering op tvgids.tv
