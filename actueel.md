@@ -1,0 +1,29 @@
+#Actuele Info
+
+[[Home|Home]]  
+[[Over de Installatie|Installatie]]  
+[[Over de configuratie|Over_de_configuratie]]  
+[[Een aantal handige Links|Links]]  
+[[Vaker gestelde vragen en antwoorden|FAQ]]  
+[[Versie 2|Versie_2]]  
+[[De beschikbare Logos|Logos]]  
+[Problemen en foutmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
+[Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
+[Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
+
+###Blanco teveblad.be pagina's sinds 29 april 2015
+Sinds 29 april zijn de individuele zender pagina's effectief leeg! Dit betekent ook dat alle sindsdien gemaakte configuraties geen informatie over teveblad.be bevatten.  
+Op dit moment wordt gekeken naar alternatieven. Het wordt aangeraden tot die tijd tevebladdays op 0 te zetten.
+
+###Herstyling van de tvgids.nl detail pagina's per 29 april 2015
+Op dit moment (1 mei 2015) falen alle detail grabs op tvgids.nl. Dit komt door een herstyling van hun pagina's.  
+Hier wordt aangewerkt, maar met versie 2.1.5 zou hij niet moeten hangen.  
+
+Een versie [2.1.6-beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.6-p20150502-2) met vernieuwd grab protocol is  per 2 mei beschikbaar.
+
+###Door een bug in de debugging code in versie 2.1
+kan de grabber, bij een fout op een detail pagina van tvgids.nl, hangen. Dit kan resulteren in een zeer hoge processor belasting, totdat je de grabber killed `pkill python2`. Kijk bij dit commando wel uit dat je tegelijkertijd geen andere python2 code killed. Dit is gefixed in [versie 2.1.5]( https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.5), deze is zojuist stabiel gezet.  
+
+###Bugfix voor verandering op tvgids.tv
+Sinds 1 maart 2015 geeft tvgids.tv de huidige datum iets anders weer, waardoor de fetch faalt. De laatste stabiele versie 2.0.4 is aangepast.
+De stabiele versie van 2.1 bevat de patch.
