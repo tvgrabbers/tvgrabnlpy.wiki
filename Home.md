@@ -1,5 +1,7 @@
 De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google.com/p/tvgrabnlpy/w/list) kijken
 
+[[ACTUELE INFO|actueel]]
+
 [[Home|Home]]  
 [[Over de Installatie|Installatie]]  
 [[Over de configuratie|Over_de_configuratie]]  
@@ -10,8 +12,6 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 [Problemen en foutmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
-
-[[ACTUELE INFO|actueel]]
 
 ###Samenvatting
 
