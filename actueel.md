@@ -21,7 +21,7 @@ En nu ook met een redundant tvgids.nl detail fetch, namelijk de minder uitgebrei
 
 ###Herstyling van de tvgids.nl detail pagina's per 29 april 2015
 Op dit moment (1 mei 2015) falen alle detail grabs op tvgids.nl. Dit komt door een herstyling van hun pagina's.  
-Hier wordt aangewerkt, maar met versie 2.1.5 zou hij niet moeten hangen.  
+Hier wordt aan gewerkt, maar met versie 2.1.5 zou hij niet moeten hangen.  
 
 Een versie [2.1.6-beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.6-p20150502-2) met vernieuwd grab protocol is  per 2 mei beschikbaar.
 
