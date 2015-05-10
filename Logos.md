@@ -9,9 +9,9 @@
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-#De ondersteunde logos
-## Lijst van logo's van <http://graphics.tudelft.nl/~paul/logos>
-
+#De ondersteunde logos  
+In versie 2.1.6 beta van 10 mei zijn extra iconen toegevoegd. Om deze in je configuratie toe te voegen draai de configuratie optie een keer `tv_grab_nl.py --configure`. Als het goed is wordt je configuratie verder behouden. Maak voor alle zekerheid eerst een copy van je oude configuratie.  
+## Lijst van logo's van <http://graphics.tudelft.nl/~paul/logos> (type 0 in de configuratie)  
 ![](http://graphics.tudelft.nl/~paul/logos/gif/64x64/ned1.gif)
 ![](http://graphics.tudelft.nl/~paul/logos/gif/64x64/ned2.gif)
 ![](http://graphics.tudelft.nl/~paul/logos/gif/64x64/ned3.gif)
@@ -66,7 +66,7 @@
 ![](http://graphics.tudelft.nl/~paul/logos/gif/64x64/trt.gif)
 ![](http://graphics.tudelft.nl/~paul/logos/gif/64x64/tv5.gif)
 
-## Lijst van logo's van <http://teveblad.be>
+## Lijst van logo's van <http://teveblad.be> (type 2 in de configuratie)  
 ![](http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/1165799/npo-1.jpg)
 ![](http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/1165803/npo-2.jpg)
 ![](http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/1165805/npo-3.jpg)
@@ -140,7 +140,8 @@
 ![](http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/39111/rtpi-nl.jpg)
 ![](http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/18375/rai-uno-nl.jpg)
 ![](http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/41665/tve-nl.jpg)
-## Lijst van logo's van <http://rtl.nl>
+
+## Lijst van logo's van <http://rtl.nl> (type 3 in de configuratie)  
 ![](http://staticfiles.rtl.nl/styles/img/logos/logo_rtl4_med_dark.png)
 ![](http://staticfiles.rtl.nl/styles/img/logos/logo_rtl5.png)
 ![](http://staticfiles.rtl.nl/styles/img/logos/logo_rtl7_trans.png)
@@ -148,3 +149,135 @@
 ![](http://staticfiles.rtl.nl/styles/img/logos/logo_rtllounge.png)
 ![](http://staticfiles.rtl.nl/styles/img/logos/logo_telekids.png)
 ![](http://staticfiles.rtl.nl/styles/img/logos/logo_rtlcrime.png)
+
+## Een aantal logo's van Ziggo (type 4 in de configuratie)  
+sommige zie je hier niet, omdat ze wit op een transparante achtergrond zijn  
+![](http://212.142.41.211/ChannelLogos/02/npo1.png)
+![](http://212.142.41.211/ChannelLogos/02/npo2.png)
+![](http://212.142.41.211/ChannelLogos/02/npo3.png)
+![](http://212.142.41.211/ChannelLogos/02/npo_humor.png)
+![](http://212.142.41.211/ChannelLogos/02/npo_cultura.png)
+![](http://212.142.41.211/ChannelLogos/02/npo_doc.png)
+![](http://212.142.41.211/ChannelLogos/02/npo_best.png)
+![](http://212.142.41.211/ChannelLogos/02/npo_101.png)
+![](http://212.142.41.211/ChannelLogos/02/npo_zapp_xtra.png)
+![](http://212.142.41.211/ChannelLogos/02/npo_politiek.png)
+![](http://212.142.41.211/ChannelLogos/02/npo_nieuws.png)
+![](http://212.142.41.211/ChannelLogos/02/een.png)
+![](http://212.142.41.211/ChannelLogos/02/canvas.png)
+![](http://212.142.41.211/ChannelLogos/02/ketnet_canvas.png)
+![](http://212.142.41.211/ChannelLogos/02/bbc1.png)
+![](http://212.142.41.211/ChannelLogos/02/bbc_two.png)
+![](http://212.142.41.211/ChannelLogos/02/bbc_three.png)
+![](http://212.142.41.211/ChannelLogos/02/bbc_four.png)
+![](http://212.142.41.211/ChannelLogos/02/bbc_world_news.png)
+![](http://212.142.41.211/ChannelLogos/02/bbc_entertainment.png)
+![](http://212.142.41.211/ChannelLogos/02/cbbc.png)
+![](http://212.142.41.211/ChannelLogos/02bbc_hd/.png)
+![](http://212.142.41.211/ChannelLogos/02/ard.png)
+![](http://212.142.41.211/ChannelLogos/02/zdf.png)
+![](http://212.142.41.211/ChannelLogos/02/wdr.png)
+![](http://212.142.41.211/ChannelLogos/02/ndr.png)
+![](http://212.142.41.211/ChannelLogos/02/rtl4_1.png)
+![](http://212.142.41.211/ChannelLogos/02/rtl_5_1.png)
+![](http://212.142.41.211/ChannelLogos/02/rtl7.png)
+![](http://212.142.41.211/ChannelLogos/02/rtl_8_1.png)
+![](http://212.142.41.211/ChannelLogos/02/sbs6_1.png)
+![](http://212.142.41.211/ChannelLogos/02/net5.png)
+![](http://212.142.41.211/ChannelLogos/02/veronica_disney_xd.png)
+![](http://212.142.41.211/ChannelLogos/02/sbs9.png)
+
+![](http://212.142.41.211/ChannelLogos/02/cnn.png)
+![](http://212.142.41.211/ChannelLogos/02/sat_1.png)
+![](http://212.142.41.211/ChannelLogos/02/arte.png)
+![](http://212.142.41.211/ChannelLogos/02/at5.png)
+![](http://212.142.41.211/ChannelLogos/02/private_spice.png)
+![](http://212.142.41.211/ChannelLogos/02/disney_xd.png)
+![](http://212.142.41.211/ChannelLogos/02/nick_jr.png)
+![](http://212.142.41.211/ChannelLogos/02/boomerang_1.png)
+![](http://212.142.41.211/ChannelLogos/02/cbs_reality.png)
+![](http://212.142.41.211/ChannelLogos/02/comedy_central_family1.png)
+![](http://212.142.41.211/ChannelLogos/02/nostalgienet.png)
+![](http://212.142.41.211/ChannelLogos/02/outtv_v2.png)
+![](http://212.142.41.211/ChannelLogos/02/rtl_lounge1.png)
+![](http://212.142.41.211/ChannelLogos/02/rtlcrime.png)
+![](http://212.142.41.211/ChannelLogos/02/rtl_telekids.png)
+![](http://212.142.41.211/ChannelLogos/02/history.png)
+![](http://212.142.41.211/ChannelLogos/02/investigation_discovery_2.png)
+![](http://212.142.41.211/ChannelLogos/02/travel_channel_new.png)
+![](http://212.142.41.211/ChannelLogos/02/nat_geo_wild.png)
+![](http://212.142.41.211/ChannelLogos/02/euronews.png)
+![](http://212.142.41.211/ChannelLogos/02/al_jazeera_english1.png)
+![](http://212.142.41.211/ChannelLogos/02/mtv_brand_new.png)
+![](http://212.142.41.211/ChannelLogos/02/bravanl.png)
+![](http://212.142.41.211/ChannelLogos/02/tv_oranje.png)
+![](http://212.142.41.211/ChannelLogos/02/dusk_24.png)
+![](http://212.142.41.211/ChannelLogos/02/24_kitchen.png)
+![](http://212.142.41.211/ChannelLogos/02/comedy_central_extra1.png)
+![](http://212.142.41.211/ChannelLogos/02/fox.png)
+![](http://212.142.41.211/ChannelLogos/02/shortstv.png)
+![](http://212.142.41.211/ChannelLogos/02/zone_reality.png)
+![](http://212.142.41.211/ChannelLogos/02/animal_planet_hd.png)
+![](http://212.142.41.211/ChannelLogos/02/discovery_hd.png)
+![](http://212.142.41.211/ChannelLogos/02/jimjam.png)
+![](http://212.142.41.211/ChannelLogos/02/history_hd.png)
+![](http://212.142.41.211/ChannelLogos/02/e_entertainment.png)
+![](http://212.142.41.211/ChannelLogos/02/sky_news.png)
+
+![](http://212.142.41.211/ChannelLogos/02/sport1.png)
+![](http://212.142.41.211/ChannelLogos/02/sport1_golf.png)
+![](http://212.142.41.211/ChannelLogos/02/sport1_tennis.png)
+![](http://212.142.41.211/ChannelLogos/02/sport1_extra1.png)
+![](http://212.142.41.211/ChannelLogos/02/sport1_extra2.png)
+![](http://212.142.41.211/ChannelLogos/02/sport1_voetbal.png)
+![](http://212.142.41.211/ChannelLogos/02/fox_sports_ere_1_sd.png)
+![](http://212.142.41.211/ChannelLogos/02/fox_sports2.png)
+![](http://212.142.41.211/ChannelLogos/02/fox_sports_ere_3_sd.png)
+![](http://212.142.41.211/ChannelLogos/02/fox_sports4.png)
+![](http://212.142.41.211/ChannelLogos/02/fox_sports_ere_5_sd.png)
+![](http://212.142.41.211/ChannelLogos/02/film1_premiere.png)
+![](http://212.142.41.211/ChannelLogos/02/film1_sundance.png)
+![](http://212.142.41.211/ChannelLogos/02/film1_comedykids_sd.png)
+![](http://212.142.41.211/ChannelLogos/02/film1_action.png)
+![](http://212.142.41.211/ChannelLogos/02/film1_spotlight_sd.png)
+![](http://212.142.41.211/ChannelLogos/02/hbo_sd.png)
+![](http://212.142.41.211/ChannelLogos/02/hbo_2sd.png)
+![](http://212.142.41.211/ChannelLogos/02/hbo_3sd.png)
+
+![](http://212.142.41.211/ChannelLogos/02/rtvutrecht.png)
+![](http://212.142.41.211/ChannelLogos/02/tv_west.png)
+![](http://212.142.41.211/ChannelLogos/02/tv_rijnmond.png)
+![](http://212.142.41.211/ChannelLogos/02/rtv_nh.png)
+![](http://212.142.41.211/ChannelLogos/02/rtv_noord.png)
+![](http://212.142.41.211/ChannelLogos/02/omroep_friesland.png)
+![](http://212.142.41.211/ChannelLogos/02/rtv_drenthe.png)
+![](http://212.142.41.211/ChannelLogos/02/rtv_oost.png)
+![](http://212.142.41.211/ChannelLogos/02/omroep_gelderland.png)
+![](http://212.142.41.211/ChannelLogos/02/omroep_flevoland.png)
+![](http://212.142.41.211/ChannelLogos/02/omroep_brabant.png)
+![](http://212.142.41.211/ChannelLogos/02/omroep_limburg.png)
+![](http://212.142.41.211/ChannelLogos/02/omroep_zeeland.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
