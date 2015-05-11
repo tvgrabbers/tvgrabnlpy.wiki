@@ -5,6 +5,7 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 [[Home|Home]]  
 [[Over de Installatie|Installatie]]  
 [[Over de configuratie|Over_de_configuratie]]  
+[[Een voorbeeld van een flexibel script|Voorbeeld_flexibel_script]]  
 [[Een aantal handige Links|Links]]  
 [[Vaker gestelde vragen en antwoorden|FAQ]]  
 [[Versie 2|Versie_2]]  
