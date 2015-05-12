@@ -11,6 +11,9 @@
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###Versie 2.1.6 nu stabiel
+Met extra [[kanaal iconen|Logos]] van Ziggo/UPC en [[een voorbeeld van een flexibel script|Voorbeeld_flexibel_script]]  
+
 ###Redundancy bij falende pagina's
 Er is inmiddels nog een kleine fix [2.1.6-beta-3](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.6-p20150507). Aangezien de oude teveblad.be pagina's terug lijken te zijn, is de oude fetch voor redundancy bij het falen van de nieuwe fetch ingevoegd. Zolang de oude pagina's werken is het bestand: `teveblad_channels.html` niet strikt noodzakelijk. Dit aangezien dit bestand een uittreksel van deze pagina's bevat.  
 En nu ook met een redundant tvgids.nl detail fetch, namelijk de minder uitgebreide json pagina's: [2.1.6-beta-4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.6-p20150509)
