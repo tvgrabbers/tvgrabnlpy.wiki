@@ -405,7 +405,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 ###append_tvgidstv  
  Locatie: Kanaal  
  Waarden: Boolean  
- Default: True
+ Default: True  
  Vanaf versie 2.1  
  
   Wanneer een kanaal zowel op TVgids.nl en op TVgids.tv beschikbaar is, dan worden voor de eerste vier dagen geen gegevens van TVgids.tv gehaald. Feitelijk kijkt de TVgids.tv thread voor elke fetch of die dag al op TVgids.nl beschikbaar is. Voor het eerste kanaal is er dus enige overlap. Voor met name Veronica wil je dit niet. Veronica deelt een kanaal met Disney XD. Op TVgids.nl worden hierover geen details gegeven. Op TVgids.tv wel!
@@ -413,7 +413,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 ###prefered_description
  Locatie: Kanaal  
  Waarden: (integer) -1-3  
- Default: De langste beschrijving die is aangetroffen
+ Default: De langste beschrijving die is aangetroffen  
  Vanaf versie 2.1.5  
  
 Sorry voor de spelfout, maar die zag ik pas na de commit.  
