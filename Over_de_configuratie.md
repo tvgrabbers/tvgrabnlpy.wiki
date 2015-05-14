@@ -342,12 +342,20 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 ###mark_HD
  Locatie: Commandline. Algemeen, Kanaal  
  Commandline: `--mark-HD , -H`  
- Waarden: 
+ Waarden: Boolean  
  Default: False  
  Vanaf versie 2.0  
 
  Op TVgids.nl en TeVeblad.be worden programma’s gemarkeerd, die ook in HD beschikbaar zijn. Wanneer je uitsluitend analoog opneemt/kijkt, dan is dit niet relevant. Deze optie bepaalt of het in de xml output wordt opgenomen.
  
+###add_hd_id
+ Locatie: Kanaal  
+ Waarden: Boolean  
+ Default: False  
+ Vanaf versie 2.1.7  
+
+ In plaats van de HD markering in de gewone output op te nemen, zoals in de vorige optie, wordt een tweede listing aangemaakt met `-hd` toegevoegd aan het xmltvid. Hierin worden dan de HD markeringen opgenomen. Bijvoorbeeld voor NPO-1 gebruik je dan `1` voor het SD kanaal en `1-hd` voor het HD kanaal. Dit kost geen extra tijd en het maakt het voor bijvoorbeeld MythTV eenvoudiger het juiste kanaal te selecteren. Wanneer deze voor een kanaal op `True` gezet wordt, dan wordt de vorige optie genegeerd.
+
 ###cattrans
  Locatie: Commandline. Algemeen, Kanaal  
  Commandline: `--cattrans / --nocattrans, -t`  
