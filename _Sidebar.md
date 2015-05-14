@@ -27,7 +27,7 @@
 [[offset|Over_de_configuratie#offset]]  
 [[output_file|Over_de_configuratie#output_file]]  
 [[overlap_strategy|Over_de_configuratie#overlap_strategy]]  
-[[prefered_description|Over_de_configuratie#prefered_description]]  
+[[prefered_description (nieuw in 2.1.5)|Over_de_configuratie#prefered_description]]  
 [[preferredmethod|Over_de_configuratie#preferredmethod]]  
 [[prime_source|Over_de_configuratie#prime_source]]  
 [[quiet|Over_de_configuratie#quiet]]  
