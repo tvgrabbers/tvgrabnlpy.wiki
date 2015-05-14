@@ -79,9 +79,10 @@ Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7
   * Het ID op TeVeblad.be. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
   * [[De icoon bron|Logos]]:
     * 0: 'http://graphics.tudelft.nl/~paul/logos/gif/64x64/' Mooie 64x64 iconen in gif format.
-    * 1: 'http://static.TVgids.nl/gfx/zenders/' Mini iconen ook in gif format
-    * 2: 'http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/' mooie 64x64 iconen, die op TeVeblad.be gebruikt worden. In jpg format
-    * 3: 'http://staticfiles.RTL.nl/styles/img/logos/' Grote iconen van de RTL site in png format
+    * 1: 'http://static.TVgids.nl/gfx/zenders/' Mini iconen ook in gif format.
+    * 2: 'http://s4.cdn.sanomamedia.be/a/epg/q100/w60/h/' mooie 64x64 iconen, die op TeVeblad.be gebruikt worden. In jpg format.
+    * 3: 'http://staticfiles.RTL.nl/styles/img/logos/' Grote iconen van de RTL site in png format.
+    * 4: 'http://212.142.41.211/ChannelLogos/02/' Dit zijn de iconen van Ziggo en zijn nog wat groter dan die van 0 en 2, maar niet zo groot als de RTL iconen. Deze zijn in png format.
     * 99: Een door jou zelf geleverd icoon.
     * -1: Geen Icoon bron.
   * De locatie en naam van het icoon op de boven genoemde sites. Wanneer je zelf een icoon wilt invoegen, dan moet je hier de complete url invullen.  
