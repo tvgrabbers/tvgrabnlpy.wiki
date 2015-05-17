@@ -1,0 +1,28 @@
+
+[[ACTUAL INFO (in dutch)|actueel]]
+
+[[Dutch Home|Home]]  
+[[The available Logos|Logos]]  
+[Problems and Errors](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
+[Questions and Remarks](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
+[Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
+
+###Summary
+
+tv_grab_nl_py is an [XMLTV](http://xmltv.org)-compatible grabber for Dutch and Flemish television that uses [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [TeVeBlad.be](http://www.teveblad.be) and [RTL.nl](http://www.rtl.nl) as a source.
+
+
+Nice properties are:
+  * detailinformation is being cached
+  * category-information can be converted so that color-coding in the MythTV EPG works
+  * adjustable days to fetch the details
+  * links to [[channellogo's|Logos]] are automaticaly inserted
+
+Since version 2:
+  * multiple sources
+  * more channels
+  * more configurable
+  * up to 14 days of program information!
+  * partial season/episode information
+
+
