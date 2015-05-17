@@ -13,10 +13,10 @@ tv_grab_nl_py is an [XMLTV](http://xmltv.org)-compatible grabber for Dutch and F
 
 
 Nice properties are:
-  * detailinformation is being cached
+  * detail information is being cached
   * category-information can be converted so that color-coding in the MythTV EPG works
   * adjustable days to fetch the details
-  * links to [[channellogo's|Logos]] are automaticaly inserted
+  * links to [[channel-logo's|Logos]] are automatically inserted
 
 Since version 2:
   * multiple sources
