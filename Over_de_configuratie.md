@@ -347,7 +347,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Default: True  
  Vanaf versie 2.1.7  
 
-Schakel npo.nl voor superieure start/eindtijden voor de Nederlandse publieke NPO en regionale kanalen voor drie dagen uit of aan.  
+Schakel npo.nl voor superieure start/eindtijden voor de Nederlandse publieke NPO en regionale kanalen voor drie dagen uit of aan. Dit kan globaal of per kanaal.  
 Deze superieure tijden houden ook correcte eindtijden in, waarbij de programma-info/reclame breaks apart geprogrammeerd zijn! 
 
 ###mark_hd
