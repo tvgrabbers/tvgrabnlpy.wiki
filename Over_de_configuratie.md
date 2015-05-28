@@ -340,7 +340,17 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 
  Het aantal dagen dat van TeVeblad.be wordt opgehaald. Dit kan nooit groter zijn dan days.
  
-###mark_HD
+###use_npo
+ Locatie: Commandline. Algemeen, Kanaal  
+ Commandline: `--nouse-NPO , -N`  
+ Waarden: Boolean  
+ Default: True  
+ Vanaf versie 2.1.7  
+
+Schakel npo.nl voor superieure start/eindtijden voor de Nederlandse publieke NPO en regionale kanalen voor drie dagen uit of aan.  
+Deze superieure tijden houden ook correcte eindtijden in, waarbij de programma-info/reclame breaks apart geprogrammeerd zijn! 
+
+###mark_hd
  Locatie: Commandline. Algemeen, Kanaal  
  Commandline: `--mark-HD , -H`  
  Waarden: Boolean  
