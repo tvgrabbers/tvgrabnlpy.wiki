@@ -17,7 +17,7 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 
 ###Samenvatting
 
-tv_grab_nl_py is een [XMLTV](http://xmltv.org)-compatibele grabber voor Nederlandse en Vlaamse televisie die [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [TeVeBlad.be](http://www.teveblad.be) en [RTL.nl](http://www.rtl.nl) als bron gebruikt.
+tv_grab_nl_py is een [XMLTV](http://xmltv.org)-compatibele grabber voor Nederlandse en Vlaamse televisie die [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [TeVeBlad.be](http://www.teveblad.be), [RTL.nl](http://www.rtl.nl) en [NPO.nl](http://www.npo.nl) als bron gebruikt.
 
 Prettige eigenschappen zijn:
   * detailinformatie wordt gecached
