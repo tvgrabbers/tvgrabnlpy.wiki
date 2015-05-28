@@ -411,7 +411,37 @@ Deze superieure tijden houden ook correcte eindtijden in, waarbij de programma-i
  Default: het eerste niet blanko ID in de volgorde:3, 0, 1, 2 en voor de kanalen in groep 2 en 8: 2, 0, 1  
  Vanaf versie 2.1  
 
-  Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen TeVeblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default
+  Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen TeVeblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default.  
+Met de komst van de nieuwe bron `NPO.nl` vanaf versie 2.1.7, worden voor die kanalen altijd de begin en eindtijden van NPO.nl gebruikt. Deze zijn ver superieur. Deze kanalen zijn:
+
+    * NPO 1
+    * NPO 2
+    * NPO 3
+
+    * NPO Nieuws
+    * NPO Cultura
+    * NPO 101
+    * NPO Politiek
+    * NPO Best
+    * NPO Doc
+    * NPO Zapp Xtra
+    * NPO Humor TV
+
+    * Omrop Fryslan
+    * RTV Noord
+    * RTV Drenthe
+    * RTV Oost
+    * Omroep Gelderland
+    * Omroep Flevoland
+    * Omroep Brabant
+    * Regio TV Utrecht
+    * RTV NH
+    * Omroep West
+    * RTV Rijnmond
+    * L1 TV
+    * Omroep Zeeland
+
+Om een andere `prime_source` in te stellen zet je voor deze kanalen eerst [[use_npo|Over_de_configuratie#use_npo]] = False.
   
 ###append_tvgidstv  
  Locatie: Kanaal  
