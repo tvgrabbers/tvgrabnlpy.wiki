@@ -36,6 +36,7 @@
 [[slow|Over_de_configuratie#fast]]  
 [[slowdays|Over_de_configuratie#slowdays]]  
 [[tevedays|Over_de_configuratie#tevedays]]  
+[[use_npo (NIEUW in 2.1.7)|Over_de_configuratie#use_npo]]  
 [[use_utc|Over_de_configuratie#use_utc]]  
 [[verbose|Over_de_configuratie#quiet]]  
 [[version|Over_de_configuratie#version]]  
