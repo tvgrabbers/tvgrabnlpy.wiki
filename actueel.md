@@ -1,5 +1,7 @@
 #Actuele Info
 
+HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JOU IETS NIET, WIL JE EEN ANDER OUTPUT FORMAT, HEB JE EEN PRACHTIG IDEE? ga naar de [issues pagina](https://github.com/tvgrabbers/tvgrabnlpy/issues) en open een verzoek!
+
 [[Home|Home]]  
 [[Over de Installatie|Installatie]]  
 [[Over de configuratie|Over_de_configuratie]]  
@@ -12,10 +14,14 @@
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###Nieuwe versie 2.1.7
-Er waren al een paar Beta's langs gekomen, maar nu lijken de kinderziektes eruit. Op het laatste moment heb ik nog een kleine aanpassing gemaakt om een bug in mythfilldatabase te compenseren. Sport programma's met een episodenummer m.n. op RTL7 worden daar in een Serie veranderd. Deze episode nummers worden nu verwijderd.  
-De start en eind tijden voor de NPO zenders worden nu van npo.nl opgehaald. Deze lijken zeer accuraat en geven zelfs de reclame/programmainfo pauzes deels weer. Om dit uit te schakelen, zet je globaal of per kanaal use_npo op False  
-TeVeBlad.be is weer terug naar zijn oude pagina. Deze bevat iets volledigere episode informatie.  
-Je kunt nu voor van een kanaal twee verschillende listings creëren, een met HD tagging en een zonder. De eerste krijgt dan "-hd" achter het xmltvID gevoegd.
+Er waren al een paar Beta's langs gekomen, maar nu lijken de kinderziektes eruit. Op het laatste moment heb ik nog een kleine aanpassing gemaakt om een bug in mythfilldatabase te compenseren. Sport programma's met een episodenummer m.n. op RTL7 worden daar in een Serie veranderd. Deze episode nummers worden nu verwijderd. Ik kijk weinig sport, dus het was me nooit opgevallen.  
+De start en eind tijden voor de NPO zenders worden nu van npo.nl opgehaald. Deze lijken zeer accuraat en geven zelfs de reclame/programmainfo pauzes deels weer. Om dit uit te schakelen, zet je globaal of per kanaal [[use_npo|Over_de_configuratie#use_npo]] op False  
+TeVeblad.be is weer terug naar zijn oude pagina. Deze bevat iets volledigere episode informatie.  
+Je kunt nu voor van een kanaal tegelijkertijd twee verschillende listings creëren, een met HD tagging en een zonder. De eerste krijgt dan "-hd" achter het xmltvID gevoegd. Zet daartoe [[add_hd_id|Over_de_configuratie#add_hd_id]] voor dat kanaal op True. Een eventuele waarde voor [[mark_hd|Over_de_configuratie#mark_hd]] wordt genegeerd.  
+Toegevoegd zijn verder (deze info was tot nu toe nog niet geïmplementeerd):  
+  * Kijkwijzer info van TVgids.nl en RTL.nl  
+  * imdb start-rating van TVgids.tv  
+  * country, original title, new, last-chance en premiere van TeVeblad.be  
 
 ###Versie 2.1.6 nu stabiel
 Met extra [[kanaal iconen|Logos]] van Ziggo/UPC en [[een voorbeeld van een flexibel script|Voorbeeld_flexibel_script]]  
