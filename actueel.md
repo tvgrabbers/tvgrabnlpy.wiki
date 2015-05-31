@@ -11,6 +11,12 @@
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###Nieuwe versie 2.1.7
+Er waren al een paar Beta's langs gekomen, maar nu lijken de kinderziektes eruit. Op het laatste moment heb ik nog een kleine aanpassing gemaakt om een bug in mythfilldatabase te compenseren. Sport programma's met een episodenummer m.n. op RTL7 worden daar in een Serie veranderd. Deze episode nummers worden nu verwijderd.  
+De start en eind tijden voor de NPO zenders worden nu van npo.nl opgehaald. Deze lijken zeer accuraat en geven zelfs de reclame/programmainfo pauzes deels weer. Om dit uit te schakelen, zet je globaal of per kanaal use_npo op False  
+TeVeBlad.be is weer terug naar zijn oude pagina. Deze bevat iets volledigere episode informatie.  
+Je kunt nu voor van een kanaal twee verschillende listings creëren, een met HD tagging en een zonder. De eerste krijgt dan "-hd" achter het xmltvID gevoegd.
+
 ###Versie 2.1.6 nu stabiel
 Met extra [[kanaal iconen|Logos]] van Ziggo/UPC en [[een voorbeeld van een flexibel script|Voorbeeld_flexibel_script]]  
 
