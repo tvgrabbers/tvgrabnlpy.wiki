@@ -15,7 +15,8 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 
 ###15 juni 2015
 Ik heb zojuist geconstateerd, dat zowel npo.nl als de tvgids.tv details falen. Ik onderzoek momenteel de oorzaken. Tot nadere orde wordt geadviseerd slowdays = 4 te gebruiken. use_npo = False werkte niet. Om deze tot nader orde op False te kunnen zetten en de huidige foutmeldingen te vermijden, dien je naar [versie 2.1.8](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest) te upgraden.  
-Een fix for the tvgids.tv failure is nu the downloaden [versie 2.1.9-beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.9-p20150616)  
+Een fix for the tvgids.tv failure is nu te downloaden [versie 2.1.9-beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.9-p20150616)  
+De NPO pagina is verdwenen, maar er is een alternatief. De analyse gaat even tijd kosten. Hij kent helaas niet de correcte eindtijden, maar mogelijk kan ik van daaruit ook de 6 NPO radio zenders meenemen.
 
 ###Nieuwe versie 2.1.7
 Er waren al een paar Beta's langs gekomen, maar nu lijken de kinderziektes eruit. Op het laatste moment heb ik nog een kleine aanpassing gemaakt om een bug in mythfilldatabase te compenseren. Sport programma's met een episodenummer m.n. op RTL7 worden daar in een Serie veranderd. Deze episode nummers worden nu verwijderd. Ik kijk weinig sport, dus het was me nooit opgevallen.  
