@@ -59,7 +59,7 @@ Dat mag helaas niet, vanwege een juridisch ronduit ingewikkelde situatie in Nede
 In principe werkt het op alle platformen waar Python aanwezig is. In de praktijk worden Linux, BSD en Mac OS X ondersteunt. Windows zal in de praktijk nog problemen opleveren, maar we zijn zeker geïnteresseerd om het te ondersteunen. Meldt je tips en ervaringen bij de issues.
 
 ###Met welke versies van Python werkt het script?
-Op dit moment met versies 2.6 en 2.7. We streven er naar dat het script ook met Python 3 (Py3k) werkt, maar dat is op dit moment nog niet het geval.
+De oude pre versie werkte met 2.6 en 2.7. Versie 2 en hoger alleen met 2.7. We streven er naar dat het script ook met Python 3 (Py3k) werkt, maar dat is op dit moment nog niet het geval. 
 
 ###Ik krijg maar gegevens voor 3 dagen binnen
 Dit is helaas een beperking van de Nederlandse TV gids aanbieders. TV gids leverde tot 7 dagen vooruit, maar dat is helaas niet meer zo. De situatie rondom programmagegevens in Nederland is ronduit ingewikkeld. Als je even hebt, moet je dit rapport maar eens lezen: http://www.rijksoverheid.nl/documenten-en-publicaties/notas/2011/06/17/is-er-nog-iets-op-tv.html. Met versie 2 kan door het combineren van verschillende bronnen deels tot 14 dagen gegevens opgehaald worden.
