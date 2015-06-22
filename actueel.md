@@ -13,6 +13,9 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###22 juni 2015
+Een beta met een vernieuwde npo fetch staat klaar: [versie 2.1.9-beta-3](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.9-p20150621) Wanneer het nu een backup cache bestand aantreft, probeert het dit nu ook te herstellen. Als laatste is er een detectie voor een nieuw probleem. tvgids.nl plaatst er nu een complete andere pagina tussen om je te vragen over cookies. Bij de eerste detectie wordt nu teruggevallen op de json pagina. Ik kijk nog of en hoe ik deze bevestiging kan emuleren.
+
 ###15 juni 2015
 Ik heb zojuist geconstateerd, dat zowel npo.nl als de tvgids.tv details falen. Ik onderzoek momenteel de oorzaken. Tot nadere orde wordt geadviseerd slowdays = 4 te gebruiken. use_npo = False werkte niet. Om deze tot nader orde op False te kunnen zetten en de huidige foutmeldingen te vermijden, dien je naar [versie 2.1.8](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest) te upgraden.  
 Een fix for the tvgids.tv failure is nu te downloaden [versie 2.1.9-beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.9-p20150616)  
