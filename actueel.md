@@ -14,7 +14,7 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###22 juni 2015
-Een beta met een vernieuwde npo fetch staat klaar: [versie 2.1.9-beta-5](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.9-p20150625) Wanneer het nu een backup cache bestand aantreft, probeert het dit nu ook te herstellen. Als laatste is er een detectie voor een nieuw probleem. tvgids.nl plaatst er nu een complete andere pagina tussen om je te vragen over cookies. Bij de eerste detectie wordt nu teruggevallen op de json pagina. Ik kijk nog of en hoe ik deze bevestiging kan emuleren.  
+Een beta met een vernieuwde npo fetch staat klaar: [versie 2.1.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.9) Wanneer het nu een backup cache bestand aantreft, probeert het dit nu ook te herstellen. Als laatste is er een detectie voor een nieuw probleem. tvgids.nl plaatst er nu een complete andere pagina tussen om je te vragen over cookies. Bij de eerste detectie wordt nu teruggevallen op de json pagina. Ik kijk nog of en hoe ik deze bevestiging kan emuleren.  
 Enkele fixes toegevoegd.
 
 ###15 juni 2015
