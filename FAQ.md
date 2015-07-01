@@ -131,5 +131,18 @@ NPO 1;1;1;nederland-1;;npo-1;2;1165799/npo-1.jpg
 ###Ik zie in het log steeds '`Cannot open url http://www.tvgids.nl/programma/18066320/: Internal Server Error`' fouten langs komen. Wat betekent dit?
 Om de een of andere reden geeft tvgids.nl in het overzicht detail pagina's aan, die niet bestaan. Dit resulteert in deze fout. Bij tvgids.tv is de fout iets helderder: '`Cannot open url http://www.tvgids.tv/tv//12989184: Not Found`'. Dit heeft te maken met hoe zij dit afvangen en welke fout zij terugsturen.
 
+###TvHeadend rapporteert dat het xml malformed is:/usr/bin/tv_grab_nl: htsmsg_xml_deserialize error
+
+TvHeadend blijkt de --output optie niet te gebruiken. Daardoor kan het gebeuren dat er logberichten door de output heenkomen. Met dank aan Paul Sijben hier een kort workaround script:  
+```
+#!/bin/bash
+tv_grab_nl.py $@ --output /tmp/tv_out.xml
+if [ $? == 0 ]; then
+    cat /tmp/tv_out.xml
+fi
+```
+Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`  
+Het betekent wel dat je behalve de XMLTV output geen enkele output krijgt. Dus als je het met hand draait, kun je beter tv_grab_nl_py direct aanroepen en je moet het log regelmatig controleren.
+
 ###Ik heb een andere vraag, maar deze staat hier niet vermeld.
 Als je een probleem hebt of bepaalde functionaliteit mist, kan je het beste terecht bij de [Issues Tracker](https://github.com/tvgrabbers/tvgrabnlpy/issues), als je een andere vraagt hebt, kan je je vraag ook op de [mailing lijst](https://groups.google.com/forum/#!forum/tvgrabnlpy) zetten.
