@@ -18,7 +18,9 @@ TvHeadend blijkt de --output optie niet te gebruiken. Daardoor kan het gebeuren 
 ```
 #!/bin/bash
 tv_grab_nl.py $@ --output /tmp/tv_out.xml
-cat /tmp/tv_out.xml
+if [ $? == 0 ]; then
+    cat /tmp/tv_out.xml
+fi
 ```
 Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`
 
