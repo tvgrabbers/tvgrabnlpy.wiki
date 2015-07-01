@@ -86,7 +86,7 @@ chmod 755 /PATH/TO/tv_grab_nl_py
 Jazeker, maar hou er rekening mee dat er in de development versie nog wat bugs kunnen zitten. Gebruik deze alleen als je ook op de [mailing lijst](https://groups.google.com/forum/#!forum/tvgrabnlpy) geabonneerd bent en de ontwikkelingen kan volgen. Vervang de URL in het vorige script door: http://tvgrabnlpy.googlecode.com/git/tv_grab_nl.py
 Maar je kan net zo goed de source repository zelf repliceren:
 ```
-git clone https://code.google.com/p/tvgrabnlpy/
+git clone https://github.com/tvgrabbers/tvgrabnlpy
 ```
 en daarna dagelijks:
 ```
