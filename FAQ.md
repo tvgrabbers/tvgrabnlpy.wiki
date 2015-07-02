@@ -136,13 +136,16 @@ Om de een of andere reden geeft tvgids.nl in het overzicht detail pagina's aan, 
 TvHeadend blijkt de --output optie niet te gebruiken. Daardoor kan het gebeuren dat er logberichten door de output heenkomen. Met dank aan Paul Sijben hier een kort workaround script:  
 ```
 #!/bin/bash
-tv_grab_nl.py $@ --output /tmp/tv_out.xml
-if [ $? == 0 ]; then
-    cat /tmp/tv_out.xml
+
+XML_OUT=${HOME}/tv_out.xml
+[ -f $XML_OUT ] && rm -f $XML_OUT
+/home/tv_grab_nl.py $@ --output $XML_OUT
+
+if [ $? == 0 -a -f $XML_OUT ]; then
+    cat $XML_OUT
 fi
 ```
-Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`  
-Het betekent wel dat je behalve de XMLTV output geen enkele output krijgt. Dus als je het met hand draait, kun je beter tv_grab_nl_py direct aanroepen en je moet het log regelmatig controleren.
+Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`. Zoals je ziet heb ik het python script buiten het pad gezet. Anders zie je ze allebij.  
 
 ###Ik heb een andere vraag, maar deze staat hier niet vermeld.
 Als je een probleem hebt of bepaalde functionaliteit mist, kan je het beste terecht bij de [Issues Tracker](https://github.com/tvgrabbers/tvgrabnlpy/issues), als je een andere vraagt hebt, kan je je vraag ook op de [mailing lijst](https://groups.google.com/forum/#!forum/tvgrabnlpy) zetten.
