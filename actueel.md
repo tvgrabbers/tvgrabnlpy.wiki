@@ -17,12 +17,16 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 TvHeadend blijkt de --output optie niet te gebruiken. Daardoor kan het gebeuren dat er logberichten door de output heenkomen. Met dank aan Paul Sijben hier een kort workaround script:  
 ```
 #!/bin/bash
-tv_grab_nl.py $@ --output /tmp/tv_out.xml
-if [ $? == 0 ]; then
-    cat /tmp/tv_out.xml
+
+XML_OUT=${HOME}/tv_out.xml
+[ -f $XML_OUT ] && rm -f $XML_OUT
+/home/tv_grab_nl.py $@ --output $XML_OUT
+
+if [ $? == 0 -a -f $XML_OUT ]; then
+    cat $XML_OUT
 fi
 ```
-Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`
+Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`. Zoals je ziet heb ik het python script buiten het pad gezet. Anders zie je ze allebij.
 
 ###22 juni 2015
 Een beta met een vernieuwde npo fetch staat klaar: [versie 2.1.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.9) Wanneer het nu een backup cache bestand aantreft, probeert het dit nu ook te herstellen. Als laatste is er een detectie voor een nieuw probleem. tvgids.nl plaatst er nu een complete andere pagina tussen om je te vragen over cookies. Bij de eerste detectie wordt nu teruggevallen op de json pagina. Ik kijk nog of en hoe ik deze bevestiging kan emuleren.  
