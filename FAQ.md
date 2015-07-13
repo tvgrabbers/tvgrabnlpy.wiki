@@ -146,6 +146,7 @@ if [ $? == 0 -a -f $XML_OUT ]; then
 fi
 ```
 Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`. Zoals je ziet heb ik het python script buiten het pad gezet. Anders zie je ze allebij.  
+Vanaf versie 2.1.10 is dit scriptje deel van het pakket. Vanaf versie 2.2, die een dezer dagen komt, is het niet meer nodig.
 
 ###Ik heb een andere vraag, maar deze staat hier niet vermeld.
 Als je een probleem hebt of bepaalde functionaliteit mist, kan je het beste terecht bij de [Issues Tracker](https://github.com/tvgrabbers/tvgrabnlpy/issues), als je een andere vraagt hebt, kan je je vraag ook op de [mailing lijst](https://groups.google.com/forum/#!forum/tvgrabnlpy) zetten.
