@@ -26,7 +26,8 @@ if [ $? == 0 -a -f $XML_OUT ]; then
     cat $XML_OUT
 fi
 ```
-Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`. Zoals je ziet heb ik het python script buiten het pad gezet. Anders zie je ze allebij.
+Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`. Zoals je ziet heb ik het python script buiten het pad gezet. Anders zie je ze allebij.  
+Vanaf versie 2.1.10 is dit scriptje deel van het pakket. Vanaf versie 2.2, die een dezer dagen komt, is het niet meer nodig.
 
 ###22 juni 2015
 Een beta met een vernieuwde npo fetch staat klaar: [versie 2.1.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.9) Wanneer het nu een backup cache bestand aantreft, probeert het dit nu ook te herstellen. Als laatste is er een detectie voor een nieuw probleem. tvgids.nl plaatst er nu een complete andere pagina tussen om je te vragen over cookies. Bij de eerste detectie wordt nu teruggevallen op de json pagina. Ik kijk nog of en hoe ik deze bevestiging kan emuleren.  
