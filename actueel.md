@@ -25,7 +25,8 @@ Voorlopig is deze versie nog in ontwikkeling, maar ik wil hem jullie niet onthou
 
 
 ###Hoge CPU belasting
-In het verleden is vaker opgemerkt dat een 'hang' vaak samen gaat met een hoge CPU belasting. Dankzij Frans Glorie is de oorzaak geïdentificeerd. in de laatste beta van [versie 2.1.10](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.10-p20150811) is dit opgelost en is de interne communicatie verbeterd. Ook zijn een aantal redenen voor vastlopers geïdentificeerd. Dit resulteert dus ook in een betere stabiliteit. Als er in de komende week geen nieuwe problemen opduiken gaat deze versie stabiel.
+In het verleden is vaker opgemerkt dat een 'hang' vaak samen gaat met een hoge CPU belasting. Dankzij Frans Glorie is de oorzaak geïdentificeerd. in de laatste beta van [versie 2.1.10](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.10) is dit opgelost en is de interne communicatie verbeterd. Ook zijn een aantal redenen voor vastlopers geïdentificeerd. Dit resulteert dus ook in een betere stabiliteit. Als er in de komende week geen nieuwe problemen opduiken gaat deze versie stabiel.  
+Deze is nu stabiel verklaard.
 
 ###TvHeadend
 TvHeadend blijkt de --output optie niet te gebruiken. Daardoor kan het gebeuren dat er logberichten door de output heenkomen. Met dank aan Paul Sijben hier een kort workaround script:  
