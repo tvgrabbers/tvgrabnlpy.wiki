@@ -13,6 +13,17 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###Eerste Alfa test versie 2.2.0
+Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150817) te downloaden. Hieraan is veel vernieuwd.  
+ * Vernieuwde log module
+ * Verbeterde configuratie, waardoor eenvoudiger nieuwe bronnen toegevoegd kunnen worden. Je kunt elke bron geheel of per kanaal deactiveren met de `disable-source` en `disable-detail-source` opties. Met de opties `--show-source`, `--show-detail-source` en `--show-logo-source` kun je de beschikbare bronnen zien.
+ * Beter stabiliteit met uiteraard alle verbeteringen uit versie 2.1.
+ * Een nieuwe bron `horizon.tv` van Ziggo
+ * De cache wordt nu als een sqlite database opgeslagen. De eerste keer wordt de oude geconverteerd. Dit duurt enige minuten. Ook wordt de configuratie geconverteerd. Maak dus een backup van je oude configuratie.
+ * En meer.  
+Voorlopig is deze versie nog in ontwikkeling, maar ik wil hem jullie niet onthouden.
+
+
 ###Hoge CPU belasting
 In het verleden is vaker opgemerkt dat een 'hang' vaak samen gaat met een hoge CPU belasting. Dankzij Frans Glorie is de oorzaak geïdentificeerd. in de laatste beta van [versie 2.1.10](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.1.10-p20150811) is dit opgelost en is de interne communicatie verbeterd. Ook zijn een aantal redenen voor vastlopers geïdentificeerd. Dit resulteert dus ook in een betere stabiliteit. Als er in de komende week geen nieuwe problemen opduiken gaat deze versie stabiel.
 
