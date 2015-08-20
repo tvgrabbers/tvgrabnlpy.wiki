@@ -13,6 +13,9 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###[Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met de oplossing voor het cookie block
+Drie dagen na het stabiel verklaren van 2.1.10 is er [Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met een hele kleine fix waardoor de uitgebreidere tvgids.nl html detailpagina's weer opgehaald kunnen worden. Een kleine modifier als toevoeging aan de url blijkt genoeg te zijn om de blokkende pop-up te voorkomen.
+
 ###Eerste Alfa test versie 2.2.0
 Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150817) te downloaden. Hieraan is veel vernieuwd.  
  * Vernieuwde log module
