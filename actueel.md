@@ -17,13 +17,16 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 Drie dagen na het stabiel verklaren van 2.1.10 is er [Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met een hele kleine fix waardoor de uitgebreidere tvgids.nl html detailpagina's weer opgehaald kunnen worden. Een kleine modifier als toevoeging aan de url blijkt genoeg te zijn om de blokkende pop-up te voorkomen.
 
 ###Eerste Alfa test versie 2.2.0
-Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150817) te downloaden. Hieraan is veel vernieuwd.  
+Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150823) te downloaden. Hieraan is veel vernieuwd.  
  * Vernieuwde log module
- * Verbeterde configuratie, waardoor eenvoudiger nieuwe bronnen toegevoegd kunnen worden. Je kunt elke bron geheel of per kanaal deactiveren met de `disable-source` en `disable-detail-source` opties. Met de opties `--show-source`, `--show-detail-source` en `--show-logo-source` kun je de beschikbare bronnen zien.
+ * Verbeterde configuratie, waardoor eenvoudiger nieuwe bronnen toegevoegd kunnen worden. Je kunt elke bron geheel of per kanaal deactiveren met de [[disable_source|Over_de_configuratie#disable_source]] en [[disable_detail_source|Over_de_configuratie#disable_detail_source]] opties. Met de opties [[--show-sources|Over_de_configuratie#show-sources]] , [[--show-detail-sources|Over_de_configuratie#show-detail-sources]] en [[--show-logo-sources|Over_de_configuratie#show-logo-sources]]  kun je de beschikbare bronnen zien.
  * Beter stabiliteit met uiteraard alle verbeteringen uit versie 2.1.
  * Een nieuwe bron `horizon.tv` van Ziggo
- * De cache wordt nu als een sqlite database opgeslagen. De eerste keer wordt de oude geconverteerd. Dit duurt enige minuten. Ook wordt de configuratie geconverteerd. Maak dus een backup van je oude configuratie.
+ * thetvdb.com lookup voor ontbrekende seizoennummers op horizon.tv
+ * De cache wordt nu als een sqlite database opgeslagen. De eerste keer wordt de oude geconverteerd. Dit duurt enige minuten. Ook wordt de configuratie geconverteerd. Maak dus een backup van je oude configuratie. Hierin worden ook ttvdb data en kanaal gegevens gecached.
+ * Verder nieuwe opties: [[clear_ttvdb|Over_de_configuratie#clear_ttvdb]] en [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]].
  * En meer.  
+
 Voorlopig is deze versie nog in ontwikkeling, maar ik wil hem jullie niet onthouden.
 
 
