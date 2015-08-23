@@ -18,6 +18,8 @@ In versie 2 kan je de meeste commandline opties ook in het configuratie bestand 
 In versie 2.1 kun je nu ook op kanaal niveau de nodige zaken instellen. Om te beginnen, waar je de programma gegevens en de kanaal iconen vandaan haalt, maar ook een deel van de algemene opties plus een paar nieuwe.  
 Dit betekent dat je bepaalde opties naast de standaard instellingen op verschillend plaatsen en niveaus kunt instellen. Bovendien weigert het programma illegale instellingen en vervangt die dan door een instelling op een lager niveau.
 
+In versie 2.2 is dit nog wat verfijnt.
+
 Welke instelling wordt er nu uiteindelijk gebruikt? En waar moet ik ze veranderen om het gewenste resultaat te krijgen?
 
 De eerste vraag kun je beantwoorden door in je log bestand te kijken. Daarin worden alle algemene instellingen vermeld, plus alle daarvan afwijkende kanaal instellingen. Om antwoord te kunnen geven op de tweede vraag moet je de rangorde van de verschillende instellingen kennen.  
@@ -194,6 +196,7 @@ Toon een lijst van de beschikbare logo bronnen met hun ID
   * 16 Toon het ophalen van de detail pagina's in het log
   * 32 Log de resultaten van het samenvoegen van de verschillende bronnen (zie [[match_log_level|Over_de_configuratie#match_log_level]] hieronder)
   * 64 Log alle titel manipulaties volgens de tabellen in [[tv_grab_nl_py.set|Over_de_configuratie#tv_grab_nl_pyset]]
+  * 128 log alle thetvdb.com failures
   
 ###match_log_level  
  Locatie: Algemeen  
