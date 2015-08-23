@@ -22,7 +22,7 @@ Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlp
  * Verbeterde configuratie, waardoor eenvoudiger nieuwe bronnen toegevoegd kunnen worden. Je kunt elke bron geheel of per kanaal deactiveren met de [[disable_source|Over_de_configuratie#disable_source]] en [[disable_detail_source|Over_de_configuratie#disable_detail_source]] opties. Met de opties [[--show-sources|Over_de_configuratie#show-sources]] , [[--show-detail-sources|Over_de_configuratie#show-detail-sources]] en [[--show-logo-sources|Over_de_configuratie#show-logo-sources]]  kun je de beschikbare bronnen zien.
  * Beter stabiliteit met uiteraard alle verbeteringen uit versie 2.1.
  * Een nieuwe bron `horizon.tv` van Ziggo
- * thetvdb.com lookup voor ontbrekende seizoennummers op horizon.tv
+ * thetvdb.com lookup voor ontbrekende seizoennummers op horizon.tv. Dit gebruikt MythTV functionaliteit en werkt dus uitsluitend wanneer de MythTV python-bindings geïnstalleerd zijn.
  * De cache wordt nu als een sqlite database opgeslagen. De eerste keer wordt de oude geconverteerd. Dit duurt enige minuten. Ook wordt de configuratie geconverteerd. Maak dus een backup van je oude configuratie. Hierin worden ook ttvdb data en kanaal gegevens gecached.
  * Verder nieuwe opties: [[clear_ttvdb|Over_de_configuratie#clear_ttvdb]] en [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]].
  * En meer.  
