@@ -60,7 +60,8 @@ Een typische regel ziet er als volgt uit:
 ```
 NPO 2;1;2;nederland-2;;npo-2;2;1165803/npo-2.jpg
 ```
-Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7 ‘;’s bevat wordt genegeerd!
+Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7 ‘;’s bevat wordt genegeerd!  
+Vanaf versie 2.2 is dit iets genuanceerder. De eerste twee en de laatste twee liggen vast. Daar tussen in bevinden zich 1 of meer ID's.
   * De eerste is de naam van het kanaal. Deze naam wordt in de xml output gebruikt en kun je naar behoefte aanpassen. Zolang er maar geen ‘;’s in voor komen. Standaard wordt de naam die de eerste bron levert, gebruikt.
   * De groep:  Dit wordt voornamelijk gebruikt om de kanalen in de configuratie te groeperen. Je kunt dit rustig veranderen. Bij een volgende scan wordt dit kanaal dan in de nieuwe groep geplaatst. Daarnaast wordt dit gebruikt om de Vlaamse kanalen te herkennen. Voor kanalen in groep 2 en 8 wordt standaard (dus als je de optie [[prime_source|Over_de_configuratie#prime_source]] niet hebt ingesteld) TeVeblad.be voor de begin en eind tijden gebruikt.
     * 1 'Nederlands',
@@ -91,14 +92,15 @@ Je kunt een kanaal verwijderen door, of de regel te verwijderen, of een hekje (�
 
 **`[Channel <kanaal-ID>]`**  
 Hier kun je per kanaal de opties instellen.  
-Het kanaal ID moet altijd het eerste niet blanco ID zijn. Anders wordt het niet herkend.  
+Het kanaal ID moet altijd het eerste niet blanco ID zijn. Anders wordt het niet herkend. Vanaf versie 2.2 kan dit elk ID of de naam zijn.  
 Deze secties moeten altijd na de voorgaande twee komen. De actieve kanalen en de standaard instellingen moeten bekend zijn!  
 Secties voor niet geactiveerde kanalen kun je rustig laten staan. Ze worden genegeerd.  
 
 Secties en opties kunnen zonder problemen meerdere keren voorkomen. De laatste optie geldt. De volgorde is dus van belang. Kanaal specifieke instellingen kunnen pas herkend worden, nadat het kanaal in een `[Channels]` sectie is gedefinieerd. En algemene instellingen in een `[Configuration]` sectie overrulen alle eerdere regels met deze opties.  
 Er is echter één maar. Op het moment dat een regel met een kanaal definitie wordt gelezen, dan wordt dit kanaal ingesteld met de op dat moment bekende algemene instellingen. Een latere wijziging van een algemene instelling, die je ook apart voor een kanaaal kunt instellen, heeft op de al ingestelde kanalen geen invloed.  
 Theoretisch kan je, nadat je de algemene instellingen gedefiniëerd hebt, voor elk kanaal een aparte `[Channels]` sectie definiëren met de kanaal definitie gevolgd door de `[Channel <kanaal-ID>]` sectie met de specifieke kanaal instellingen. Je kunt ook de `[Channel <kanaal-ID>]` secties niet gebruiken en de kanalen groeperen voorafgegaan door hun eigen `[Configuration]` sectie. Je kunt dan wel de drie opties, die je alleen voor kanaal configuratie kunt gebruiken, niet gebruiken.  
-Je kunt altijd in het log checken welke nu de echte instellingen zijn, waarbij de kanaalinstellingen, die gelijk zijn aan de uiteindelijke algemene instellingen, overgeslagen worden. 
+Je kunt altijd in het log checken welke nu de echte instellingen zijn, waarbij de kanaalinstellingen, die gelijk zijn aan de uiteindelijke algemene instellingen, overgeslagen worden.  
+**Vanaf versie 2.2** wordt eerst alles ingelezen, alvorens er iets geïnterpreteerd wordt. De volgorde is dus niet langer belangrijk. Een optie die een tweede keer in de zelfde sectie voor komt overschrijft een eerdere.
 
 ##De opties op een rij
 Voor de boolean opties betekent: geen waarde, True, On of 1 dat deze aan staat. Alle andere waarden betekenen uit. Op de commandline zet het toevoegen van de optie de waarde doorgaans van False op True. Voor sommige zijn er ook tegengestelde opties die de waarde van True op False zetten. Deze kun je niet in het configuratiebestand gebruiken!  
@@ -156,8 +158,27 @@ wordt door MythTV gebruikt en retourneert:
 ```
 allatonce
 ```
+###show-sources
+ Locatie: Commandline  
+ Commandline: `--show-sources`  
+ Vanaf versie 2.2.0  
+ 
+ Toon een lijst van de beschikbare bronnen met hun ID
 
-  
+###show-detail-sources
+ Locatie: Commandline
+ Commandline: `--show-detail-sources`  
+ Vanaf versie 2.2.0  
+
+Toon een lijst van de beschikbare detail bronnen met hun ID
+
+###show-logo-sources
+ Locatie: Commandline  
+ Commandline: `--show-logo-sources`  
+ Vanaf versie 2.2.0  
+
+Toon een lijst van de beschikbare logo bronnen met hun ID
+ 
 ###log_level  
  Locatie: Algemeen  
  Waarden: (integer) 0-127  
@@ -236,7 +257,8 @@ Sla de huidige opties op in het configuratiebestand
  Waarden: Pad en bestandsnaam of None  
  Default: `[HOME]/.xmltv/program_cache`
 
-Gebruik dit cache bestand. Wanneer je hier ‘None’ geeft, dan wordt de cache uitgeschakeld.
+Gebruik dit cache bestand. Wanneer je hier ‘None’ geeft, dan wordt de cache uitgeschakeld.  
+Voor de sqlite database, die vanaf versie 2.2 gebruikt wordt, wordt `.db` achter de opgegeven naam geplakt.
   
 ###clean_cache
  Locatie: Commandline  
@@ -252,9 +274,20 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Waarden: Boolean  
  Default: False  
  
- Verwijder alle gegevens uit de cache. Dit heeft het zelfde effect als het cache bestand verwijderen 
+ Verwijder alle gegevens uit de cache. Dit heeft het zelfde effect als het cache bestand verwijderen  
+ Vanaf versie 2.0 is de cache een sqlite database. Hierin staan naast de cache ook andere gegevens, zoals voor de ttvdb lookup en kanaal gegevens. Het is dus beter om deze optie te gebruiken in plaats van het bestand te wissen
+
+###clear_ttvdb
+ Locatie: Commandline  
+ Commandline: `--clear_ttvdb`  
+ Waarden: Boolean  
+ Vanaf versie 2.2.0  
+ 
+ Wis alle in de database opgeslagen ttvdb gegevens.  
+ Bij elke aanvraag wordt eerst in de database gekeken. Wanneer deze serie niet bekend is dan gebeurt er een lookup op de thetvdb.com site. Wordt de serie niet gevonden dan wordt er een leeg record met de huidige datum opgeslagen. Dit zodat deze niet steeds weer opnieuw opgevraagd wordt. Wanneer er een ID gevonden wordt, dan wordt alle episode informatie in de database opgeslagen. Wanneer een ID record meer dan 30 dagen oud is dan wordt alles weer opnieuw opgevraagd.
 
 ###cache_save_interval
+ **Deprecated vanaf 2.2.0** is met de sqlite database niet meer van tyoepassing  
  Locatie: Commandline. Algemeen  
  Commandline: `--cache-save-interval ,-S <aantal>`  
  Waarden: een integer waarde  
@@ -341,6 +374,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Het aantal dagen dat van TeVeblad.be wordt opgehaald. Dit kan nooit groter zijn dan days.
  
 ###use_npo
+ **Deprecated vanaf 2.2.0** gebruik [[disable_source 4|Over_de_configuratie#disable_source]]  
  Locatie: Commandline. Algemeen, Kanaal  
  Commandline: `--nouse-NPO , -N`  
  Waarden: Boolean  
@@ -349,6 +383,88 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 
 Schakel npo.nl voor superieure start/eindtijden voor de Nederlandse publieke NPO en regionale kanalen voor drie dagen uit of aan. Dit kan globaal of per kanaal.  
 Deze superieure tijden houden ook correcte eindtijden in, waarbij de programma-info/reclame breaks apart geprogrammeerd zijn! 
+
+###disable_source
+ Locatie: Commandline. Algemeen, Kanaal  
+ Commandline: `--disable-source <ID>`  
+ Waarden: Integer  
+ Default: None  
+ Vanaf versie 2.2.0  
+ 
+ Deze optie kan meerdere malen meegegeven worden en op alle drie de niveaus. Steeds om een bron uit te schakelen. Voor alles kanalen of voor één kanaal. Met [[--show-sources|Over_de_configuratie#show-sources]] krijg je een lijst van de sources.
+
+###disable_detail_source
+ Locatie: Commandline. Algemeen, Kanaal  
+ Commandline: `--disable-detail-source <ID>`  
+ Waarden: Integer  
+ Default: None  
+ Vanaf versie 2.2.0  
+
+Deze optie kan meerdere malen meegegeven worden en op alle drie de niveaus. Steeds om een detail bron uit te schakelen. Voor alles kanalen of voor één kanaal. Met [[--show-detail-sources|Over_de_configuratie#show-detail-sources]] krijg je een lijst van de sources.
+
+###prime_source
+ Locatie: Kanaal  
+ Waarden: (integer) -1-3  
+ Default: het eerste niet blanko ID in de volgorde:3, 0, 1, 2 en voor de kanalen in groep 2 en 8: 2, 0, 1  
+ Vanaf versie 2.1  
+
+  Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen TeVeblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default.  
+Met de komst van de nieuwe bron `NPO.nl` vanaf versie 2.1.7, worden voor die kanalen altijd de begin en eindtijden van NPO.nl gebruikt. Deze zijn ver superieur. Deze kanalen zijn:
+
+    * NPO 1
+    * NPO 2
+    * NPO 3
+
+    * NPO Nieuws
+    * NPO Cultura
+    * NPO 101
+    * NPO Politiek
+    * NPO Best
+    * NPO Doc
+    * NPO Zapp Xtra
+    * NPO Humor TV
+
+    * Omrop Fryslan
+    * RTV Noord
+    * RTV Drenthe
+    * RTV Oost
+    * Omroep Gelderland
+    * Omroep Flevoland
+    * Omroep Brabant
+    * Regio TV Utrecht
+    * RTV NH
+    * Omroep West
+    * RTV Rijnmond
+    * L1 TV
+    * Omroep Zeeland
+
+Om een andere `prime_source` in te stellen zet je voor deze kanalen eerst [[use_npo|Over_de_configuratie#use_npo]] = False. **m. i. v. versie 2.2 niet meer van toepassing**
+  
+###append_tvgidstv  
+ Locatie: Kanaal  
+ Waarden: Boolean  
+ Default: True  
+ Vanaf versie 2.1  
+ 
+  Wanneer een kanaal zowel op TVgids.nl en op TVgids.tv beschikbaar is, dan worden voor de eerste vier dagen geen gegevens van TVgids.tv gehaald. Feitelijk kijkt de TVgids.tv thread voor elke fetch of die dag al op TVgids.nl beschikbaar is. Voor het eerste kanaal is er dus enige overlap. Voor met name Veronica wil je dit niet. Veronica deelt een kanaal met Disney XD. Op TVgids.nl worden hierover geen details gegeven. Op TVgids.tv wel!
+  
+###prefered_description
+ Locatie: Kanaal  
+ Waarden: (integer) -1-3  
+ Default: De langste beschrijving die is aangetroffen  
+ Vanaf versie 2.1.5  
+ 
+Sorry voor de spelfout, maar die zag ik pas na de commit.  
+Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit de beschrijving op TVgids.nl. Wanneer je voor een kanaal de voorkeur geeft aan een bepaalde bron, dan stel je dat hiermee in. Wanneer deze niet leeg is, dan wordt deze gebruikt. Anders wordt de langst beschikbare gebruikt.
+
+###disable_ttvdb
+ Locatie: Commandline. Algemeen, Kanaal  
+ Commandline: `--disable-ttvdb`  
+ Waarden: Boolean  
+ Default: False  
+ Vanaf versie 2.2.0  
+ 
+ De nieuwe thetvdb.com lookup om seizoen/episode nummers op te halen gebruikt functionaliteit die met MythTV mee geïnstalleerd wordt. Wanneer deze niet aangetroffen wordt, dan staat deze optie altijd uit en wordt verder genegeerd. Is deze wel aangetroffen dan kun je deze of algemeen of per kannaal uitzetten. Dit met name als je veel mislukte lookups krijgt. Voor de regionale kanalen (groep 6) staat deze optie altijd uit. Er wordt standaard in het Nederlands, het Engels en eventueel generiek gezocht en voor de kanalen in groep 4 en 5 ook in respektievelijk in het Duits en  het Frans. Wanneer deze optie algemeen uit staat, dan kun je hem NIET per kanaal activeren! Dus alleen de waarde True heeft zin en een lookup vindt uitsluitend plaats als de waarde zowel algemeen als voor het kanaal False is. Daarnaast moet het een serie zijn en moet er een subtitel zijn.
 
 ###mark_hd
  Locatie: Commandline. Algemeen, Kanaal  
@@ -405,60 +521,17 @@ Deze superieure tijden houden ook correcte eindtijden in, waarbij de programma-i
 
  Dit is de maximum lengte die de beschrijving (inclusief spaties en het aan het begin toegevoegde subgenre) mag hebben. Wanneer het langere is, dan wordt het op een spatie afgekapt en wordt er een ellips (…) toegevoegd. Ik heb dit zelf op 1000 staan. Wanneer je hem op 0 zet, dan wordt naar fast mode overgeschakeld.
 
-###prime_source
- Locatie: Kanaal  
- Waarden: (integer) -1-3  
- Default: het eerste niet blanko ID in de volgorde:3, 0, 1, 2 en voor de kanalen in groep 2 en 8: 2, 0, 1  
- Vanaf versie 2.1  
-
-  Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen TeVeblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default.  
-Met de komst van de nieuwe bron `NPO.nl` vanaf versie 2.1.7, worden voor die kanalen altijd de begin en eindtijden van NPO.nl gebruikt. Deze zijn ver superieur. Deze kanalen zijn:
-
-    * NPO 1
-    * NPO 2
-    * NPO 3
-
-    * NPO Nieuws
-    * NPO Cultura
-    * NPO 101
-    * NPO Politiek
-    * NPO Best
-    * NPO Doc
-    * NPO Zapp Xtra
-    * NPO Humor TV
-
-    * Omrop Fryslan
-    * RTV Noord
-    * RTV Drenthe
-    * RTV Oost
-    * Omroep Gelderland
-    * Omroep Flevoland
-    * Omroep Brabant
-    * Regio TV Utrecht
-    * RTV NH
-    * Omroep West
-    * RTV Rijnmond
-    * L1 TV
-    * Omroep Zeeland
-
-Om een andere `prime_source` in te stellen zet je voor deze kanalen eerst [[use_npo|Over_de_configuratie#use_npo]] = False.
-  
-###append_tvgidstv  
- Locatie: Kanaal  
- Waarden: Boolean  
- Default: True  
- Vanaf versie 2.1  
+###kijkwijzerstijl
+ Locatie: Algemeen  
+ Waarden: long|short|single|none  
+ Default: short  
+ Vanaf versie 2.2.0  
  
-  Wanneer een kanaal zowel op TVgids.nl en op TVgids.tv beschikbaar is, dan worden voor de eerste vier dagen geen gegevens van TVgids.tv gehaald. Feitelijk kijkt de TVgids.tv thread voor elke fetch of die dag al op TVgids.nl beschikbaar is. Voor het eerste kanaal is er dus enige overlap. Voor met name Veronica wil je dit niet. Veronica deelt een kanaal met Disney XD. Op TVgids.nl worden hierover geen details gegeven. Op TVgids.tv wel!
-  
-###prefered_description
- Locatie: Kanaal  
- Waarden: (integer) -1-3  
- Default: De langste beschrijving die is aangetroffen  
- Vanaf versie 2.1.5  
- 
-Sorry voor de spelfout, maar die zag ik pas na de commit.  
-Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit de beschrijving op TVgids.nl. Wanneer je voor een kanaal de voorkeur geeft aan een bepaalde bron, dan stel je dat hiermee in. Wanneer deze niet leeg is, dan wordt deze gebruikt. Anders wordt de langst beschikbare gebruikt.
+ Je kunt nu in je configuratie aangeven of en hoe je de kijkwijzer info wilt opnemenen. Ik heb gemerkt dat in MythTV alleen het eerste item wordt ingelezen en dan maar maximaal 16 karakters en geen icoon.  
+ Hiervoor is de nieuwe optie `single`. Deze geeft na de leeftijds aanduiding (AL, 6+, 9+, 12+ of 16+) de van toepassing zijnde letters (GASTHD) voor geweld, angst, seks, grof taalgebruik, druks en/of alcoholmisbruik en discriminatie.  
+ `short` is hoe het in 2.1 wordt weergegeven met een korte tekst en het icoon per item. 
+ `long` gebruikt een iets meer beschrijvende tekst
+`none` laat de gehele aanduidingen weg.
 
 ##tv_grab_nl_py.set
 
