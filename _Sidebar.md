@@ -1,6 +1,7 @@
 **De opties**
 
 [[add_hd_id (NIEUW in 2.1.7)|Over_de_configuratie#add_hd_id]]  
+[[add-ttvdb-title(NIEUW in 2.2)|Over_de_configuratie#add-ttvdb-title]]  
 [[append_tvgidstv|Over_de_configuratie#append_tvgidstv]]  
 [[cache|Over_de_configuratie#cache]]  
 [[cache_save_interval|Over_de_configuratie#cache_save_interval]]  
