@@ -148,5 +148,11 @@ fi
 Plaats een link naar dit script in de plaats van de grabber of noem het `/usr/bin/tv_grab_nl`. Zoals je ziet heb ik het python script buiten het pad gezet. Anders zie je ze allebij.  
 Vanaf versie 2.1.10 is dit scriptje deel van het pakket. Vanaf versie 2.2, die een dezer dagen komt, is het niet meer nodig.
 
+### Wat betekent `No data on horizon.tv channel RTL 7 page=1`
+Dit gebeurt regelmatig overdag, de site is dan druk. Zolang je dit geen drie keer achterelkaar voor de zelfde zender en pagina ziet, is er niets aan de hand. Horizon.tv geeft per request maximaal 100 programma's terug. Als een request faalt dan wordt de zelfde pagina tot twee keer opnieuw opgevraagd. Na drie keer wordt gestopt. Wanneer een pagina slaagt, dan wordt de volgende opgevraagd. Net zolang totdat de ingestelde dagen bereikt zijn of horizon.tv aangeeft dat er geen gegevens meer zijn. Dit verschilt per zender.
+
+### Wat betekent `No Data from tvgids.tv for channel: RTL 5`
+Precies wat het zegt. Normaal wordt van tvgids.tv data opgehaald voorbij de 4 dagen van tvgids.nl. De laatste tijd heeft tvgids.tv voor veel zenders steeds minder gegevens. Deels tot 6 dagen en deels zelfs voor minder of evenveel dagen als tvgids.nl.
+
 ###Ik heb een andere vraag, maar deze staat hier niet vermeld.
 Als je een probleem hebt of bepaalde functionaliteit mist, kan je het beste terecht bij de [Issues Tracker](https://github.com/tvgrabbers/tvgrabnlpy/issues), als je een andere vraagt hebt, kan je je vraag ook op de [mailing lijst](https://groups.google.com/forum/#!forum/tvgrabnlpy) zetten.
