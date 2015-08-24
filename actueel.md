@@ -24,7 +24,7 @@ Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlp
  * Een nieuwe bron `horizon.tv` van Ziggo
  * thetvdb.com lookup voor ontbrekende seizoennummers op horizon.tv. Dit gebruikt MythTV functionaliteit en werkt dus uitsluitend wanneer de MythTV python-bindings geïnstalleerd zijn.
  * De cache wordt nu als een sqlite database opgeslagen. De eerste keer wordt de oude geconverteerd. Dit duurt enige minuten. Ook wordt de configuratie geconverteerd. Maak dus een backup van je oude configuratie. Hierin worden ook ttvdb data en kanaal gegevens gecached.
- * Verder nieuwe opties: [[clear_ttvdb|Over_de_configuratie#clear_ttvdb]] en [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]].
+ * Verder nieuwe opties: [[clear_ttvdb|Over_de_configuratie#clear_ttvdb]], [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]] en [[add-ttvdb-title|Over_de_configuratie#add-ttvdb-title]].
  * En meer.  
 
 Voorlopig is deze versie nog in ontwikkeling, maar ik wil hem jullie niet onthouden.
