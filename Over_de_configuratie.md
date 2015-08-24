@@ -289,8 +289,16 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Wis alle in de database opgeslagen ttvdb gegevens.  
  Bij elke aanvraag wordt eerst in de database gekeken. Wanneer deze serie niet bekend is dan gebeurt er een lookup op de thetvdb.com site. Wordt de serie niet gevonden dan wordt er een leeg record met de huidige datum opgeslagen. Dit zodat deze niet steeds weer opnieuw opgevraagd wordt. Wanneer er een ID gevonden wordt, dan wordt alle episode informatie in de database opgeslagen. Wanneer een ID record meer dan 30 dagen oud is dan wordt alles weer opnieuw opgevraagd.
 
+###add-ttvdb-title
+ Locatie: Commandline  
+ Commandline: `--add-ttvdb-title <serie titel> [<taalcode>]`  
+ Waarden: string  
+ Vanaf versie 2.2.0  
+ 
+ Met de nieuwe thetvdb.com lookup kan het gebeuren dat een serie niet gevonden wordt terwijl deze wel op thetvdb aanwezig is. Een voorbeeld is 'Castle'.  Omdat er eerder al een serie 'Castle' is geweest staat deze op thetvdb als 'Castle (2009)'. De lookup werkt daarom met aliassen en deze is al aanwezig. Je kunt met deze optie handmatig een serie aan de database toevoegen. Wanneer er meerdere hits zijn kun je kiezen. Wanneer de titel spaties bevat dan moet je deze tussen aanhalingstekens plaatsen. Standaard worden via deze optie de Nederlandse, de Englse, de Duitse en de Franse episode titels toegevoegd. Optioneel kun je achter de titel een extra twee-letterige taalcode toevoegen. 
+
 ###cache_save_interval
- **Deprecated vanaf 2.2.0** is met de sqlite database niet meer van tyoepassing  
+ **Deprecated vanaf 2.2.0** is met de sqlite database niet meer van toepassing  
  Locatie: Commandline. Algemeen  
  Commandline: `--cache-save-interval ,-S <aantal>`  
  Waarden: een integer waarde  
