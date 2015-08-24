@@ -17,7 +17,7 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 Drie dagen na het stabiel verklaren van 2.1.10 is er [Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met een hele kleine fix waardoor de uitgebreidere tvgids.nl html detailpagina's weer opgehaald kunnen worden. Een kleine modifier als toevoeging aan de url blijkt genoeg te zijn om de blokkende pop-up te voorkomen.
 
 ###Eerste Alfa test versie 2.2.0
-Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150824) te downloaden. Hieraan is veel vernieuwd.  
+Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150825) te downloaden. Hieraan is veel vernieuwd.  
  * Vernieuwde log module
  * Verbeterde configuratie, waardoor eenvoudiger nieuwe bronnen toegevoegd kunnen worden. Je kunt elke bron geheel of per kanaal deactiveren met de [[disable_source|Over_de_configuratie#disable_source]] en [[disable_detail_source|Over_de_configuratie#disable_detail_source]] opties. Met de opties [[--show-sources|Over_de_configuratie#show-sources]] , [[--show-detail-sources|Over_de_configuratie#show-detail-sources]] en [[--show-logo-sources|Over_de_configuratie#show-logo-sources]]  kun je de beschikbare bronnen zien.
  * Beter stabiliteit met uiteraard alle verbeteringen uit versie 2.1.
