@@ -1,7 +1,7 @@
 **De opties**
 
-[[add_hd_id (NIEUW in 2.1.7)|Over_de_configuratie#add_hd_id]]  
-[[add-ttvdb-title(NIEUW in 2.2)|Over_de_configuratie#add-ttvdb-title]]  
+[[add_hd_id|Over_de_configuratie#add_hd_id]] (NIEUW in 2.1.7)  
+[[add-ttvdb-title|Over_de_configuratie#add-ttvdb-title]] (NIEUW in 2.2)  
 [[append_tvgidstv|Over_de_configuratie#append_tvgidstv]]  
 [[cache|Over_de_configuratie#cache]]  
 [[cache_save_interval|Over_de_configuratie#cache_save_interval]]  
@@ -10,19 +10,19 @@
 [[cattrans|Over_de_configuratie#cattrans]]  
 [[clean_cache|Over_de_configuratie#clean_cache]]  
 [[clear_cache|Over_de_configuratie#clear_cache]]  
-[[clear_ttvdb (NIEUW in 2.2)|Over_de_configuratie#clear_ttvdb]]  
+[[clear_ttvdb|Over_de_configuratie#clear_ttvdb]] (NIEUW in 2.2)  
 [[compat|Over_de_configuratie#compat]]  
 [[config_file|Over_de_configuratie#config_file]]  
 [[configure|Over_de_configuratie#configure]]  
 [[days|Over_de_configuratie#days]]  
 [[desc_length|Over_de_configuratie#desc_length]]  
 [[description|Over_de_configuratie#description]]  
-[[disable_detail_source (NIEUW in 2.2)|Over_de_configuratie#disable_detail_source]]  
-[[disable_source (NIEUW in 2.2)|Over_de_configuratie#disable_source]]  
-[[disable_ttvdb (NIEUW in 2.2)|Over_de_configuratie#disable_ttvdb]]  
+[[disable_detail_source|Over_de_configuratie#disable_detail_source]] (NIEUW in 2.2)  
+[[disable_source|Over_de_configuratie#disable_source]] (NIEUW in 2.2)  
+[[disable_ttvdb|Over_de_configuratie#disable_ttvdb]] (NIEUW in 2.2)  
 [[fast|Over_de_configuratie#fast]]  
 [[help|Over_de_configuratie#help]]  
-[[kijkwijzerstijl (NIEUW in 2.2)|Over_de_configuratie#kijkwijzerstijl]]  
+[[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]] (NIEUW in 2.2)  
 [[log_level|Over_de_configuratie#log_level]]  
 [[logos|Over_de_configuratie#logos]]  
 [[long_descr|Over_de_configuratie#long_descr]]  
@@ -34,20 +34,21 @@
 [[offset|Over_de_configuratie#offset]]  
 [[output_file|Over_de_configuratie#output_file]]  
 [[overlap_strategy|Over_de_configuratie#overlap_strategy]]  
-[[prefered_description (nieuw in 2.1.5)|Over_de_configuratie#prefered_description]]  
+[[prefered_description|Over_de_configuratie#prefered_description]] (nieuw in 2.1.5)  
 [[preferredmethod|Over_de_configuratie#preferredmethod]]  
 [[prime_source|Over_de_configuratie#prime_source]]  
 [[quiet|Over_de_configuratie#quiet]]  
 [[rtldays|Over_de_configuratie#rtldays]]  
 [[save_options|Over_de_configuratie#save_options]]  
-[[show-detail-sources (NIEUW in 2.2)|Over_de_configuratie#show-detail-sources]]  
-[[show-logo-sources (NIEUW in 2.2)|Over_de_configuratie#show-logo-sources]]  
-[[show-sources (NIEUW in 2.2)|Over_de_configuratie#show-sources]]  
+[[show-detail-sources|Over_de_configuratie#show-detail-sources]] (NIEUW in 2.2)  
+[[show-logo-sources|Over_de_configuratie#show-logo-sources]] (NIEUW in 2.2)  
+[[show-sources|Over_de_configuratie#show-sources]] (NIEUW in 2.2)  
 [[slow|Over_de_configuratie#fast]]  
 [[slowdays|Over_de_configuratie#slowdays]]  
 [[tevedays|Over_de_configuratie#tevedays]]  
-[[use_npo (NIEUW in 2.1.7)|Over_de_configuratie#use_npo]]  
-...depracated sinds 2.2 gebruik [[disable_source|Over_de_configuratie#disable_source]]  
+[[use_npo|Over_de_configuratie#use_npo]] (NIEUW in 2.1.7)  
+...depracated sinds 2.2  
+...gebruik [[disable_source|Over_de_configuratie#disable_source]] 4  
 [[use_utc|Over_de_configuratie#use_utc]]  
 [[verbose|Over_de_configuratie#quiet]]  
 [[version|Over_de_configuratie#version]]  
