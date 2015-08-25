@@ -5,7 +5,7 @@
 [[append_tvgidstv|Over_de_configuratie#append_tvgidstv]]  
 [[cache|Over_de_configuratie#cache]]  
 [[cache_save_interval|Over_de_configuratie#cache_save_interval]]  
-...depracated sinds 2.2  
+...deprecated sinds 2.2  
 [[capabilities|Over_de_configuratie#capabilities]]  
 [[cattrans|Over_de_configuratie#cattrans]]  
 [[clean_cache|Over_de_configuratie#clean_cache]]  
@@ -47,7 +47,7 @@
 [[slowdays|Over_de_configuratie#slowdays]]  
 [[tevedays|Over_de_configuratie#tevedays]]  
 [[use_npo|Over_de_configuratie#use_npo]] (NIEUW in 2.1.7)  
-...depracated sinds 2.2  
+...deprecated sinds 2.2  
 ...gebruik [[disable_source|Over_de_configuratie#disable_source]] 4  
 [[use_utc|Over_de_configuratie#use_utc]]  
 [[verbose|Over_de_configuratie#quiet]]  
