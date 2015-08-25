@@ -21,14 +21,20 @@ Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlp
  * Vernieuwde log module
  * Verbeterde configuratie, waardoor eenvoudiger nieuwe bronnen toegevoegd kunnen worden. Je kunt elke bron geheel of per kanaal deactiveren met de [[disable_source|Over_de_configuratie#disable_source]] en [[disable_detail_source|Over_de_configuratie#disable_detail_source]] opties. Met de opties [[--show-sources|Over_de_configuratie#show-sources]] , [[--show-detail-sources|Over_de_configuratie#show-detail-sources]] en [[--show-logo-sources|Over_de_configuratie#show-logo-sources]]  kun je de beschikbare bronnen zien.
  * Beter stabiliteit met uiteraard alle verbeteringen uit versie 2.1.
- * Een nieuwe bron `horizon.tv` van Ziggo
+ * Een nieuwe bron `horizon.tv` van Ziggo met nu meer dan 230 kanalen
  * thetvdb.com lookup voor ontbrekende seizoennummers op horizon.tv. Dit gebruikt MythTV functionaliteit en werkt dus uitsluitend wanneer de MythTV python-bindings geïnstalleerd zijn.
  * De cache wordt nu als een sqlite database opgeslagen. De eerste keer wordt de oude geconverteerd. Dit duurt enige minuten. Ook wordt de configuratie geconverteerd. Maak dus een backup van je oude configuratie. Hierin worden ook ttvdb data en kanaal gegevens gecached.
  * Verder nieuwe opties: [[clear_ttvdb|Over_de_configuratie#clear_ttvdb]], [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]] en [[add-ttvdb-title|Over_de_configuratie#add-ttvdb-title]].
  * En meer.  
 
-Voorlopig is deze versie nog in ontwikkeling, maar ik wil hem jullie niet onthouden.
-
+Voorlopig is deze versie nog in ontwikkeling. Het hoofdplan ligt vast en ik wil hem jullie niet onthouden. Waarschijnlijk komt de eerste beta begin september.  
+Wat staat er nog in de planning? Niet noodzakelijkerwijs in deze hoofdversie.
+ * Interactieve configuratie met standaard line-ups. Hiervoor bestaat een xmltv protocol. Dit is vrij ingewikkeld en schuif ik dus waarschijnlijk door naar 2.3. Hiervoor is het belangrijk dat ik lijsten met zenders van de verschillende providers en abonnementen krijg. Ik heb ze alleen van Ziggo in Utrecht, dus lever gerust aan. Ook zou er dan een download locatie moeten zijn om deze te kunnen downloaden.
+ * Een grafisch configuratie interface. Hiermee ben ik al eerder bezig geweest. Met de nieuwe sqlite database zijn er in dit opzicht nieuwe mogelijkheden. Het is zeer waarschijnlijk dat ergens in 2.2 er een eerste versie komt. Dit wordt dan in GTK.
+ * De algoritmes voor het samenvoegen van de gegevens van de verschillende bronnen zijn grotendeels al meer dan een half jaar oud en dus van voor de twee nieuwste bronnen. Dit is het meest complexe deel van het programma en moeten nodig weer eens uitgebreid opnieuw bekeken worden en mogelijk (deels) herschreven worden.
+ * Python 3. Dit werkt grotendeels, maar niet noodzakelijkerwijs compleet.
+ * ms-Windows. Al snap ik niet waarom mensen hieraan de voorkeur geven. Toch wil ik eens gaan testen. Ik hoorde dat mensen er problemen mee hebben en krijg graag terugkoppeling.
+ * En al gaande kom ik vast weer dingen tegen.
 
 ###Hoge CPU belasting
 In het verleden is vaker opgemerkt dat een 'hang' vaak samen gaat met een hoge CPU belasting. Dankzij Frans Glorie is de oorzaak geïdentificeerd. in de laatste beta van [versie 2.1.10](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.10) is dit opgelost en is de interne communicatie verbeterd. Ook zijn een aantal redenen voor vastlopers geïdentificeerd. Dit resulteert dus ook in een betere stabiliteit. Als er in de komende week geen nieuwe problemen opduiken gaat deze versie stabiel.  
