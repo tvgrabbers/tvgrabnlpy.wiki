@@ -544,6 +544,14 @@ Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit
  `long` gebruikt een iets meer beschrijvende tekst
 `none` laat de gehele aanduidingen weg.
 
+###use_split_episodes
+ Locatie: Algemeen, Kanaal  
+ Waarden: Boolean  
+ Default: True  
+ Vanaf versie 2.2.0  
+ 
+ Episodes kunnen uit twee delen bestaan. Wanneer die achter elkaar uitgezonden worden, kunnen die bij de verschillende bronnen als één of als twee programma's weergegeven worden. Dit laatste met name bij TeVeblad.be. Standaard worden in de output de twee afzonderlijke episodes weergegeven. Wanneer deze optie op False staat worden ze als één programma weergegeven.
+
 ##tv_grab_nl_py.set
 
 Dit bestand bevat allerlei vertaal tabellen. Enerzijds om de verschillende bronnen in overeenstemming te brengen en anderzijds naar de Engelse namen die in MythTV gebruikt worden. Wanneer je tv_grab_nl_py tezamen met een ander programma gebruikt, dan kun je dat hier ook aanpassen. Wanneer je structurele verschillen tegenkomt voor deze andere programma's, dan kun je ons ook een aangepast bestand met toelichting geven. We voegen dat dan bij als alternatief.
