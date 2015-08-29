@@ -17,7 +17,7 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 Drie dagen na het stabiel verklaren van 2.1.10 is er [Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met een hele kleine fix waardoor de uitgebreidere tvgids.nl html detailpagina's weer opgehaald kunnen worden. Een kleine modifier als toevoeging aan de url blijkt genoeg te zijn om de blokkende pop-up te voorkomen.
 
 ###Eerste Alfa test versie 2.2.0
-Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150828) te downloaden. Hieraan is veel vernieuwd.  
+Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150829) te downloaden. Hieraan is veel vernieuwd.  
  * Vernieuwde log module
  * Verbeterde configuratie, waardoor eenvoudiger nieuwe bronnen toegevoegd kunnen worden. Je kunt elke bron geheel of per kanaal deactiveren met de [[disable_source|Over_de_configuratie#disable_source]] en [[disable_detail_source|Over_de_configuratie#disable_detail_source]] opties. Met de opties [[--show-sources|Over_de_configuratie#show-sources]] , [[--show-detail-sources|Over_de_configuratie#show-detail-sources]] en [[--show-logo-sources|Over_de_configuratie#show-logo-sources]]  kun je de beschikbare bronnen zien.
  * Beter stabiliteit met uiteraard alle verbeteringen uit versie 2.1.
@@ -33,7 +33,7 @@ Wat staat er nog in de planning? Niet noodzakelijkerwijs in deze hoofdversie.
  * Interactieve configuratie met standaard line-ups. Hiervoor bestaat een xmltv protocol. Dit is vrij ingewikkeld en schuif ik dus waarschijnlijk door naar 2.3. Hiervoor is het belangrijk dat ik lijsten met zenders van de verschillende providers en abonnementen krijg. Ik heb ze alleen van Ziggo in Utrecht, dus lever gerust aan. Ook zou er dan een download locatie moeten zijn om deze te kunnen downloaden.
  * Een grafisch configuratie interface. Hiermee ben ik al eerder bezig geweest. Met de nieuwe sqlite database zijn er in dit opzicht nieuwe mogelijkheden. Het is zeer waarschijnlijk dat ergens in 2.2 er een eerste versie komt. Dit wordt dan in GTK.
  * Python 3. Dit werkt grotendeels, maar niet noodzakelijkerwijs compleet.
- * ms-Windows. Al snap ik niet waarom mensen hieraan de voorkeur geven. Toch wil ik eens gaan testen. Ik hoorde dat mensen er problemen mee hebben en krijg graag terugkoppeling.
+ * ms-Windows. Al snap ik niet waarom mensen hieraan de voorkeur geven. Toch wil ik eens gaan testen. Ik hoorde dat mensen er problemen mee hebben en krijg graag terugkoppeling. Inmiddels crasht het niet meer, maar er lijken nog zaken rondom unicode fout te gaan. (bijv. missende zender namen en logo's in de configuratie)
  * En al gaande kom ik vast weer dingen tegen.
 
 ###Hoge CPU belasting
