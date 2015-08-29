@@ -49,6 +49,7 @@
 [[use_npo|Over_de_configuratie#use_npo]] (NIEUW in 2.1.7)  
 ...deprecated sinds 2.2  
 ...gebruik [[disable_source|Over_de_configuratie#disable_source]] 4  
+[[use_split_episodes|Over_de_configuratie#use_split_episodes]] (NIEUW in 2.2)  
 [[use_utc|Over_de_configuratie#use_utc]]  
 [[verbose|Over_de_configuratie#quiet]]  
 [[version|Over_de_configuratie#version]]  
