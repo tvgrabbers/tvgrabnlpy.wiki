@@ -14,7 +14,8 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###[Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met de oplossing voor het cookie block
-Drie dagen na het stabiel verklaren van 2.1.10 is er [Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met een hele kleine fix waardoor de uitgebreidere tvgids.nl html detailpagina's weer opgehaald kunnen worden. Een kleine modifier als toevoeging aan de url blijkt genoeg te zijn om de blokkende pop-up te voorkomen.
+Drie dagen na het stabiel verklaren van 2.1.10 is er [Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met een hele kleine fix waardoor de uitgebreidere tvgids.nl html detailpagina's weer opgehaald kunnen worden. Een kleine modifier als toevoeging aan de url blijkt genoeg te zijn om de blokkende pop-up te voorkomen.  
+Om mij onduidelijke reden werkt dit met name overdag niet altijd. Mogelijk omdat de site dan drukker bezocht wordt. In 2.2 wordt daarom pas wanneer het cookie block drie keer gezien wordt, definitief voor die run naar de json pagina's overgeschakeld.
 
 ###Eerste Alfa test versie 2.2.0
 Er is een eerste [testversie 2.2.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-2.2.0-p20150829) te downloaden. Hieraan is veel vernieuwd.  
