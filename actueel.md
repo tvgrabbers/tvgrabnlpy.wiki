@@ -14,7 +14,8 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###Fundamentele veranderingen bij teveblad.be per 1 september.
-De teveblad.be lookup werkt niet meer. [Hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.12) kun je een versie met uitgeschakelde tevebad.be bron vinden. Intussen zal ik aan een update werken. Hou deze pagina in de gaten.
+De teveblad.be lookup werkt niet meer. [Hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.12) kun je een versie met uitgeschakelde tevebad.be bron vinden. Intussen zal ik aan een update werken. Hou deze pagina in de gaten.  
+Een analyse van de 'nieuwe' hln.be site toont dat het lastig of onmogelijk wordt deze te implementeren. Het is een flash app. Ik heb wel een paar mogelijke Vlaamse vervangers geïdentificeerd. Deze implementatie gaat in de 2.2 branch plaats vinden. Dus nog even geduld.
 
 ###[Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met de oplossing voor het cookie block
 Drie dagen na het stabiel verklaren van 2.1.10 is er [Versie 2.1.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.11) met een hele kleine fix waardoor de uitgebreidere tvgids.nl html detailpagina's weer opgehaald kunnen worden. Een kleine modifier als toevoeging aan de url blijkt genoeg te zijn om de blokkende pop-up te voorkomen.  
