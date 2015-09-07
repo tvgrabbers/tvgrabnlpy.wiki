@@ -367,6 +367,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Het aantal dagen waarvan detailgegevens opgehaald worden. Dit kan nooit groter zijn dan days. Als het onbepaald is (None), wordt dit gelijk gesteld aan days. Behalve natuurlijk in fast mode. Dan wordt deze instelling genegeerd. Wanneer je deze op iets anders dan None of de waarde van days insteld, dan wordt automatisch naar slow mode overgeschakeld.
  
 ###rtldays
+ **Deprecated vanaf 2.2.0** Gebruik gewoon days
  Locatie: Commandline. Algemeen  
  Commandline: `--rtldays , -r <0-14>`  
  Waarden: (integer) 0-14  
@@ -376,6 +377,7 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Het aantal dagen dat van RTL.nl wordt opgehaald. Dit kan nooit groter zijn dan days. Feitelijk staan op RTL.nl van veel verder(maanden) in de toekomst gegevens. Ik heb dit echter zelf op dit maximum (gelijk aan TVgids.tv) gesteld.
  
 ###tevedays
+ **Deprecated vanaf 2.2.0** Gebruik gewoon days
  Locatie: Commandline. Algemeen  
  Commandline: `--tevedays , -b <0-8>`  
  Waarden: (integer) 0-8  
