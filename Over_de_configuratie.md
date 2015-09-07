@@ -623,7 +623,57 @@ sport = sport:
 ###De `[npo.nl genres]` sectie
 ###De `[horizon.tv genres]` sectie
 ###De `[humo.be genres]` sectie
-De vertaal tabellen voor de genres van de respectievelijke bronnen. De eerste twee kennen dubbele genres, humo.be alleen een enkele.
+De vertaal tabellen voor de genres van de respectievelijke bronnen. De eerste twee kennen dubbele genres, humo.be alleen een enkele.  
+De Horizon.tv genre codes, deze is (nog) niet compleet!:
+```
+ 13946303 => Speelfilm
+ 13946304 => Thriller
+ 13946306 => Avontuur
+ 13946308 => Komedie
+ 13946310 => Romantiek
+ 13946311 => Drama
+ 13946312 => Actie
+ 13946319 => Nieuws
+ 13946321 => Weer
+ 13946322 => Actualiteiten
+ 13946323 => Documentaire
+ 13946324 => Discussie
+ 13946336 => Show
+ 13946338 => Variété
+ 13946340 => Talkshow
+ 13946352 => Sport
+ 13946355 => Voetbal
+ 13946369 => Kids/jeugd
+ 13946370 => Kids 0 - 6
+ 13946371 => Jeugd 6 - 14
+ 13946372 => Jeugd 10 - 16
+ 13946386 => Muziek
+ 13946388 => Rock/pop
+ 13946389 => Klassiek
+ 13946391 => Jazz
+ 13946392 => Musical/opera
+ 13946393 => Ballet
+ 13946404 => Kunst/cultuur
+ 13946406 => Beeldende kunst
+ 13946407 => Religie
+ 13946410 => Film/cinema
+ 13946420 => Maatschappelijk
+ 13946423 => Economie
+ 13946438 => Educatie
+ 13946439 => Natuur
+ 13946443 => Sociologie
+ 13946444 => Educatie divers
+ 13946455 => Vrije tijd
+ 13946456 => Reizen
+ 13946457 => Klussen
+ 13946458 => Auto en motor
+ 13946460 => Koken
+ 13946471 => Lifestyle
+ 13948023 => Tv drama
+ 13948027 => Komedie
+ 13948032 => Waar gebeurd
+ 13948033 => Detective
+```
 
 ###De `[TVgids.tv genres]` sectie
 De TVgids.tv genres zijn veel chaotischer en lijken, gezien de regelmatig voorkomende typefouten, ad-hoc gebruikt te worden. Ook lijkt de editor van Discovery Channel bedacht te hebben, dat dit veld zeer geschikt is voor een subtitel of korte beschrijving. Sinds kort lijkt de TLC editor dit ook op te pakken. We behandelen deze dus als subgenres.  
