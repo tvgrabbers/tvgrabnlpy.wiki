@@ -63,7 +63,7 @@ Een typische regel ziet er als volgt uit:
 NPO 2;1;2;nederland-2;;npo-2;2;1165803/npo-2.jpg
 ```
 Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7 ‘;’s bevat wordt genegeerd!  
-Vanaf versie 2.2 is dit iets genuanceerder. De eerste twee en de laatste twee liggen vast. Daar tussen in bevinden zich 1 of meer ID's.
+Vanaf versie 2.2 is dit iets genuanceerder. De eerste drie (het te gebruiken chanid is op plek drie ingevoegd) en de laatste twee liggen vast. Daar tussen in bevinden zich 1 of meer ID's.
   * De eerste is de naam van het kanaal. Deze naam wordt in de xml output gebruikt en kun je naar behoefte aanpassen. Zolang er maar geen ‘;’s in voor komen. Standaard wordt de naam die de eerste bron levert, gebruikt.
   * De groep:  Dit wordt voornamelijk gebruikt om de kanalen in de configuratie te groeperen. Je kunt dit rustig veranderen. Bij een volgende scan wordt dit kanaal dan in de nieuwe groep geplaatst. Daarnaast wordt dit gebruikt om de Vlaamse kanalen te herkennen. Voor kanalen in groep 2 en 8 wordt standaard (dus als je de optie [[prime_source|Over_de_configuratie#prime_source]] niet hebt ingesteld) TeVeblad.be voor de begin en eind tijden gebruikt.
     * 1 'Nederlands',
@@ -76,10 +76,12 @@ Vanaf versie 2.2 is dit iets genuanceerder. De eerste twee en de laatste twee li
     * 8 'Vlaams Overig',
     * 9 'Internationaal',
     * 10 'Overig'
-  * Het ID op TVgids.nl. Om dit kanaal niet van deze bron op te halen, verwijder je het ID. Wanneer dit het eerste ID was, moet je ook de bijbehorende sectie naam met kanaal instellingen aanpassen naar het eerste niet blanco ID in deze lijst.
-  * Het ID op TVgids.tv. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
-  * Het ID op RTL.nl. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
-  * Het ID op TeVeblad.be. Wanneer je dit kanaal niet van deze bron wilt ophalen, verwijder je het ID
+  * Vanaf versie 2.2 staat als derde het te gebruiken chanid. Om overlap tussen de id's van de verschillende bronnen te voorkomen bestaat dit uit het bron-id gevolgd door het kanaal-id voor die bron. In principe is dit ook het xmltv-id. Echter vanwege compatibiliteit wordt voor het xmltv-id een bronnummer van 3 of lager weggelaten. Dus 'NPO-1' heeft chanid '0-1', maar nog steeds xmltv-id '1'. Ziggo 'Zender van de maand' heeft een chanid én een xmltv-d van '5-24443943085'.
+  * Het ID op TVgids.nl. Om dit kanaal niet van deze bron op te halen, verwijder je het ID. Wanneer dit het eerste ID was, moet je ook de bijbehorende sectie naam met kanaal instellingen aanpassen naar het eerste niet blanco ID in deze lijst. Vanaf versie 2.2 Gebruik je het chanid voor de kanaal instellingen en een bron uitschakelen kan met de optie [[disable_source|Over_de_configuratie#disable_source]]
+  * Het ID op TVgids.tv.
+  * Het ID op RTL.nl.
+  * Het ID op TeVeblad.be. Aangezien deze bron niet meer bestaat, is dit in principe blanco
+  * Vervolgens vanaf versie 2.2 de ID's van de nieuwe bronnen. Op dit moment zijn dat npo.nl, horizon.tv en humo.be. Voor een actuele lijst gebruik je de optie [[show-sources|Over_de_configuratie#show-sources]] op de command line.
   * [[De icoon bron|Logos]]:
     * 0: 'http://graphics.tudelft.nl/~paul/logos/gif/64x64/' Mooie 64x64 iconen in gif format.
     * 1: 'http://static.TVgids.nl/gfx/zenders/' Mini iconen ook in gif format.
@@ -88,21 +90,22 @@ Vanaf versie 2.2 is dit iets genuanceerder. De eerste twee en de laatste twee li
     * 4: 'http://212.142.41.211/ChannelLogos/02/' Dit zijn de iconen van Ziggo en zijn nog wat groter dan die van 0 en 2, maar niet zo groot als de RTL iconen. Deze zijn in png format.
     * 99: Een door jou zelf geleverd icoon.
     * -1: Geen Icoon bron.
-  * De locatie en naam van het icoon op de boven genoemde sites. Wanneer je zelf een icoon wilt invoegen, dan moet je hier de complete url invullen.  
+  * De locatie en naam van het icoon op de boven genoemde sites. Wanneer je zelf een icoon wilt invoegen, dan moet je hier de complete url invullen. Voor een actuele lijst gebruik je de optie [[show-logo-sources|Over_de_configuratie#show-logo-sources]] op de command line.
 
 Je kunt een kanaal verwijderen door, of de regel te verwijderen, of een hekje (‘#’) ervoor te plaatsen. Het voordeel van het laatste is, dat bij een volgende scan eventuele aangepaste waarden worden meegenomen.
 
 **`[Channel <kanaal-ID>]`**  
 Hier kun je per kanaal de opties instellen.  
-Het kanaal ID moet altijd het eerste niet blanco ID zijn. Anders wordt het niet herkend. Vanaf versie 2.2 kan dit elk ID of de naam zijn.  
-Deze secties moeten altijd na de voorgaande twee komen. De actieve kanalen en de standaard instellingen moeten bekend zijn!  
-Secties voor niet geactiveerde kanalen kun je rustig laten staan. Ze worden genegeerd.  
+Het kanaal ID moet altijd het eerste niet blanco ID zijn. Anders wordt het niet herkend. Vanaf versie 2.2 is dit het chanid maar dit kan elk ID of de naam zijn.  
+**Realiseer je wel dat de id's van tvgids.nl, npo.nl en humo.be allen numeriek zijn en dus deels overlappen!**  
+Deze secties moeten altijd na de voorgaande twee komen. De actieve kanalen en de standaard instellingen moeten bekend zijn! Vanaf versie 2.2 maakt de volgorde niet meer ui!  
+Secties voor niet geactiveerde kanalen kun je rustig laten staan. Ze worden genegeerd. Vanaf versie 2.2 zie je wel een foutmelding als de bijbehorende kanaal definitie helemaal niet gevonden kan worden.  
 
 Secties en opties kunnen zonder problemen meerdere keren voorkomen. De laatste optie geldt. De volgorde is dus van belang. Kanaal specifieke instellingen kunnen pas herkend worden, nadat het kanaal in een `[Channels]` sectie is gedefinieerd. En algemene instellingen in een `[Configuration]` sectie overrulen alle eerdere regels met deze opties.  
 Er is echter één maar. Op het moment dat een regel met een kanaal definitie wordt gelezen, dan wordt dit kanaal ingesteld met de op dat moment bekende algemene instellingen. Een latere wijziging van een algemene instelling, die je ook apart voor een kanaaal kunt instellen, heeft op de al ingestelde kanalen geen invloed.  
 Theoretisch kan je, nadat je de algemene instellingen gedefiniëerd hebt, voor elk kanaal een aparte `[Channels]` sectie definiëren met de kanaal definitie gevolgd door de `[Channel <kanaal-ID>]` sectie met de specifieke kanaal instellingen. Je kunt ook de `[Channel <kanaal-ID>]` secties niet gebruiken en de kanalen groeperen voorafgegaan door hun eigen `[Configuration]` sectie. Je kunt dan wel de drie opties, die je alleen voor kanaal configuratie kunt gebruiken, niet gebruiken.  
 Je kunt altijd in het log checken welke nu de echte instellingen zijn, waarbij de kanaalinstellingen, die gelijk zijn aan de uiteindelijke algemene instellingen, overgeslagen worden.  
-**Vanaf versie 2.2** wordt eerst alles ingelezen, alvorens er iets geïnterpreteerd wordt. De volgorde is dus niet langer belangrijk. Een optie die een tweede keer in de zelfde sectie voor komt overschrijft een eerdere.
+**Vanaf versie 2.2 wordt eerst alles ingelezen, alvorens er iets geïnterpreteerd wordt. De volgorde is dus niet langer belangrijk. Een optie die een tweede keer in de zelfde sectie voor komt overschrijft een eerdere.**
 
 ##De opties op een rij
 Voor de boolean opties betekent: geen waarde, True, On of 1 dat deze aan staat. Alle andere waarden betekenen uit. Op de commandline zet het toevoegen van de optie de waarde doorgaans van False op True. Voor sommige zijn er ook tegengestelde opties die de waarde van True op False zetten. Deze kun je niet in het configuratiebestand gebruiken!  
@@ -600,6 +603,7 @@ vpro tegenlicht = Tegenlicht
 ```
 
 ###De `[TeVeblad.be genres]` sectie
+**Deze sectie is met het vervallen van de bron verdwenen.**
 TeVeblad.be heeft vergelijkbaar aan TVgids.nl een vaste groep genres, die goed overlapt, maar deels iets andere namen gebruikt. Dit is de vertaal lijst van deze genres, waarbij eventueel een TVgids.nl subgenre achter de dubbele punt bijgevoegd kan worden.
 ```
 amusement = amusement: 
@@ -615,6 +619,11 @@ reality = informatief: realityprogramma
 serie = serie/soap: 
 sport = sport: 
 ```
+
+###De `[npo.nl genres]` sectie
+###De `[horizon.tv genres]` sectie
+###De `[humo.be genres]` sectie
+De vertaal tabellen voor de genres van de respectievelijke bronnen. De eerste twee kennen dubbele genres, humo.be alleen een enkele.
 
 ###De `[TVgids.tv genres]` sectie
 De TVgids.tv genres zijn veel chaotischer en lijken, gezien de regelmatig voorkomende typefouten, ad-hoc gebruikt te worden. Ook lijkt de editor van Discovery Channel bedacht te hebben, dat dit veld zeer geschikt is voor een subtitel of korte beschrijving. Sinds kort lijkt de TLC editor dit ook op te pakken. We behandelen deze dus als subgenres.  
