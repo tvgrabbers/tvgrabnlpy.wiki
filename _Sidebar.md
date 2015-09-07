@@ -39,6 +39,7 @@
 [[prime_source|Over_de_configuratie#prime_source]]  
 [[quiet|Over_de_configuratie#quiet]]  
 [[rtldays|Over_de_configuratie#rtldays]]  
+...deprecated sinds 2.2 gebruik gewoon days  
 [[save_options|Over_de_configuratie#save_options]]  
 [[show-detail-sources|Over_de_configuratie#show-detail-sources]] (NIEUW in 2.2)  
 [[show-logo-sources|Over_de_configuratie#show-logo-sources]] (NIEUW in 2.2)  
@@ -46,6 +47,7 @@
 [[slow|Over_de_configuratie#fast]]  
 [[slowdays|Over_de_configuratie#slowdays]]  
 [[tevedays|Over_de_configuratie#tevedays]]  
+...deprecated sinds 2.2 gebruik gewoon day  
 [[use_npo|Over_de_configuratie#use_npo]] (NIEUW in 2.1.7)  
 ...deprecated sinds 2.2  
 ...gebruik [[disable_source|Over_de_configuratie#disable_source]] 4  
