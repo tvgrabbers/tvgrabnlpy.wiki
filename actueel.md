@@ -13,8 +13,8 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-###De eerste beta release van [versie 2.2.0](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.0-p20150907) is uit!
-Kijk [hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.0-p20150907)!
+###De eerste beta release van [versie 2.2.0](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.0-p20150912) is uit!
+Kijk [hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.0-p20150912) voor een iets bijgewerkte versie!
 
 ###Fundamentele veranderingen bij teveblad.be per 1 september.
 De teveblad.be lookup werkt niet meer. [Hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.1.12) kun je een versie met uitgeschakelde tevebad.be bron vinden. Intussen zal ik aan een update werken. Hou deze pagina in de gaten.  
