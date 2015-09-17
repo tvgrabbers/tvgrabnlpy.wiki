@@ -1,5 +1,6 @@
 #Voorbeeld Flexibel Script
-Vanaf de volgende release 2.1.6 zal dit script in de download zitten.
+Vanaf de volgende release 2.1.6 zal dit script in de download zitten.  
+Bij Versie 2.2.0 is deze aangepast!
 
 Hier een voorbeeld script, waarmee je met één configuratie, flexibel epg data op kunt halen. Het neem maximaal vier parameters.  
  - De eerste is `slow` of `fast` met `slow` als standaard.
