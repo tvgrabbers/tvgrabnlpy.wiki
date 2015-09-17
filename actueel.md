@@ -13,6 +13,16 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###17 September 2015 Versie 2.2.0 is uit!
+Zoals hier beneden al vermeld is er veel vernieuwd. Daar kan ik nog aan toevoegen:
+ * Nieuwe Humo.be bron ter vervanging van TeVeblad.be
+ * Bijgewerkte NPO.nl bron, nu ook met de publieke radio zenders
+ * Door verdere tuning is de database veel sneller geworden. Dit betekent wel dat deze niet 100% crash bestendig is. Daarom wordt er aan het begin van elke run een backup gemaakt. Hierop wordt bij problemen automatisch teruggevallen.
+ * Met het toenemende aantal bronnen met deels numeriek kanaal ID's kunnen deze gaan overlappen. Daarom is er voor gekozen om voor de chanids (en dus de xmltvid's) het bronnummer ervoor te plaatsen. In de configuratie staat dit chanid nu als derde (na de naam en de groep) in de kanaal definitie regel. Uit compatibiliteits-overwegingen wordt deze voor bron 0 en 1 (tvgids.nl en tvgids.tv) bij de vertaling naar xmltvid weggelaten. xmltvid's voor de al in versie 2.1 bestaande kanalen blijven dus onveranderd. Dus als dit `chanid` begint met `0-` of `1-` dan haal je dit eraf om het (oude) xmltvid te krijgen. Bij hogere bronnummers is het chanid ook het xmltvid.
+ * De code/algoritmes om de verschillende bronnen in elkaar te schuiven is opnieuw bekeken. Ook wordt het nachtelijke gat dat bij Humo.be en NPO.nl voorkomt nu generiek gedicht met data uit de andere bronnen.
+ * De theTVDB.com lookup is nu volledig geïntegreerd. Deze werkt ook zonder de MythTV python-bindings.
+ * De nieuwe versie is beperkt onder Windows 7 getest en er zijn een paar aanpassingen gedaan. Zij lijkt nu zonder problemen te werken.
+
 ###De eerste beta release van [versie 2.2.0](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.0-p20150912) is uit!
 Kijk [hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.0-p20150912) voor een iets bijgewerkte versie!
 
