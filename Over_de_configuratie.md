@@ -65,7 +65,7 @@ NPO 2;1;2;nederland-2;;npo-2;2;1165803/npo-2.jpg
 Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7 ‘;’s bevat wordt genegeerd!  
 Vanaf versie 2.2 is dit iets genuanceerder. De eerste drie (het te gebruiken chanid is op plek drie ingevoegd) en de laatste twee liggen vast. Daar tussen in bevinden zich 1 of meer ID's.
   * De eerste is de naam van het kanaal. Deze naam wordt in de xml output gebruikt en kun je naar behoefte aanpassen. Zolang er maar geen ‘;’s in voor komen. Standaard wordt de naam die de eerste bron levert, gebruikt.
-  * De groep:  Dit wordt voornamelijk gebruikt om de kanalen in de configuratie te groeperen. Je kunt dit rustig veranderen. Bij een volgende scan wordt dit kanaal dan in de nieuwe groep geplaatst. Daarnaast wordt dit gebruikt om de Vlaamse kanalen te herkennen. Voor kanalen in groep 2 en 8 wordt standaard (dus als je de optie [[prime_source|Over_de_configuratie#prime_source]] niet hebt ingesteld) TeVeblad.be voor de begin en eind tijden gebruikt.
+  * De groep:  Dit wordt voornamelijk gebruikt om de kanalen in de configuratie te groeperen. Je kunt dit rustig veranderen. Bij een volgende scan wordt dit kanaal dan in de nieuwe groep geplaatst. Daarnaast wordt dit gebruikt om de Vlaamse kanalen te herkennen. Voor kanalen in groep 2 en 8 wordt standaard (dus als je de optie [[prime_source|Over_de_configuratie#prime_source]] niet hebt ingesteld) TeVeblad.be voor de begin en eind tijden gebruikt. Vanaf versie 2.2 is TeVeblad.be vervangen door Humo.be
     * 1 'Nederlands',
     * 2 'Vlaams',
     * 3 'Engels',
@@ -76,8 +76,10 @@ Vanaf versie 2.2 is dit iets genuanceerder. De eerste drie (het te gebruiken cha
     * 8 'Vlaams Overig',
     * 9 'Internationaal',
     * 10 'Overig'
-  * Vanaf versie 2.2 staat als derde het te gebruiken chanid. Om overlap tussen de id's van de verschillende bronnen te voorkomen bestaat dit uit het bron-id gevolgd door het kanaal-id voor die bron. In principe is dit ook het xmltv-id. Echter vanwege compatibiliteit wordt voor het xmltv-id een bronnummer van 3 of lager weggelaten. Dus 'NPO-1' heeft chanid '0-1', maar nog steeds xmltv-id '1'. Ziggo 'Zender van de maand' heeft een chanid én een xmltv-d van '5-24443943085'.
-  * Het ID op TVgids.nl. Om dit kanaal niet van deze bron op te halen, verwijder je het ID. Wanneer dit het eerste ID was, moet je ook de bijbehorende sectie naam met kanaal instellingen aanpassen naar het eerste niet blanco ID in deze lijst. Vanaf versie 2.2 Gebruik je het chanid voor de kanaal instellingen en een bron uitschakelen kan met de optie [[disable_source|Over_de_configuratie#disable_source]]
+    * 11 'Radio Nederlands'
+  * Vanaf versie 2.2 staat als derde het te gebruiken chanid. Om overlap tussen de id's van de verschillende bronnen te voorkomen bestaat dit uit het bron-id gevolgd door het kanaal-id voor die bron. In principe is dit ook het xmltv-id. Echter vanwege compatibiliteit wordt voor het xmltv-id een bronnummer van 3 of lager weggelaten. Dus 'NPO-1' heeft chanid '0-1', maar nog steeds xmltv-id '1'. Ziggo 'Zender van de maand' heeft een chanid én een xmltv-id van '5-24443943085'.
+  * Het ID op TVgids.nl. Om dit kanaal niet van deze bron op te halen, verwijder je het ID. Wanneer dit het eerste ID was, moet je ook de bijbehorende sectie naam met kanaal instellingen aanpassen naar het eerste niet blanco ID in deze lijst.  
+Vanaf versie 2.2 Gebruik je het chanid voor de kanaal instellingen en een bron uitschakelen kan met de optie [[disable_source|Over_de_configuratie#disable_source]]
   * Het ID op TVgids.tv.
   * Het ID op RTL.nl.
   * Het ID op TeVeblad.be. Aangezien deze bron niet meer bestaat, is dit in principe blanco
@@ -96,7 +98,7 @@ Je kunt een kanaal verwijderen door, of de regel te verwijderen, of een hekje (�
 
 **`[Channel <kanaal-ID>]`**  
 Hier kun je per kanaal de opties instellen.  
-Het kanaal ID moet altijd het eerste niet blanco ID zijn. Anders wordt het niet herkend. Vanaf versie 2.2 is dit het chanid maar dit kan elk ID of de naam zijn.  
+Het kanaal ID moet altijd het eerste niet blanco ID zijn. Anders wordt het niet herkend. Vanaf versie 2.2 is dit het chanid maar dit kan ook de naam zijn.  
 **Realiseer je wel dat de id's van tvgids.nl, npo.nl en humo.be allen numeriek zijn en dus deels overlappen!**  
 Deze secties moeten altijd na de voorgaande twee komen. De actieve kanalen en de standaard instellingen moeten bekend zijn! Vanaf versie 2.2 maakt de volgorde niet meer ui!  
 Secties voor niet geactiveerde kanalen kun je rustig laten staan. Ze worden genegeerd. Vanaf versie 2.2 zie je wel een foutmelding als de bijbehorende kanaal definitie helemaal niet gevonden kan worden.  
@@ -481,7 +483,9 @@ Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit
  Default: False  
  Vanaf versie 2.2.0  
  
- De nieuwe thetvdb.com lookup om seizoen/episode nummers op te halen gebruikt functionaliteit die met MythTV mee geïnstalleerd wordt. Wanneer deze niet aangetroffen wordt, dan staat deze optie altijd uit en wordt verder genegeerd. Is deze wel aangetroffen dan kun je deze of algemeen of per kannaal uitzetten. Dit met name als je veel mislukte lookups krijgt. Voor de regionale kanalen (groep 6) staat deze optie altijd uit. Er wordt standaard in het Nederlands, het Engels en eventueel generiek gezocht en voor de kanalen in groep 4 en 5 ook in respektievelijk in het Duits en  het Frans. Wanneer deze optie algemeen uit staat, dan kun je hem NIET per kanaal activeren! Dus alleen de waarde True heeft zin en een lookup vindt uitsluitend plaats als de waarde zowel algemeen als voor het kanaal False is. Daarnaast moet het een serie zijn en moet er een subtitel zijn.
+ Aanvankelijk gebruikte de nieuwe thetvdb.com lookup om seizoen/episode nummers op te halen functionaliteit die met MythTV mee geïnstalleerd wordt. Deze is nu onafhankelijk aanwezig.  
+Met deze optie kun je deze of algemeen of per kannaal uitzetten. Dit met name als je veel mislukte lookups krijgt. Voor de regionale kanalen (groep 6) staat deze optie altijd uit. Er wordt standaard in het Nederlands, het Engels en eventueel generiek gezocht en voor de kanalen in groep 4 en 5 ook in respectievelijk het Duits of het Frans. Wanneer deze optie algemeen uit staat, dan kun je hem NIET per kanaal activeren! Dus alleen de waarde True heeft zin en een lookup vindt uitsluitend plaats als de waarde zowel algemeen als voor het kanaal False is. Daarnaast moet het een serie zijn en moet er een subtitel zijn.  
+ Zie ook [[--add-ttvdb-title|Over_de_configuratie#add-ttvdb-title]] <serie titel> [<taalcode>]
 
 ###mark_hd
  Locatie: Commandline. Algemeen, Kanaal  
@@ -630,10 +634,15 @@ De Horizon.tv genre codes, deze is (nog) niet compleet!:
  13946303 => Speelfilm
  13946304 => Thriller
  13946306 => Avontuur
+ 13946307 => Sci-fi
  13946308 => Komedie
  13946310 => Romantiek
  13946311 => Drama
  13946312 => Actie
+ 13946314 => Western
+ 13946315 => Historisch
+ 13946316 => Horror
+ 13946318 => Musical
  13946319 => Nieuws
  13946321 => Weer
  13946322 => Actualiteiten
@@ -643,7 +652,16 @@ De Horizon.tv genre codes, deze is (nog) niet compleet!:
  13946338 => Variété
  13946340 => Talkshow
  13946352 => Sport
+ 13946353 => Evenementen
  13946355 => Voetbal
+ 13946356 => Tennis/squash
+ 13946357 => Teamsporten
+ 13946359 => Atletiek
+ 13946360 => Motorsport
+ 13946361 => Watersport
+ 13946362 => Wintersport
+ 13946363 => Paardensport
+ 13946364 => Gevechtssport
  13946369 => Kids/jeugd
  13946370 => Kids 0 - 6
  13946371 => Jeugd 6 - 14
@@ -651,6 +669,7 @@ De Horizon.tv genre codes, deze is (nog) niet compleet!:
  13946386 => Muziek
  13946388 => Rock/pop
  13946389 => Klassiek
+ 13946390 => Volksmuziek
  13946391 => Jazz
  13946392 => Musical/opera
  13946393 => Ballet
@@ -658,22 +677,37 @@ De Horizon.tv genre codes, deze is (nog) niet compleet!:
  13946406 => Beeldende kunst
  13946407 => Religie
  13946410 => Film/cinema
+ 13946415 => Mode
  13946420 => Maatschappelijk
  13946423 => Economie
+ 13946424 => Beroemdheden
  13946438 => Educatie
  13946439 => Natuur
+ 13946440 => Technologie
+ 13946441 => Geneeskunde
  13946443 => Sociologie
  13946444 => Educatie divers
  13946455 => Vrije tijd
  13946456 => Reizen
  13946457 => Klussen
  13946458 => Auto en motor
+ 13946459 => Gezondheid
  13946460 => Koken
+ 13946461 => Shoppen
+ 13946462 => Tuinieren
  13946471 => Lifestyle
+ 13946472 => Special
+ 13946488 => Shorts
  13948023 => Tv drama
+ 13948024 => Thriller
+ 13948025 => Actie
+ 13948026 => Sci-fi/horror
  13948027 => Komedie
+ 13948028 => Melodrama
+ 13948031 => Historisch
  13948032 => Waar gebeurd
  13948033 => Detective
+ 179979844153 => Erotiek
 ```
 
 ###De `[TVgids.tv genres]` sectie
