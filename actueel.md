@@ -2,6 +2,8 @@
 
 HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JOU IETS NIET, WIL JE EEN ANDER OUTPUT FORMAT, HEB JE EEN PRACHTIG IDEE? ga naar de [issues pagina](https://github.com/tvgrabbers/tvgrabnlpy/issues) en open een verzoek!
 
+Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan op onze [Google Group](https://groups.google.com/forum/#!forum/tvgrabnlpy)!
+
 [[Home|Home]]  
 [[Over de Installatie|Installatie]]  
 [[Over de configuratie|Over_de_configuratie]]  
