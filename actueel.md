@@ -13,7 +13,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [[De beschikbare Logos|Logos]]  
 [Problemen en foutmeldingen](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
-[Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
+[Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###17 September 2015 Versie 2.2.0 is uit!
 Zoals hier beneden al vermeld is er veel vernieuwd. Daar kan ik nog aan toevoegen:
