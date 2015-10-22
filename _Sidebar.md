@@ -33,6 +33,7 @@
 [[nologos|Over_de_configuratie#logos]]  
 [[offset|Over_de_configuratie#offset]]  
 [[output_file|Over_de_configuratie#output_file]]  
+[[output-windows-codeset|Over_de_configuratie#output-windows-codeset]] (nieuw in 2.2.2)  
 [[overlap_strategy|Over_de_configuratie#overlap_strategy]]  
 [[prefered_description|Over_de_configuratie#prefered_description]] (nieuw in 2.1.5)  
 [[preferredmethod|Over_de_configuratie#preferredmethod]]  
