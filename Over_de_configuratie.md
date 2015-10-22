@@ -260,6 +260,15 @@ Sla de huidige opties op in het configuratiebestand
  
  Standaard wordt de XML output naar het scherm gestuurd (de waarde None). Geef hier alternatief een bestandsnaam en een pad. Beiden worden, wanneer ze niet bestaan, aangemaakt. Wanneer er onvoldoende rechten zijn, volgt een fatale fout.
 
+###output-windows-codeset
+ Locatie: Commandline  
+ Commandline: `--output-windows-codeset`  
+ Waarden: Boolean  
+ Default: False  
+ Vanaf versie 2.2.2
+
+Standaard wordt de xmltv output in utf-8 gecodeerd. Speciaal voor msWindows gebruikers veranderd deze optie de codeset in cp1252. Dit is de standaard codeset voor Windows. Schermoutput wordt onder windows al met deze codeset gecodeerd.
+
 ###cache
  Locatie: Commandline  
  Commandline: `--cache, -A <bestand>`  
