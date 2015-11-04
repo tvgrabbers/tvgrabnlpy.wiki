@@ -19,7 +19,8 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 Er is weer een nieuwe Beta [Versie 2.2.4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.4-p20151104)  
 Deze voegt een nieuwe Bron vpro.nl toe met met name extra radio kanalen  
 Daarnaast lost het een [probleem (issue 46)](https://github.com/tvgrabbers/tvgrabnlpy/issues/46) met de Humo.be site op.  
-Verder een paar kleine fixes en extra zender iconen.
+Verder een paar kleine fixes en extra zender iconen.  
+Vergeet niet je configuratie te updaten met de `--configure` optie!
 
 ###17 September 2015 Versie 2.2.0 is uit!
 Zoals hier beneden al vermeld is er veel vernieuwd. Daar kan ik nog aan toevoegen:
