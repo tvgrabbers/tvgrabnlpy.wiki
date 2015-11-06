@@ -466,6 +466,16 @@ Met de komst van de nieuwe bron `NPO.nl` vanaf versie 2.1.7, worden voor die kan
     * L1 TV
     * Omroep Zeeland
 
+En de Radio kanalen:
+
+    * Radio 1
+    * Radio 2
+    * 3FM
+    * Radio 4
+    * Radio 5
+    * Radio 6
+    * FunX
+
 Om een andere `prime_source` in te stellen zet je voor deze kanalen eerst [[use_npo|Over_de_configuratie#use_npo]] = False. **m. i. v. versie 2.2 niet meer van toepassing**
   
 ###append_tvgidstv  
@@ -484,7 +494,8 @@ Om een andere `prime_source` in te stellen zet je voor deze kanalen eerst [[use_
  
 Sorry voor de spelfout, maar die zag ik pas na de commit.  
 Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit de beschrijving op TVgids.nl. Wanneer je voor een kanaal de voorkeur geeft aan een bepaalde bron, dan stel je dat hiermee in. Wanneer deze niet leeg is, dan wordt deze gebruikt. Anders wordt de langst beschikbare gebruikt.  
-Met de nieuwe vpro.nl bron kan ik iedereen aanraden deze in te stellen voor de daar beschikbare tv zenders. De radio zenders hebben doorgaans geen beschrijving. De beschikbare tv zenders zijn:
+Met de nieuwe vpro.nl bron kan ik iedereen aanraden deze in te stellen voor de daar beschikbare tv zenders. De radio zenders hebben doorgaans geen beschrijving. Voeg daartoe [`prefered_description = 7`](https://github.com/tvgrabbers/tvgrabnlpy/wiki/Over_de_configuratie#prefered_description) aan de relevante zenders in je configuratie toe.  
+De beschikbare tv zenders zijn:
 
     * NPO 1
     * NPO 2
