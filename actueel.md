@@ -22,7 +22,7 @@ In de laatste beta(3) is deze bron nog verder uitgediept. Ik kan iedereen aanrad
 Daarnaast lost het een [probleem (issue 46)](https://github.com/tvgrabbers/tvgrabnlpy/issues/46) met de Humo.be site op.  
 Verder een paar kleine fixes en extra zender iconen.  
 Vergeet niet je configuratie te updaten met de `--configure` optie!  
-De laatste beta verwijdert ook oude ongeldige sourceid's van humo.be
+De laatste beta verwijdert daarmee ook oude ongeldige sourceid's van met name humo.be.
 
 ###17 September 2015 Versie 2.2.0 is uit!
 Zoals hier beneden al vermeld is er veel vernieuwd. Daar kan ik nog aan toevoegen:
