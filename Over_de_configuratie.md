@@ -432,8 +432,8 @@ Deze optie kan meerdere malen meegegeven worden en op alle drie de niveaus. Stee
 
 ###prime_source
  Locatie: Kanaal  
- Waarden: (integer) -1-3  
- Default: het eerste niet blanko ID in de volgorde:3, 0, 1, 2 en voor de kanalen in groep 2 en 8: 2, 0, 1  
+ Waarden: (integer) -1-7  
+ Default: Als source 2 of 4 beschikbaar is dan deze, voor de kanalen in groep 2 en 8 (Vlaams): 6. Voor de rest het eerste niet blanko ID in de volgorde:0, 7, 1, 5, 6
  Vanaf versie 2.1  
 
   Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen TeVeblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default.  
@@ -478,12 +478,89 @@ Om een andere `prime_source` in te stellen zet je voor deze kanalen eerst [[use_
   
 ###prefered_description
  Locatie: Kanaal  
- Waarden: (integer) -1-3  
+ Waarden: (integer) -1-7  
  Default: De langste beschrijving die is aangetroffen  
  Vanaf versie 2.1.5  
  
 Sorry voor de spelfout, maar die zag ik pas na de commit.  
-Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit de beschrijving op TVgids.nl. Wanneer je voor een kanaal de voorkeur geeft aan een bepaalde bron, dan stel je dat hiermee in. Wanneer deze niet leeg is, dan wordt deze gebruikt. Anders wordt de langst beschikbare gebruikt.
+Standaard wordt de langst gevonden beschrijving gebruikt. Doorgaans betekent dit de beschrijving op TVgids.nl. Wanneer je voor een kanaal de voorkeur geeft aan een bepaalde bron, dan stel je dat hiermee in. Wanneer deze niet leeg is, dan wordt deze gebruikt. Anders wordt de langst beschikbare gebruikt.  
+Met de nieuwe vpro.nl bron kan ik iedereen aanraden deze in te stellen voor de daar beschikbare tv zenders. De radio zenders hebben doorgaans geen beschrijving. De beschikbare tv zenders zijn:
+
+    * NPO 1
+    * NPO 2
+    * NPO 3
+    * NPO Cultura
+    * NPO Doc
+
+    * Eén
+    * Ketnet
+    * VRT Canvas
+    * BBC 1
+    * BBC 2
+    * BBC Three
+    * BBC Four
+    * ARD
+    * ZDF
+    * WDR Fehrsehen
+    * N3 (NDR)
+
+    * RTL 4
+    * RTL 5
+    * RTL 7
+    * RTL 8
+    * NET 5
+    * SBS 6
+    * SBS 9
+    * Veronica/Jetix
+    * ONS
+    * ARTE
+    * TV 5 Monde Europe
+    * Brava NL
+    * Mezzo
+    * Eurosport
+    * HBO 1
+    * ComedyCentral
+    * Fox Live
+    * 13Th Street
+    * Syfy
+    * Discovery Channel
+    * National Geographic
+    * TLC
+    * 24Kitchen
+
+En de Radio kanalen:
+
+    * Radio 1
+    * Radio 2
+    * 3FM
+    * Radio 4
+    * Radio 5
+    * Radio 6
+
+    * VRT/Radio 1
+    * VRT/Radio 2
+    * Klara
+    * BBC Radio 3
+    * NDR3
+    * WDR3
+
+    * 89,3 Radio West
+    * R Omroep Brabant
+    * R Omroep Zeeland
+    * Radio Gelderland
+    * Radio M Utrecht
+    * Radio Noord
+    * Radio Oost
+    * Radio Rijnmond
+
+    * BNR Nieuwsradio
+    * Arrow Classic Rock
+    * Classic FM
+    * Q-Music
+    * Radio 538
+    * Radio Veronica
+    * Sky Radio
+    * SLAM! FM
 
 ###disable_ttvdb
  Locatie: Commandline. Algemeen, Kanaal  
