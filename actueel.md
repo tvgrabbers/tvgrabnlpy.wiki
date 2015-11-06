@@ -22,7 +22,84 @@ In de laatste [beta(3)](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/be
 Daarnaast lost het een [probleem (issue 46)](https://github.com/tvgrabbers/tvgrabnlpy/issues/46) met de Humo.be site op.  
 Verder een paar kleine fixes en extra zender iconen.  
 Vergeet niet je configuratie te updaten met de `--configure` optie!  
-De laatste beta verwijdert daarmee ook oude ongeldige sourceid's van met name humo.be.
+De laatste beta verwijdert daarmee ook oude ongeldige sourceid's van met name humo.be.  
+De beschikbare tv zenders op vpro.nl zijn:
+
+    * NPO 1
+    * NPO 2
+    * NPO 3
+    * NPO Cultura
+    * NPO Doc
+
+    * Eén
+    * Ketnet
+    * VRT Canvas
+    * BBC 1
+    * BBC 2
+    * BBC Three
+    * BBC Four
+    * ARD
+    * ZDF
+    * WDR Fehrsehen
+    * N3 (NDR)
+
+    * RTL 4
+    * RTL 5
+    * RTL 7
+    * RTL 8
+    * NET 5
+    * SBS 6
+    * SBS 9
+    * Veronica/Jetix
+    * ONS
+    * ARTE
+    * TV 5 Monde Europe
+    * Brava NL
+    * Mezzo
+    * Eurosport
+    * HBO 1
+    * ComedyCentral
+    * Fox Live
+    * 13Th Street
+    * Syfy
+    * Discovery Channel
+    * National Geographic
+    * TLC
+    * 24Kitchen
+
+En de Radio kanalen:
+
+    * Radio 1
+    * Radio 2
+    * 3FM
+    * Radio 4
+    * Radio 5
+    * Radio 6
+
+    * VRT/Radio 1
+    * VRT/Radio 2
+    * Klara
+    * BBC Radio 3
+    * NDR3
+    * WDR3
+
+    * 89,3 Radio West
+    * R Omroep Brabant
+    * R Omroep Zeeland
+    * Radio Gelderland
+    * Radio M Utrecht
+    * Radio Noord
+    * Radio Oost
+    * Radio Rijnmond
+
+    * BNR Nieuwsradio
+    * Arrow Classic Rock
+    * Classic FM
+    * Q-Music
+    * Radio 538
+    * Radio Veronica
+    * Sky Radio
+    * SLAM! FM
 
 ###17 September 2015 Versie 2.2.0 is uit!
 Zoals hier beneden al vermeld is er veel vernieuwd. Daar kan ik nog aan toevoegen:
