@@ -581,7 +581,7 @@ En de Radio kanalen:
  Vanaf versie 2.2.0  
  
  Aanvankelijk gebruikte de nieuwe thetvdb.com lookup om seizoen/episode nummers op te halen functionaliteit die met MythTV mee geïnstalleerd wordt. Deze is nu onafhankelijk aanwezig.  
-Met deze optie kun je deze of algemeen of per kannaal uitzetten. Dit met name als je veel mislukte lookups krijgt. Voor de regionale kanalen (groep 6) staat deze optie altijd uit. Er wordt standaard in het Nederlands, het Engels en eventueel generiek gezocht en voor de kanalen in groep 4 en 5 ook in respectievelijk het Duits of het Frans. Wanneer deze optie algemeen uit staat, dan kun je hem NIET per kanaal activeren! Dus alleen de waarde True heeft zin en een lookup vindt uitsluitend plaats als de waarde zowel algemeen als voor het kanaal False is. Daarnaast moet het een serie zijn en moet er een subtitel zijn.  
+Met deze optie kun je deze of algemeen of per kannaal uitzetten. Dit met name als je veel mislukte lookups krijgt. Voor de regionale kanalen (groep 6) en de radio kanalen (groep 11) staat deze optie altijd uit. Er wordt standaard in het Nederlands, het Engels en eventueel generiek gezocht en voor de kanalen in groep 4 en 5 ook in respectievelijk het Duits of het Frans. Wanneer deze optie algemeen uit staat, dan kun je hem NIET per kanaal activeren! Dus alleen de waarde True heeft zin en een lookup vindt uitsluitend plaats als de waarde zowel algemeen als voor het kanaal False is. Daarnaast moet het een serie zijn en moet er een subtitel zijn.  
  Zie ook [[--add-ttvdb-title|Over_de_configuratie#add-ttvdb-title]] <serie titel> [<taalcode>]
 
 ###mark_hd
