@@ -15,6 +15,10 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###10 november 2015
+[Versie 2.2.4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.4) is stabiel!
+**Vergeet niet de eerste keer met de `--configure' optie te draaien om je configuratie te updaten!**
+
 ###4 November 2015 
 Er is weer een nieuwe grotere Beta update [Versie 2.2.4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.4-p20151106)  
 Deze voegt een nieuwe Bron vpro.nl toe met met name extra radio kanalen  
