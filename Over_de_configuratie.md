@@ -231,7 +231,7 @@ Toon een lijst van de beschikbare logo bronnen met hun ID
  Default: False  
 
 Haal de kanaal gegevens bij de verschillende bronnen op en creëer een configuratiebestand. Wanneer het al bestaat, hernoem dit tot .old en gebruik de er in gevonden instellingen als basis. Specificieer eventueel met [[--config_file|Over_de_configuratie#config_file]] een pad en bestandsnaam.  
-Gebruik deze optie ook om de kanaal gegevens bij te werken. **Bestaande instellingen worden altijd gehandhaafd.**
+Gebruik deze optie ook om de kanaal gegevens bij te werken. Met name na een versie update. **Bestaande instellingen worden altijd gehandhaafd.** Maar inmiddels ongeldige kanaalid's worden verwijderd.
   
 ###config_file
  Locatie: Commandline  
