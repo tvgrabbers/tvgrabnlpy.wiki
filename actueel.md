@@ -17,7 +17,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 
 ###10 november 2015
 [Versie 2.2.4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.4) is stabiel!
-**Vergeet niet de eerste keer met de `--configure' optie te draaien om je configuratie te updaten!**
+**Vergeet niet om je configuratie te updaten door de eerste keer met de `--configure' optie te draaien!**
 
 ###4 November 2015 
 Er is weer een nieuwe grotere Beta update [Versie 2.2.4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.4-p20151106)  
