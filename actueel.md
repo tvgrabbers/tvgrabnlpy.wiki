@@ -16,9 +16,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###12 november 2015
-Speciaal voor onze Vlaamse gebruikers een nieuwe bron: www.nieuwsblad.be. Deze bron levert naast een aantal op Humo.be verdwenen zenders, de Vlaamse Regionale zenders. Bovendien levert het een backup als Humo weer zijn ID's gaat veranderen. [Versie 2.2.5 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.5-p20151112).  
-Vooralsnog levert deze bron alleen tijden en titels. Mogelijk kan ik later nog proberen de beschrijvingen van hun detailpagina's toe te voegen, maar daar moet ik nog over nadenken.  
-Maar misschien weet iemand een betere bron voor deze Vlaamse Regionale zenders en misschien ook voor extra (Vlaamse) radio zenders?
+Speciaal voor onze Vlaamse gebruikers een nieuwe bron: www.nieuwsblad.be. Deze bron levert naast een aantal op Humo.be verdwenen zenders, de Vlaamse Regionale zenders. Bovendien levert het een backup als Humo weer zijn ID's gaat veranderen.  
+[Versie 2.2.5 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.5-p20151112).  
+Vooralsnog levert deze bron alleen tijden en titels. Mogelijk kan ik later nog proberen de beschrijvingen van hun detailpagina's toe te voegen, maar daar moet ik nog over nadenken. Of misschien weet iemand een betere bron voor deze Vlaamse Regionale zenders en misschien ook voor extra (Vlaamse) radio zenders?
 
 ###10 november 2015
 [Versie 2.2.4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.4) is stabiel!
