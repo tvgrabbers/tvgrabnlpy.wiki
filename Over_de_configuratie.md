@@ -1,3 +1,4 @@
+**Om na een update van nieuwe/geüpdate bronnen/kanalen gebruik te kunnen maken, moet je altijd eerst een keer met de `--configure` optie, wanneer nodig aangevuld met de `--config <configuratie bestand>` optie, draaien. Je configuratie wordt dan bijgewerkt!**  
 [[Home|Home]]  
 [[Over de Installatie|Installatie]]  
 [[Over de configuratie|Over_de_configuratie]]  
