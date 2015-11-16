@@ -4,6 +4,8 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 
 Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan op onze [Google Group](https://groups.google.com/forum/#!forum/tvgrabnlpy)!
 
+**Om na een update van nieuwe/geüpdate bronnen/kanalen gebruik te kunnen maken, moet je altijd eerst een keer met de `--configure` optie, wanneer nodig aangevuld met de `--config <configuratie bestand>` optie, draaien. Je configuratie wordt dan bijgewerkt!**
+
 [[Home|Home]]  
 [[Over de Installatie|Installatie]]  
 [[Over de configuratie|Over_de_configuratie]]  
@@ -15,10 +17,11 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-###12 november 2015
+###16 november 2015
 Speciaal voor onze Vlaamse gebruikers een nieuwe bron: www.nieuwsblad.be. Deze bron levert naast een aantal op Humo.be verdwenen zenders, de Vlaamse Regionale zenders. Bovendien levert het een backup als Humo weer zijn ID's gaat veranderen.  
-[Versie 2.2.5 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.5-p20151112).  
-Vooralsnog levert deze bron alleen tijden en titels. Mogelijk kan ik later nog proberen de beschrijvingen van hun detailpagina's toe te voegen, maar daar moet ik nog over nadenken. Of misschien weet iemand een betere bron voor deze Vlaamse Regionale zenders en misschien ook voor extra (Vlaamse) radio zenders?
+[Versie 2.2.5](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.5).  
+Vooralsnog levert deze bron alleen tijden en titels. Mogelijk kan ik later nog proberen de beschrijvingen van hun detailpagina's toe te voegen, maar daar moet ik nog over nadenken. Of misschien weet iemand een betere bron voor deze Vlaamse Regionale zenders en misschien ook voor extra (Vlaamse) radio zenders?  
+Verder nieuw seizoen/episode info van de tvgids.nl detail pagina's
 
 ###10 november 2015
 [Versie 2.2.4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.4) is stabiel!
