@@ -4,7 +4,7 @@ HEB JE WENSEN, PROBLEMEN, WEET JE EEN GEWELDIGE NIEUWE BRON, KLOPT ER VOLGENS JO
 
 Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan op onze [Google Group](https://groups.google.com/forum/#!forum/tvgrabnlpy)!
 
-**Om na een update van nieuwe/geüpdate bronnen/kanalen gebruik te kunnen maken, moet je altijd eerst een keer met de `--configure` optie, wanneer nodig aangevuld met de `--config <configuratie bestand>` optie, draaien. Je configuratie wordt dan bijgewerkt!**
+**Om na een update van nieuwe/geüpdate bronnen/kanalen gebruik te kunnen maken, moet je altijd eerst een keer met de `--configure` optie, wanneer nodig aangevuld met de `--config-file <configuratie bestand>` optie, draaien. Je configuratie wordt dan bijgewerkt!**
 
 [[Home|Home]]  
 [[Over de Installatie|Installatie]]  
