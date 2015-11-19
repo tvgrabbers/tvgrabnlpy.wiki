@@ -49,7 +49,7 @@
 [[slow|Over_de_configuratie#fast]]  
 [[slowdays|Over_de_configuratie#slowdays]]  
 [[tevedays|Over_de_configuratie#tevedays]]  
-...deprecated sinds 2.2 gebruik gewoon day  
+...deprecated sinds 2.2 gebruik gewoon days  
 [[use_npo|Over_de_configuratie#use_npo]] (NIEUW in 2.1.7)  
 ...deprecated sinds 2.2  
 ...gebruik [[disable_source|Over_de_configuratie#disable_source]] 4  
