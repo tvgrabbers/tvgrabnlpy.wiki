@@ -21,6 +21,7 @@
 [[disable_source|Over_de_configuratie#disable_source]] (NIEUW in 2.2)  
 [[disable_ttvdb|Over_de_configuratie#disable_ttvdb]] (NIEUW in 2.2)  
 [[fast|Over_de_configuratie#fast]]  
+[[group_active_channels|Over_de_configuratie#group_active_channels]] (NIEUW in 2.2.6)  
 [[help|Over_de_configuratie#help]]  
 [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]] (NIEUW in 2.2)  
 [[log_level|Over_de_configuratie#log_level]]  
