@@ -234,6 +234,14 @@ Toon een lijst van de beschikbare logo bronnen met hun ID
 Haal de kanaal gegevens bij de verschillende bronnen op en creëer een configuratiebestand. Wanneer het al bestaat, hernoem dit tot .old en gebruik de er in gevonden instellingen als basis. Specificieer eventueel met [[--config_file|Over_de_configuratie#config_file]] een pad en bestandsnaam.  
 Gebruik deze optie ook om de kanaal gegevens bij te werken. Met name na een versie update. **Bestaande instellingen worden altijd gehandhaafd.** Maar inmiddels ongeldige kanaalid's worden verwijderd.
   
+###group_active_channels  
+ Locatie: Commandline. Algemeen  
+ Commandline: `--group_active_channels`  
+ Waarden: Boolean  
+ Default: False
+
+Deze optie heeft alleen een functie tezamen met `configure`. Wanneer deze met `--configure` meegegeven wordt, dan worden alle actieve kanalen bovenaan in de `[Channels]` sectie geplaatst. Laat je deze de volgende keer weg, dan worden ze weer in hun normale groep geplaatst. Wanneer je dit altijd wil dan kun je deze optie ook in je configuratiebestand op `True` zetten. De commandline optie verandert de waarde in het configuratie bestand nooit.
+
 ###config_file
  Locatie: Commandline  
  Commandline: `--config-file, -C <bestand>`  
