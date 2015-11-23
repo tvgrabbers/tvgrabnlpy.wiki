@@ -18,7 +18,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###23 november 2015
-Mede dankzij een hoop uitzoekwerk van 'kyl416' (hij wil z'n echte naam niet noemen) is er binnenkort weer een nieuwe versie. Veel van de bron combinatie zijn geupdate. De Vlaamse en de Nederlandse listings van Comedy Central, Fox, MTV, Nickelodeon en TLC, en de Franse en Duitse listings van RTL en Arte zijn gesplitst. Voor de kanalen BBC 3, BBC 4, Veronica en Ketnet zijn de combi listings gescheiden van de afzonderlijke. Je kunt dus kiezen voor Veronica met of zonder de Disney XD gegevens. Bij de combi listings wordt aan het eind de data van de afzonderlijke listings ingevoegd. Je moet dus eventueel je XMLTVid aanpassen
+Mede dankzij een hoop uitzoekwerk van 'kyl416' (hij wil z'n echte naam niet noemen) is er binnenkort weer een nieuwe versie. Veel van de bron combinatie zijn geupdate. De Vlaamse en de Nederlandse listings van Comedy Central, Fox, MTV, Nickelodeon en TLC, en de Franse en Duitse listings van RTL en Arte zijn gesplitst. Voor de kanalen BBC 3, BBC 4, Veronica en Ketnet zijn de combi listings gescheiden van de afzonderlijke. Je kunt dus kiezen voor Veronica met of zonder de Disney XD gegevens. Bij de combi listings wordt aan het eind de data van de afzonderlijke listings ingevoegd. **Hiervoor moet deze zender wel nog in je configuratie staan, al mag deze met een `#` uitgeschakeld zijn!** Je moet dus eventueel je XMLTVid aanpassen
 ```
 Gecombineerde XMLTVid's							Gescheiden XMLTVid's	
 BBC Three / CBBC:			5-24443943013		BBC 3:    300
