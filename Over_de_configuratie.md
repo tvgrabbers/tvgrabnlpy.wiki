@@ -442,10 +442,10 @@ Deze optie kan meerdere malen meegegeven worden en op alle drie de niveaus. Stee
 ###prime_source
  Locatie: Kanaal  
  Waarden: (integer) -1-7  
- Default: Als source 2 of 4 beschikbaar is dan deze, voor de kanalen in groep 2 en 8 (Vlaams): 6. Voor de rest het eerste niet blanko ID in de volgorde:0, 7, 1, 5, 6
+ Default: Als source 2 of 4 beschikbaar is dan deze, voor de kanalen in groep 2 en 8 (Vlaams): 6. Voor de rest het eerste niet blanko ID in de volgorde:0, 7, 1, 5, 6, 8. Met ingang van versie 2.2.6 is de default voor de Nederlandse regionale kanalen van 4 naar 5 overgeheveld. Ook staan er een paar uitzonderingen in sourcematching.json.
  Vanaf versie 2.1  
 
-  Dit is de bron, die de start en eind tijden levert. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen TeVeblad.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default.  
+  Dit is de bron, die de start en eind tijden levert en primair de titel. Dus standaard voor RTL kanalen RTL.nl, voor Vlaamse kanalen Humo.be en voor de rest de eerst beschikbare. Een waarde van -1 betekent gebruik de default.  
 Met de komst van de nieuwe bron `NPO.nl` vanaf versie 2.1.7, worden voor die kanalen altijd de begin en eindtijden van NPO.nl gebruikt. Deze zijn ver superieur. Deze kanalen zijn:
 
     * NPO 1
