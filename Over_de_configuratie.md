@@ -441,7 +441,7 @@ Deze optie kan meerdere malen meegegeven worden en op alle drie de niveaus. Stee
 
 ###prime_source
  Locatie: Kanaal  
- Waarden: (integer) -1-7  
+ Waarden: (integer) -1-8  
  Default: Als source 2 of 4 beschikbaar is dan deze, voor de kanalen in groep 2 en 8 (Vlaams): 6. Voor de rest het eerste niet blanko ID in de volgorde:0, 7, 1, 5, 6, 8. Met ingang van versie 2.2.6 is de default voor de Nederlandse regionale kanalen van 4 naar 5 overgeheveld. Ook staan er een paar uitzonderingen in sourcematching.json.
  Vanaf versie 2.1  
 
@@ -497,7 +497,7 @@ Om een andere `prime_source` in te stellen zet je voor deze kanalen eerst [[use_
   
 ###prefered_description
  Locatie: Kanaal  
- Waarden: (integer) -1-7  
+ Waarden: (integer) -1-8  
  Default: De langste beschrijving die is aangetroffen  
  Vanaf versie 2.1.5  
  
