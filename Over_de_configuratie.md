@@ -260,7 +260,15 @@ Wanneer je dit in combinatie met [[--configure|Over_de_configuratie#configure]] 
  Vanaf versie 2.0
 
 Sla de huidige opties op in het configuratiebestand
-  
+
+###always_use_json  
+ Locatie: Algemeen  
+ Waarden: Boolean  
+ Default: True
+ Vanaf versie 2.2.6
+
+Wanneer deze waarde op False gezet wordt, dan worden wijzigingen van de kanaalnamen, de kanaalgroepen en de prime_source door de gebruiker nooit overschreven door waarden in `sourcematching.json`. Helaas kan dit betekenen dat ook sommige andere updates niet goed verwerkt worden. Heb je geen aangepaste waarden, laat dit dan gewoon op True staan. Alle updates vanuit `sourcematching.json` worden dan altijd verwerkt.
+
 ###output_file
  Locatie: Commandline. Algemeen  
  Commandline: `--output ,-W <bestand>`  
