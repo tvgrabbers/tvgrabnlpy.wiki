@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###27 november 2015
+Door een kleine fout in de vpro.nl bron, crasht deze op het eind van de maand. De andere bronnen voltooien gewoon de fetch. Een fix is in [2.2.6 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.6-p20151127) opgenomen. Ergens komende week verwachten we deze versie stabiel te verklaren.
+
 ###23 november 2015
 Mede dankzij een hoop uitzoekwerk van 'kyl416' (hij wil z'n echte naam niet noemen) is er binnenkort weer een nieuwe versie. Veel van de bron combinatie zijn geupdate. De Vlaamse en de Nederlandse listings van Comedy Central, Fox, MTV, Nickelodeon en TLC, en de Franse en Duitse listings van RTL en Arte zijn gesplitst. Voor de kanalen BBC 3, BBC 4, Veronica en Ketnet zijn de combi listings gescheiden van de afzonderlijke. Je kunt dus kiezen voor Veronica met of zonder de Disney XD gegevens. Bij de combi listings wordt aan het eind de data van de afzonderlijke listings ingevoegd. **Hiervoor moet deze zender wel nog in je configuratie staan, al mag deze met een `#` uitgeschakeld zijn!** Je moet eventueel je XMLTVid aanpassen:
 ```
@@ -28,7 +31,7 @@ Veronica / Disney XD		veronica			Veronica: 34		Disney XD: 311
 ```
 Verder is de verdeling in de taalgroepen in de configuratie verbeterd. Dit levert ook een nieuwe optie: [[group_active_channels|Over_de_configuratie#group_active_channels]]. Wanneer je deze samen met [[--configure|Over_de_configuratie#configure]] op de commandline mee geeft worden alle actieve kanalen boven in je configuratie, bij elkaar geplaatst. Wanneer je dit standaard wilt, dan kun je deze optie ook in je configuratie op True zetten.  
 Alle informatie die hiervoor nodig is is uit de code gehaald en in een apart bestand `sourcematching.json` geplaatst. Dit wordt elke keer van Github gedownload. Wanneer dit bestand geüpdate wordt, dan krijg je nu in je log een bericht om met [[--configure|Over_de_configuratie#configure]] je configuratie bij te werken. Hiervoor zie je in je configuratie een nieuwe waarde `data_version = ...`. Dit is de laatste verwerkte versie van dit bestand. Ook krijg je nu in je log een bericht wanneer er een nieuwe stabiele release is, eventueel met een korte toelichting. Een bijkomend gevolg is dat de minimum Python versie naar 2.7.9 omhoog gegaan is. Eerdere versies kunnen niet goed/veilig met https overweg. Maar updates zoals hierboven genoemd, zijn nu veel eenvoudiger. **En aarzel vooral niet om correcties te melden!**  
-Op dit moment is deze versie [2.2.6](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.6-p20151123-2) nog in beta
+Op dit moment is deze versie [2.2.6](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.6-p20151127) nog in beta
 
 ###16 november 2015
 Speciaal voor onze Vlaamse gebruikers een nieuwe bron: www.nieuwsblad.be. Deze bron levert naast een aantal op Humo.be verdwenen zenders, de Vlaamse Regionale zenders. Bovendien levert het een backup als Humo weer zijn ID's gaat veranderen.  
