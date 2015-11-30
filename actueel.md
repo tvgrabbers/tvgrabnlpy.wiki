@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###30 november 2015
+[Versie 2.2.6](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.6) is stabiel. Check voortaan regelmatig je log voor aankondigingen van updates.
+
 ###27 november 2015
 Door een kleine fout in de vpro.nl bron, crasht deze op het eind van de maand. De andere bronnen voltooien gewoon de fetch. Een fix is in [2.2.6 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.6-p20151127) opgenomen. Ergens komende week verwachten we deze versie stabiel te verklaren.  
 In deze laatste beta zijn ook nog een paar datatabellen aan `sourcematching.json` toegevoegd. En er is een nieuwe optie `always_use_json` aan je configuratie toegevoegd. Deze staat standaard aan. Wanneer je custom kanaal namen, groepen of prime_source settings in je configuratie hebt, kunnen deze door data in `sourcematching.json` overschreven worden. Door deze optie op False te zetten voorkom je dit. Helaas betekent dit ook dat ook sommige updates niet doorkomen, dus laat deze op True staan, tenzij je weet wat je doet.
