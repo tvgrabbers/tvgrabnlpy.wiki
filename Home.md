@@ -17,7 +17,7 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 
 ###Samenvatting
 
-tv_grab_nl_py is een [XMLTV](http://xmltv.org)-compatibele grabber voor Nederlandse en Vlaamse televisie die [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [RTL.nl](http://www.rtl.nl), [NPO.nl](http://www.npo.nl), [horizon.tv](http://www.horizon.tv) [Humo.be](http://www.humo.be) en [VPRO.nl](http://www.vpro.nl), [Nieuwsblad.be](http://www.nieuwsblad.be) en [Primo.eu](http://www.primo.eu) als bron gebruikt.
+tv_grab_nl_py is een [XMLTV](http://xmltv.org)-compatibele grabber voor Nederlandse en Vlaamse televisie die [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [RTL.nl](http://www.rtl.nl), [NPO.nl](http://www.npo.nl), [Horizon.tv](http://www.horizon.tv) [Humo.be](http://www.humo.be), [VPRO.nl](http://www.vpro.nl), [NieuwsBlad.be](http://www.nieuwsblad.be) en [Primo.eu](http://www.primo.eu) als bron gebruikt.
 
 Prettige eigenschappen zijn:
   * detailinformatie wordt gecached
