@@ -29,6 +29,10 @@
 [[logos|Over_de_configuratie#logos]]  
 [[long_descr|Over_de_configuratie#long_descr]]  
 [[mark_HD|Over_de_configuratie#mark_HD]]  
+[[mail_log|Over_de_configuratie#mail_log]] (nieuw in 2.2.7)  
+[[mail_log_address|Over_de_configuratie#mail_log_address]] (nieuw in 2.2.7)  
+[[mailport|Over_de_configuratie#mailport]] (nieuw in 2.2.7)  
+[[mailserver|Over_de_configuratie#mailserver]] (nieuw in 2.2.7)  
 [[match_log_level|Over_de_configuratie#match_log_level]]  
 [[max_overlap|Over_de_configuratie#max_overlap]]  
 [[nocattrans|Over_de_configuratie#cattrans]]  
