@@ -217,8 +217,40 @@ Toon een lijst van de beschikbare logo bronnen met hun ID
   * 2 = Log resterende programs
   * 4 = Log succesvolle matches
   
+###mail_log
+ Locatie: Algemeen  
+ Waarden: Boolean  
+ Default: False  
+ Vanaf versie 2.2.7  
+
+ Mail het log. Deze optie ondersteunt vooralsnog geen ssl/starttls en geen authenticatie. Wanneer je deze optie activeert, is het verstandig eerst een keer in een console te testen of het werkt. Eventuele fouten komen namelijk niet in het log, want dat is al gesloten. Ze verschijn wel op het scherm via stderr.
+
+###mailserver
+ Locatie: Algemeen  
+ Waarden: string  
+ Default: localhost  
+ Vanaf versie 2.2.7  
+
+ De dns-naam van je mailserver. 
+
+###mailport
+ Locatie: Algemeen  
+ Waarden: Integer  
+ Default: 25  
+ Vanaf versie 2.2.7  
+
+ De poort waarop jouw mailserver luistert. 
+
+###mail_log_address
+ Locatie: Algemeen  
+ Waarden: String  
+ Default: postmaster  
+ Vanaf versie 2.2.7  
+
+ Het e-mail adres waarnaartoe je log gestuurd moet worden. 
+
 ###quiet
- Locatie: Commandline. Algemeen  
+ Locatie: Commandline, Algemeen  
  Commandline: `--quiet ,-q /--verbose , -v`  
  Waarden: Boolean  
  Default: False  
