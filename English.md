@@ -5,7 +5,7 @@
 [[The available Logos|Logos]]  
 [Problems and Errors](https://github.com/tvgrabbers/tvgrabnlpy/issues)  
 [Questions and Remarks](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
-[Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
+[Latest stable 2.2](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###Summary
 
