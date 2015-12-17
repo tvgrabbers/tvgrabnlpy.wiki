@@ -17,10 +17,10 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-###9 december 2016
-[Versie 2.2.7 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.7-p20151214) met een nieuwe Vlaamse bron Primo.eu. Deze levert een paar extra kanalen en meer info voor de bestaande Vlaamse en andere kanalen. Deze bron is net als Horizon van Ziggo een streaming-media site. Ik verwacht dan ook dat deze data vrij accuraat is.  
+###17 december 2016
+[Versie 2.2.7](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.7) met een nieuwe Vlaamse bron Primo.eu. Deze levert een paar extra kanalen en meer info voor de bestaande Vlaamse en andere kanalen. Deze bron is net als Horizon van Ziggo een streaming-media site. Ik verwacht dan ook dat deze data vrij accuraat is.  
 Wanneer je [Versie 2.2.6](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.6) al geïnstalleerd hebt, dan heb je inmiddels ook een paar updates in `sourcematching.json` langs zien komen.  
-Nieuw in deze versie ook de optie om je log te mailen!
+Nieuw in deze versie ook de optie om je log te mailen! Zie de [[mail_log optie|Over_de_configuratie#mail_log]]
 
 ###30 november 2015
 [Versie 2.2.6](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.6) is stabiel. Check voortaan regelmatig je log voor aankondigingen van updates.
