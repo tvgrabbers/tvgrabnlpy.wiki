@@ -17,18 +17,6 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-###18 december 2015
-Er is een klein probleem met de nieuwe Kadet lineup. Het oude tvgids.tv ID weigert te verdwijnen en veroorzaakt een freeze. De korte oplossing is dit handmatig in je configuratie te verwijderen:
-```
-Kadet;9;1-jim;;jim;;;;;55;;kadet;kadet;6;873389.jpg
-```
-wordt:
-```
-Kadet;9;1-jim;;;;;;;55;;kadet;kadet;6;873389.jpg
-```
-Wanneer je Kadet niet binnenhaalt, kun je dit negeren!  
-Inmiddels is [Versie 2.2.7](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.7) gepatched.
-
 ###17 december 2015
 [Versie 2.2.7](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.7) met een nieuwe Vlaamse bron Primo.eu. Deze levert een paar extra kanalen en meer info voor de bestaande Vlaamse en andere kanalen. Deze bron is net als Horizon van Ziggo een streaming-media site. Ik verwacht dan ook dat deze data vrij accuraat is.  
 Wanneer je [Versie 2.2.6](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.6) al geïnstalleerd hebt, dan heb je inmiddels ook een paar updates in `sourcematching.json` langs zien komen.  
