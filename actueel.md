@@ -26,7 +26,8 @@ wordt:
 ```
 Kadet;9;1-jim;;;;;;;55;;kadet;kadet;6;873389.jpg
 ```
-Wanneer je Kadet niet binnenhaalt, kun je dit negeren!
+Wanneer je Kadet niet binnenhaalt, kun je dit negeren!  
+Inmiddels is [Versie 2.2.7](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.7) gepatched.
 
 ###17 december 2015
 [Versie 2.2.7](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.7) met een nieuwe Vlaamse bron Primo.eu. Deze levert een paar extra kanalen en meer info voor de bestaande Vlaamse en andere kanalen. Deze bron is net als Horizon van Ziggo een streaming-media site. Ik verwacht dan ook dat deze data vrij accuraat is.  
