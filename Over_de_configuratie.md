@@ -373,6 +373,16 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
 
  Om precies te zijn is dit iets ingewikkelder. Details kunnen van TVgids.nl en van TVgids.tv  gehaald worden. De gegevens van TVgids.nl zijn veel completer, maar zijn er maar voor vier dagen en voor minder kanalen. Wanneer er dus een TVgids.nl pagina bekend is, dan heeft dit altijd de voorkeur. Dus zelfs wanneer er al eerder van TVgids.tv een detail pagina is opgehaald en in de cache zit, dan wordt een TVgids.nl pagina toch opgehaald! Wanneer een TVgids.nl detail fetch faalt( meestal omdat hij niet bestaat, de ‘Internal Server Error’ fouten), dan wordt opnieuw in de cache gekeken en wordt eventueel alsnog een TVgids.tv pagina opgehaald.
  
+###xmltvid_alias
+ Locatie: Kanaal  
+ Waarden: string  
+ Default: None  
+ Vanaf versie 2.2.8  
+
+ Met deze optie kan je een xmltvID forceren. Wanneer je ook `compat` hieronder ingesteld hebt, dan wordt aan deze string nog '.TVgids.nl' toegevoegd. Wees voorzichtig dat je niet een al bestaand ID instelt. De twee kanalen kunnen dan door elkaar gaan lopen.  
+ Deze optie wordt voornamelijk door `--configure` gebruikt, wanneer door omstandigheden een chanid verandert. In `sourcematching.json` staat een lijst van in de afgelopen 3 maanden veranderde chanids. Wanneer tijdens `--configure` een van deze chanids actief aangetroffen wordt, dan wordt het chanid aangepast en het alias op de oude waarde gezet. Uiteraard mits het alias niet al ingesteld is. In het log zul je hiervan een melding vinden. Het is dan aan jou om te kiezen om of dit alias te blijven gebruiken of om in MythTV, TVheadend of wat je ook gebruikt het xmltvID aan te passen en het alias te verwijderen.  
+Waarschijnlijk kiezen we er vanaf versie 2.2.8 ook voor om aan de uitzonderingspositie van de chanids die met '0-' of '1-' beginnen een eind te maken, door het chanid zonder dat voorvoegsel als `xmltvid_alias` in te stellen. Het is dan wederom aan iedereen persoonlijk de keus om de aliassen te gebruiken of in je TV programma de xmltvID's aan te passen. `--configure` zal nooit een bestaand alias aanpassen.
+
 ###compat
  Locatie: Commandline. Algemeen, Kanaal  
  Commandline: `--compat ,-x`  
