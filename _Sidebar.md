@@ -62,5 +62,6 @@
 [[use_utc|Over_de_configuratie#use_utc]]  
 [[verbose|Over_de_configuratie#quiet]]  
 [[version|Over_de_configuratie#version]]  
+[[xmltvid_alias|Over_de_configuratie#xmltvid_alias]] (NIEUW in 2.2.8)  
 
 [[tv_grab_nl_py.set|Over_de_configuratie#tv_grab_nl_pyset]]
