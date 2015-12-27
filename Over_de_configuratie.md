@@ -78,7 +78,7 @@ Vanaf versie 2.2 is dit iets genuanceerder. De eerste drie (het te gebruiken cha
     * 9 'Internationaal',
     * 10 'Overig'
     * 11 'Radio Nederlands'
-  * Vanaf versie 2.2 staat als derde het te gebruiken chanid. Om overlap tussen de id's van de verschillende bronnen te voorkomen bestaat dit uit het bron-id gevolgd door het kanaal-id voor die bron. In principe is dit ook het xmltv-id. Echter vanwege compatibiliteit wordt voor het xmltv-id een bronnummer van 3 of lager weggelaten. Dus 'NPO-1' heeft chanid '0-1', maar nog steeds xmltv-id '1'. Ziggo 'Zender van de maand' heeft een chanid én een xmltv-id van '5-24443943085'.
+  * Vanaf versie 2.2 staat als derde het te gebruiken chanid. Om overlap tussen de id's van de verschillende bronnen te voorkomen bestaat dit uit het bron-id gevolgd door het kanaal-id voor die bron. In principe is dit ook het xmltv-id. Echter vanwege compatibiliteit wordt voor het xmltv-id een bronnummer van 3 of lager weggelaten. Dus 'NPO-1' heeft chanid '0-1', maar nog steeds xmltv-id '1'. Ziggo 'Zender van de maand' heeft een chanid én een xmltv-id van '5-24443943085'. **Vanaf versie 2.2.8** wordt standaard voor alle kanalen het chanid als xmltvid gebruikt. Je kunt eventueel [[legacy_xmltvids|Over_de_configuratie#legacy_xmltvids]] op `True` zetten om dit oude gedrag te handhaven. Dit wordt bij een conversie automatisch voor je gedaan.
   * Het ID op TVgids.nl. Om dit kanaal niet van deze bron op te halen, verwijder je het ID. Wanneer dit het eerste ID was, moet je ook de bijbehorende sectie naam met kanaal instellingen aanpassen naar het eerste niet blanco ID in deze lijst.  
 Vanaf versie 2.2 Gebruik je het chanid voor de kanaal instellingen en een bron uitschakelen kan met de optie [[disable_source|Over_de_configuratie#disable_source]]
   * Het ID op TVgids.tv.
@@ -382,6 +382,16 @@ Verwijder verouderde gegevens uit de cache. Dit gebeurt automatisch aan het begi
  Met deze optie kan je een xmltvID forceren. Wanneer je ook `compat` hieronder ingesteld hebt, dan wordt aan deze string nog '.TVgids.nl' toegevoegd. Wees voorzichtig dat je niet een al bestaand ID instelt. De twee kanalen kunnen dan door elkaar gaan lopen.  
  Deze optie wordt voornamelijk door `--configure` gebruikt, wanneer door omstandigheden een chanid verandert. In `sourcematching.json` staat een lijst van in de afgelopen 3 maanden veranderde chanids. Wanneer tijdens `--configure` een van deze chanids actief aangetroffen wordt, dan wordt het chanid aangepast en het alias op de oude waarde gezet. Uiteraard mits het alias niet al ingesteld is. In het log zul je hiervan een melding vinden. Het is dan aan jou om te kiezen om of dit alias te blijven gebruiken of om in MythTV, TVheadend of wat je ook gebruikt het xmltvID aan te passen en het alias te verwijderen.  
 Waarschijnlijk kiezen we er vanaf versie 2.2.8 ook voor om aan de uitzonderingspositie van de chanids die met '0-' of '1-' beginnen een eind te maken, door het chanid zonder dat voorvoegsel als `xmltvid_alias` in te stellen. Het is dan wederom aan iedereen persoonlijk de keus om de aliassen te gebruiken of in je TV programma de xmltvID's aan te passen. `--configure` zal nooit een bestaand alias aanpassen.
+
+###legacy_xmltvids
+ Locatie: Commandline. Algemeen, Kanaal  
+ Commandline: `--legacy_xmltvids ,-X`  
+ Waarden: Boolean  
+ Default: False (behalve bij een pre 2.2.8 configuratie. Bij de conversie wordt deze op True gezet)  
+ Vanaf versie 2.2.8  
+
+ Vanaf versie 2.2 werd, met het toenemend aantal bronnen, het sourceid voor het kanaalid gevoegd om het chanid en daarmee het xmltvid te krijgen. Dit chanid is het derde item in elke kanaal string.  
+ Voor de toen al bestaande bronnen is toen een uitzondering gemaakt. NPO 1 heeft dus een chanid van `0-1` en een xmltvid van `1`. Aan deze uitzondering komt nu een eind, tenzij je deze waarde op `True` instelt. Wanneer een oudere configuratie wordt aangetroffen, dan wordt, om het moment van verandering aan jouw te laten, bij de conversie deze optie op True gezet. Er verandert dus niets. We raden wel aan om bij een nieuwe situatie, deze optie op False te laten staan en overal de chanids als xmltvid te gebruiken. 
 
 ###compat
  Locatie: Commandline. Algemeen, Kanaal  
