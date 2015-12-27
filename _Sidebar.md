@@ -25,6 +25,7 @@
 [[group_active_channels|Over_de_configuratie#group_active_channels]] (NIEUW in 2.2.6)  
 [[help|Over_de_configuratie#help]]  
 [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]] (NIEUW in 2.2)  
+[[legacy_xmltvids|Over_de_configuratie#legacy_xmltvids]] (NIEUW in 2.2.8)
 [[log_level|Over_de_configuratie#log_level]]  
 [[logos|Over_de_configuratie#logos]]  
 [[long_descr|Over_de_configuratie#long_descr]]  
