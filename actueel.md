@@ -18,7 +18,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ###5 januari 2016
-Door een verandering in de genre weergave op vpro.nl falen sommige programma's. In het log zie je meldingen zoals:
+Door een verandering in de genre weergave op vpro.nl falen sommige programma's. Mogelijk treed deze fout alleen bij Python 2.7.10 op en niet bij 2.7.9! In het log zie je meldingen zoals:
 ```
 2016-01-05 05:50:04 : Traceback (most recent call last):
 2016-01-05 05:50:04 :   File "/usr/bin/tv_grab_nl_py", line 11163, in get_programs
