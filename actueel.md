@@ -25,7 +25,7 @@ Door een verandering in de genre weergave op vpro.nl falen sommige programma's. 
 2016-01-05 05:50:04 :     config.new_cattrans[self.proc_id][pg] = (u'Overige', u'')
 2016-01-05 05:50:04 : TypeError: unhashable type: 'list'
 ```
-Het line nummer kan iets afwijken. Dit wordt in principe door de andere bronnen opgevangen. In de loop van deze maand komt versie 2.2.8 waarin dit ondervangen wordt.
+Het line nummer kan iets afwijken. Dit wordt in principe door de andere bronnen opgevangen. In de loop van deze maand komt versie 2.2.8 waarin dit ondervangen wordt. Deze is nu hier in [Beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.8-p20160105) te vinden.
 
 ###17 december 2015
 [Versie 2.2.7](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.7) met een nieuwe Vlaamse bron Primo.eu. Deze levert een paar extra kanalen en meer info voor de bestaande Vlaamse en andere kanalen. Deze bron is net als Horizon van Ziggo een streaming-media site. Ik verwacht dan ook dat deze data vrij accuraat is.  
