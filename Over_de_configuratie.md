@@ -66,18 +66,24 @@ NPO 2;1;2;nederland-2;;npo-2;2;1165803/npo-2.jpg
 Dit zijn acht instellingen gescheiden door ’;’. Een regel die niet precies 7 ‘;’s bevat wordt genegeerd!  
 Vanaf versie 2.2 is dit iets genuanceerder. De eerste drie (het te gebruiken chanid is op plek drie ingevoegd) en de laatste twee liggen vast. Daar tussen in bevinden zich 1 of meer ID's.
   * De eerste is de naam van het kanaal. Deze naam wordt in de xml output gebruikt en kun je naar behoefte aanpassen. Zolang er maar geen ‘;’s in voor komen. Standaard wordt de naam die de eerste bron levert, gebruikt.
-  * De groep:  Dit wordt voornamelijk gebruikt om de kanalen in de configuratie te groeperen. Je kunt dit rustig veranderen. Bij een volgende scan wordt dit kanaal dan in de nieuwe groep geplaatst. Daarnaast wordt dit gebruikt om de Vlaamse kanalen te herkennen. Voor kanalen in groep 2 en 8 wordt standaard (dus als je de optie [[prime_source|Over_de_configuratie#prime_source]] niet hebt ingesteld) TeVeblad.be voor de begin en eind tijden gebruikt. Vanaf versie 2.2 is TeVeblad.be vervangen door Humo.be
+  * De groep:  Dit wordt voornamelijk gebruikt om de kanalen in de configuratie te groeperen. Daarnaast wordt dit gebruikt om de Vlaamse kanalen te herkennen. Voor kanalen in groep 2, 8, 9 en 12 wordt standaard (dus als je de optie [[prime_source|Over_de_configuratie#prime_source]] niet hebt ingesteld) TeVeblad.be voor de begin en eind tijden gebruikt. Vanaf versie 2.2 is TeVeblad.be vervangen door Humo.be of een van de andere Vlaamse bronnen. Ook andere configuratie instellingen worden inmiddels door de groep geregeld. Daarom worden eventueel veranderde groepen gereset door `--configure`, tenzij je de optie [[always_use_json|Over_de_configuratie#always_use_json]] op False hebt gezet!
     * 1 'Nederlands',
     * 2 'Vlaams',
     * 3 'Engels',
     * 4 'Duits',
     * 5 'Frans',
     * 6 'Nederlands Regionaal',
+    * 15 'Nederlands Sport',
+    * 16 'Nederlands Film',
     * 7 'Nederlands Overig',
-    * 8 'Vlaams Overig',
-    * 9 'Internationaal',
-    * 10 'Overig'
-    * 11 'Radio Nederlands'
+    * 8 'Vlaams Regionaal',
+    * 9 'Vlaams Overig',
+    * 14 'Europees',
+    * 10 'Internationaal',
+    * 11 'Radio Nederlands',
+    * 12 'Radio Vlaams',
+    * 13 'Radio Overig',
+    * 99 'Overig'
   * Vanaf versie 2.2 staat als derde het te gebruiken chanid. Om overlap tussen de id's van de verschillende bronnen te voorkomen bestaat dit uit het bron-id gevolgd door het kanaal-id voor die bron. In principe is dit ook het xmltv-id. Echter vanwege compatibiliteit wordt voor het xmltv-id een bronnummer van 3 of lager weggelaten. Dus 'NPO-1' heeft chanid '0-1', maar nog steeds xmltv-id '1'. Ziggo 'Zender van de maand' heeft een chanid én een xmltv-id van '5-24443943085'. **Vanaf versie 2.2.8** wordt standaard voor alle kanalen het chanid als xmltvid gebruikt. Je kunt eventueel [[legacy_xmltvids|Over_de_configuratie#legacy_xmltvids]] op `True` zetten om dit oude gedrag te handhaven. Dit wordt bij een conversie van een oudere configuratie automatisch voor je gedaan. Je kunt dit globaal of per kanaal instellen. Eventueel kun je ook per kanaal met [[xmltvid_alias|Over_de_configuratie#xmltvid_alias]] je eigen xmltvid instellen. Wanneer door veranderingen op een bron, zoals onlangs bij Humo.be het chanid verandert, dan wordt door [[configure|Over_de_configuratie#configure]] het [[xmltvid_alias|Over_de_configuratie#xmltvid_alias]] op het oude chanid ingesteld.
   * Het ID op TVgids.nl. Om dit kanaal niet van deze bron op te halen, verwijder je het ID. Wanneer dit het eerste ID was, moet je ook de bijbehorende sectie naam met kanaal instellingen aanpassen naar het eerste niet blanco ID in deze lijst.  
 Vanaf versie 2.2 Gebruik je het chanid voor de kanaal instellingen en een bron uitschakelen kan met de optie [[disable_source|Over_de_configuratie#disable_source]]
