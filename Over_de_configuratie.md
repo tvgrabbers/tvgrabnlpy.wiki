@@ -299,7 +299,7 @@ Sla de huidige opties op in het configuratiebestand
  Default: True
  Vanaf versie 2.2.6
 
-Wanneer deze waarde op False gezet wordt, dan worden wijzigingen van de kanaalnamen, de kanaalgroepen en de prime_source door de gebruiker nooit overschreven door waarden in `sourcematching.json`. Helaas kan dit betekenen dat ook sommige andere updates niet goed verwerkt worden. Heb je geen aangepaste waarden, laat dit dan gewoon op True staan. Alle updates vanuit `sourcematching.json` worden dan altijd verwerkt.
+Wanneer deze waarde op False gezet wordt, dan worden wijzigingen van de kanaalnamen, de kanaalgroepen en de prime_source door de gebruiker nooit overschreven door waarden in `sourcematching.json`. Helaas kan dit betekenen dat ook sommige andere updates niet goed verwerkt worden. Heb je geen aangepaste waarden, laat dit dan gewoon op True staan. Alle updates vanuit `sourcematching.json` worden dan altijd verwerkt. Dit geldt alleen voor waarden die tijdens `--configure` gebruikt worden. Veel tabellen worden ook tijdens elke 'grab' gebruikt en hierop heeft deze waarde geen invloed.
 
 ###output_file
  Locatie: Commandline. Algemeen  
