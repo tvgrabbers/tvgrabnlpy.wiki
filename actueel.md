@@ -17,6 +17,15 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###14 januari 2016
+[Versie 2.2.8](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.8) is net uit en hier een [beta 2.2.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.9-p20160114).
+Deze versie heeft een virtuele bron (11), waarin we meerdere zenders binnen een kanaal kunnen samenvoegen. Dit schijnt op Canaal Digitaal en TV Vlaanderen te gebeuren. Bijvoorbeeld:
+```
+NPO Zapp Xtra 6:00 - 20:00
+Humor TV 20:00 - 6:00
+```
+We hebben er op dit moment een paar toegevoegd, maar als je verzoeken hebt, horen wij ze graag. Je herkent ze door hun chanid/xmltvid dat met '11-' begint!
+
 ###5 januari 2016
 Door een verandering in de genre weergave op vpro.nl falen sommige programma's. Mogelijk treed deze fout alleen bij Python 2.7.10 op en niet bij 2.7.9! In het log zie je meldingen zoals:
 ```
