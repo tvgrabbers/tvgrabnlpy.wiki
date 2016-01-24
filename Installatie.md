@@ -18,8 +18,6 @@
   * Maak een backup van je bestaande grabber: `mv /usr/bin/tv_grab_nl /usr/bin/tv_grab_nl.backup`
   * Maak een symlink naar de nieuwe grabber: `ln -s /waar/ik/de/grabber/neerzet/tv_grab_nl_py /usr/bin/tv_grab_nl`
   * Maak de grabber executable: `chmod ugo+x /waar/ik/de/grabber/neerzet/tv_grab_nl_py`
-  * Vanaf versie 2.1.6 bevindt zich een extra bestand in het pakket: teveblad_channels.html.  
-    Dit bevat informatie over de beschikbare kanalen op teveblad.be en moet je in je homedirectory plaatsen. Het wordt dan automatisch naar de .xmltv directory gekopieerd. Met het herstel van de oude teveblad.be pagina's is dit bestand niet langer noodzakelijk.
 
 ##Configuratie
 
