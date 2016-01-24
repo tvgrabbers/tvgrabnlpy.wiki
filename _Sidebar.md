@@ -22,6 +22,7 @@
 [[disable_source|Over_de_configuratie#disable_source]] (NIEUW in 2.2)  
 [[disable_ttvdb|Over_de_configuratie#disable_ttvdb]] (NIEUW in 2.2)  
 [[fast|Over_de_configuratie#fast]]  
+[[global_timeout|Over_de_configuratie#global_timeout]] (NIEUW in 2.2.9)  
 [[group_active_channels|Over_de_configuratie#group_active_channels]] (NIEUW in 2.2.6)  
 [[help|Over_de_configuratie#help]]  
 [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]] (NIEUW in 2.2)  
@@ -36,6 +37,7 @@
 [[mailserver|Over_de_configuratie#mailserver]] (nieuw in 2.2.7)  
 [[match_log_level|Over_de_configuratie#match_log_level]]  
 [[max_overlap|Over_de_configuratie#max_overlap]]  
+[[max_simultaneous_fetches|Over_de_configuratie#max_simultaneous_fetches]] (NIEUW in 2.2.9)  
 [[nocattrans|Over_de_configuratie#cattrans]]  
 [[nologos|Over_de_configuratie#logos]]  
 [[offset|Over_de_configuratie#offset]]  
