@@ -17,8 +17,11 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###24 januari 2016
+De waarschijnlijk definitieve [beta 2.2.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.9-p20160124) staat klaar. Tevens ontdekte ik dat bepaalde verwijzingen in `sourcematching.json` naar deze nieuwe bronnen een crash bij `--configure` bij de oudere versies kan veroorzaken. Deze verwijzingen zijn voor nu verwijderd!
+
 ###14 januari 2016
-[Versie 2.2.8](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.8) is net uit en hier een [beta 2.2.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.9-p20160114).
+[Versie 2.2.8](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.8) is net uit en hier een [beta 2.2.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.9-p20160124).
 Deze versie heeft een virtuele bron (11), waarin we meerdere zenders binnen een kanaal kunnen samenvoegen. Dit schijnt op Canaal Digitaal en TV Vlaanderen te gebeuren. Bijvoorbeeld:
 ```
 NPO Zapp Xtra 6:00 - 20:00
