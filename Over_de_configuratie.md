@@ -423,6 +423,22 @@ Waarschijnlijk kiezen we er vanaf versie 2.2.8 ook voor om aan de uitzonderingsp
 
  Gebruik utc tijd voor de programma tijden in de xml output. Normaal wordt er een tijdsverschil van +0100 of +0200(zomertijd) toegevoeg voor de CET(= Central European Time: Berlijn/Amsterdam) tijdzone.
  
+###max_simultaneous_fetches
+ Locatie: Algemeen  
+ Waarden: Integer  
+ Default: 5
+ Vanaf versie 2.2.9  
+
+ Met het toenemend aantal bronnen kan het gebeuren dat je internet verbinding overbelast raakt. Dit zie je door een toenemend aantal 'failures' zoals 'incomplete read failures'. Deze waarde stelt een maximum aan het aantal gelijktijdige pagina's dat opgehaald mag worden. Dit heeft weinig invloed op de totale loopduur van een run. Dit wordt voornamelijk bepaalt door het hoogste aantal pagina's dat door één bron wordt opgehaald en de verplichte wachttijd tussen elke fetch.
+ 
+###global_timeout
+ Locatie: Algemeen  
+ Waarden: Integer  
+ Default: 10
+ Vanaf versie 2.2.9  
+
+ Dit is het aantal seconden dat maximaal gewacht wordt bij elke fetch. Wanneer het langer dan deze tijd duurt, faalt de fetch. Deze waarde bestond al, maar is nu naar de configuratie gehaald.
+
 ###fast
  Locatie: Commandline. Algemeen, Kanaal  
  Commandline: `--fast ,-f /--slow, -s`  
