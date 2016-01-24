@@ -23,7 +23,7 @@
 
 ##Configuratie
 
-  * Haal de lijst met tv kanalen op: `tv_grab_nl_py --configure of: tv_grab_nl --configure` al naar gelang hoe een en ander gesymlinked is.
+  * Haal de lijst met tv kanalen op: `tv_grab_nl_py --configure of: tv_grab_nl --configure` al naar gelang hoe een en ander gesymlinked is. Doe dit als dezelfde user die ook gebruikt gaat worden bij het ophalen van de programmagegevens! Voor MythTV is dit doorgaans 'mythtv' en voor TVheadend 'tvheadend'. Wanneer je als root bent ingelogd, kun je eenvoudig van gebruiker veranderen met het `su` commando: `su mythtv` of `su tvheadend`.
   * De lijst wordt standaard neergezet in: `${HOME}/.xmltv/tv_grab_nl_py.conf`, als die directory niet bestaat dan wordt deze automatisch aangemaakt. Alternatief is de `--config-file` optie.
   * OMDAT EEN COMPLETE FETCH MEER DAN EEN DAG DUURT, STAAN VANAF VERSIE 2.1 BIJ EEN VERSE CONFIGURATIE ALLE KANALEN DISABLED! Je moet dus alvorens iets binnen te kunnen halen, bij de gewenste kanalen '# ' ervoor weghalen!
   * <voor versie 2 en later> Wanneer je altijd andere dan de standaard opties wilt gebruiken, kun je dat in het configuratie bestand aanpassen.  `tv_grab_nl_py --save-options` plaatst deze daar. Door tegelijkertijd andere opties mee te geven, pas je deze in het configuratie bestand aan. Je kunt dit altijd opnieuw doen of het configuratie bestand met de hand bewerken. Hiernaast zie je een lijst van alle beschikbare opties.
