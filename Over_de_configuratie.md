@@ -429,7 +429,7 @@ Waarschijnlijk kiezen we er vanaf versie 2.2.8 ook voor om aan de uitzonderingsp
  Default: 5
  Vanaf versie 2.2.9  
 
- Met het toenemend aantal bronnen kan het gebeuren dat je internet verbinding overbelast raakt. Dit zie je door een toenemend aantal 'failures' zoals 'incomplete read failures'. Deze waarde stelt een maximum aan het aantal gelijktijdige pagina's dat opgehaald mag worden. Dit heeft weinig invloed op de totale loopduur van een run. Dit wordt voornamelijk bepaalt door het hoogste aantal pagina's dat door één bron wordt opgehaald en de verplichte wachttijd tussen elke fetch.
+ Met het toenemend aantal bronnen kan het gebeuren dat je internet verbinding overbelast raakt. Dit zie je door een toenemend aantal 'failures' zoals 'incomplete read failures'. Deze waarde stelt een maximum aan het aantal gelijktijdige pagina's dat opgehaald mag worden. Dit heeft weinig invloed op de totale loopduur van een run. Dit wordt voornamelijk bepaalt door het hoogste aantal pagina's dat door één bron wordt opgehaald en de verplichte wachttijd tussen elke fetch. Tenzij je veel failures ziet kun je deze waarde het beste ongewijzigd laten. Wanneer je een oudere internet verbinding met een beperkte bandbreedte hebt, kun je deze naar 3 of 2 zetten.
  
 ###global_timeout
  Locatie: Algemeen  
@@ -437,7 +437,7 @@ Waarschijnlijk kiezen we er vanaf versie 2.2.8 ook voor om aan de uitzonderingsp
  Default: 10
  Vanaf versie 2.2.9  
 
- Dit is het aantal seconden dat maximaal gewacht wordt bij elke fetch. Wanneer het langer dan deze tijd duurt, faalt de fetch. Deze waarde bestond al, maar is nu naar de configuratie gehaald.
+ Dit is het aantal seconden dat maximaal gewacht wordt bij elke fetch. Wanneer het langer dan deze tijd duurt, faalt hij. Deze waarde bestond al, maar is nu naar de configuratie gehaald. Normaal gesproken is er geen reden deze waarde te veranderen, maar mogelijk kan het verhogen er van het aantal fouten doen afnemen.
 
 ###fast
  Locatie: Commandline. Algemeen, Kanaal  
