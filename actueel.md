@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###29 januari 2016
+[versie 2.2.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.9) staat klaar. Voorlopig kun je alleen noodzakelijke onderhoudsupdates verwachten. De komende maanden werk ik aan Versie 3!
+
 ###24 januari 2016
 De waarschijnlijk definitieve [beta 2.2.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.9-p20160124) staat klaar. Tevens ontdekte ik dat bepaalde verwijzingen in `sourcematching.json` naar deze nieuwe bronnen een crash bij `--configure` bij de oudere versies kan veroorzaken. Deze verwijzingen zijn voor nu verwijderd!  
 Het is praktisch wanneer jullie dit soort problemen [HIER](https://github.com/tvgrabbers/tvgrabnlpy/issues) melden, zodat wij ze kunnen oplossen! Ipv op andere sites te klagen over een 'buggy script'! :-( Het staat iedereen vrij een beter product te schrijven!  
