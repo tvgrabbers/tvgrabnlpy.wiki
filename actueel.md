@@ -17,6 +17,11 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+###11 februari 2016
+Het werk aan versie 3 vordert gestaag. Het is grappig, sinds ik onderstaande bericht schreef, zijn het aantal views hier drastisch gedaald tot minder dan een derde. Ik interpreteer dit als een waardering voor de up-to-date info hier! :-)  
+In versie 3 gaan er een aantal zaken met name onder de motorkap veranderen. Zo ben ik voor het ophalen van de pagina's naar de [requests module](http://requests.readthedocs.org/en/master/) en voor de tijdzone ondersteuning noor de [pytz module](https://pypi.python.org/pypi/pytz/) overgestapt. Door de eerste is het ophalen van de pagina's stabieler geworden en door de tweede kun je de output aan een andere tijdzone aanpassen. Het is zeer waarschijnlijk dat deze al op je systeem aanwezig zijn. Op dit moment ben ik bezig de bron definitie volledig data gestuurd te maken. Dit betekent, dat nieuwe bronnen eenvoudig te maken zijn, maar ook dat kleine updates vanwege veranderingen op een bronpagina ongemerkt langs zullen komen. Het script haalt gewoon de nieuwe data beschrijving hier van github op. Het grootste gedeelte van het script wordt hiermee naar een API verplaatst, die je installeert en het oude script wordt nu een heel simpel frontend, dat de nodige databestanden ophaalt om de API te configureren. Ook alle teksten zijn uit de code gehaald. Op dit moment alleen nog Engels, maar voor de release komt daar ook Nederlands bij en wie weet nog meer talen.  
+Al met al wordt het, wanneer deze nieuwe versie klaar is, vrij eenvoudig een grabber voor een ander gebied te maken: Je moet één of meerdere bronnen definiëren (wat niet meer dan een dag per stuk kost) en een aangepast frontend (wat nog geen uur kost). Wanneer je ook een andere taal wilt toevoegen, komt daar nog wat saai vertaal werk bij.  Wanneer alles zo vordert als tot nu toe, verwacht it een eerste release rond eind maart!
+
 ###29 januari 2016
 [versie 2.2.9](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.9) staat klaar. Voorlopig kun je alleen noodzakelijke onderhoudsupdates verwachten. De komende maanden werk ik aan Versie 3!
 
