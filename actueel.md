@@ -18,7 +18,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ##21 februari 2016
-Door enkele kleine veranderingen op de vpro.nl site, faalt deze nu structureel met een ElementTree error. Een [fix](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.10-p20160221) kun je [hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.10-p20160221) vinden. Voor het geval er nog andere veranderingen opduiken staat deze nog in beta, maar hij is absoluut stabiel.
+Door enkele kleine veranderingen op de vpro.nl site, faalt deze nu structureel met een ElementTree error. Een [fix](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.10-p20160221) kun je [hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.10-p20160221) vinden. Voor het geval er nog andere veranderingen opduiken staat deze nog in beta, maar hij is absoluut stabiel. Hier de [stabiele versie 2.2.10](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.10)
 
 ###11 februari 2016
 Het werk aan versie 3 vordert gestaag. Het is grappig, sinds ik onderstaande bericht schreef, zijn het aantal views hier drastisch gedaald tot minder dan een derde. Ik interpreteer dit als een waardering voor de up-to-date info hier! :-)  
