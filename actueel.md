@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+##4 Maart 2016
+Door een recente kleine verandering op oorboekje.nl faalt deze bron structureel. Dit is in [2.2.11 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.11-p20160304) gefixed.
+
 ##21 februari 2016
 Door enkele kleine veranderingen op de vpro.nl site, faalt deze nu structureel met een ElementTree error. Een [fix](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.10-p20160221) kun je [hier](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.10-p20160221) vinden. Voor het geval er nog andere veranderingen opduiken staat deze nog in beta, maar hij is absoluut stabiel. Hier de [stabiele versie 2.2.10](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.10)
 
