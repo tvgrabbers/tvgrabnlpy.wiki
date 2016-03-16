@@ -18,7 +18,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ##16 maart 2016
-Een eerste werkende [3.0.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-3.0.0-p20160316) is te downloaden. Er moet nog veel gedaan worden, maar voor wie nieuwsgierig is... Terugkoppeling is zeer welkom! Een installatie script ontbreekt o.a. nog. Je moet daarom de relatieve directory structuur in de download handhaven. Slow modus is in deze versie uitgeschakeld. Evenals het doenloaden van de databestanden. Deze versie creëert z'n eigen configuratie bestand `tv_grab_nl_py3.conf`, dus een bestaande versie 2.2 configuratie wordt genegeerd. 
+Een eerste werkende [3.0.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-3.0.0-p20160316) is te downloaden. Er moet nog veel gedaan worden, maar voor wie nieuwsgierig is... Terugkoppeling is zeer welkom! Een installatie script ontbreekt o.a. nog. Je moet daarom de relatieve directory structuur in de download handhaven. Slow modus is in deze versie uitgeschakeld. Evenals het downloaden van de databestanden. Deze versie creëert z'n eigen configuratie bestand `tv_grab_nl_py3.conf`, dus een bestaande versie 2.2 configuratie wordt genegeerd. 
 
 ##11 maart 2016
 [2.2.11](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.11) nu stabiel met ook een fix voor iets veranderd format voor de genres op vpro.nl
