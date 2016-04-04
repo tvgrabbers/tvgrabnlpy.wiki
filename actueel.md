@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+##4 april 2016
+Door kleine veranderingen op oorboekje.nl en vpro.nl werkten deze niet meer. Tevens een kleine fix voor de nocattrans modus. [Versie 2.2.12 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.12-p20160404)
+
 ##16 maart 2016
 Een eerste werkende [3.0.0 alfa](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-3.0.0-p20160316) is te downloaden. Er moet nog veel gedaan worden, maar voor wie nieuwsgierig is... Terugkoppeling is zeer welkom! Een installatie script ontbreekt o.a. nog. Je moet daarom de relatieve directory structuur in de download handhaven. Slow modus is in deze versie uitgeschakeld. Evenals het downloaden van de databestanden. Deze versie creëert z'n eigen configuratie bestand `tv_grab_nl_py3.conf`, dus een bestaande versie 2.2 configuratie wordt genegeerd. 
 
