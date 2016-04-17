@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+##18 april 2016
+Opnieuw veranderingen op oorboekje.nl. Deze keer heb ik andere IDs moeten gebruiken. De XMLTVID's blijven hetzelfde, maar je moet wel na de update een keer met `--configure` draaien om deze IDs te updaten. [beta 2.2.13](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.13-p20160418)
+
 ##10 april 2016
 Door kleine veranderingen op oorboekje.nl en vpro.nl werkten deze niet meer. Tevens een kleine fix voor de nocattrans modus en een paar updated log messages. [Versie 2.2.12](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.12)
 
