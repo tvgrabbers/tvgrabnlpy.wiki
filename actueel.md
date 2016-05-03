@@ -20,7 +20,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 ##30 april 2016
 Lang leve de koninginmoeder.  
 Sinds 28 april blokt horizon.tv totaal. Er zijn ideeën om het op te lossen. Te gelijke tijd zijn er een aantal meer structurelere issues onder onze aandacht gebracht. Binnen zeer korte tijd kunnen jullie een beta verwachten voor de horizon problemen. Mogelijk dat wij deze beta iets langer beta houden tot de andere issues getackeld zijn. Dit betekent niet dat deze beta niet stabiel is. Het verleden heeft bij horizon.tv ook geleerd dat deze issues tijdelijk kunnen zijn.  
-Hier is een [2.2.14 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.14-p20160430) met een aangepaste url. Vergeet niet een eventuele `disable-source = 5` weer te verwijderen.
+Hier is een [2.2.14 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.14-p20160430) met een aangepaste url. Vergeet niet een eventuele `disable-source = 5` weer te verwijderen.  
 Helaas is Horizon weer veranderd. Vanavond update ik de beta.
 
 ##18 april 2016
