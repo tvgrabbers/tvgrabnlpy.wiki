@@ -20,7 +20,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 ##30 april 2016
 Lang leve de koninginmoeder.  
 Sinds 28 april blokt horizon.tv totaal. Er zijn ideeën om het op te lossen. Te gelijke tijd zijn er een aantal meer structurelere issues onder onze aandacht gebracht. Binnen zeer korte tijd kunnen jullie een beta verwachten voor de horizon problemen. Mogelijk dat wij deze beta iets langer beta houden tot de andere issues getackeld zijn. Dit betekent niet dat deze beta niet stabiel is. Het verleden heeft bij horizon.tv ook geleerd dat deze issues tijdelijk kunnen zijn.  
-Helaas is Horizon weer veranderd. Zie de bijgewerkte [2.2.14 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.14-p20160503). Deze basis url is nu naar sourcematching.json verplaatst. Nieuwe wijzigingen bij horizon.tv (of bij andere sources) kunnen nu transparant geupdate worden.
+Helaas is Horizon weer veranderd. Zie de bijgewerkte [2.2.14 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.14-p20160503). Deze basis url is nu naar sourcematching.json verplaatst. Nieuwe wijzigingen van deze soort bij horizon.tv (of bij andere sources) kunnen nu transparant geupdate worden.
 
 ##18 april 2016
 Opnieuw veranderingen op oorboekje.nl. Deze keer heb ik andere IDs moeten gebruiken. De XMLTVID's blijven hetzelfde, maar je moet wel na de update een keer met `--configure` draaien om deze IDs te updaten. [beta 2.2.13](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.13-p20160418)
