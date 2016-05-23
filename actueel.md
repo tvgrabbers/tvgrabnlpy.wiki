@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+##23 mei 2016
+Afgelopen weekend heb ik de [DataTree module](https://github.com/tvgrabbers/DataTree), die ik de afgelopen maanden heb ontwikkeld en het hart is van de nieuwe versie 3 API, een apart repository gegeven, gedocumenteerd, er een setup.py aan toegevoegd en in de Python library uitgebracht. Helaas was mijn naam al in gebruik en het heeft nu de naam DataTreeGrab gekregen. Kijk gerust eens, zeker als je ideeën hebt voor nieuwe bronnen.
+
 ##30 april 2016
 Lang leve de koninginmoeder.  
 Sinds 28 april blokt horizon.tv totaal. Er zijn ideeën om het op te lossen. Te gelijke tijd zijn er een aantal meer structurelere issues onder onze aandacht gebracht. Binnen zeer korte tijd kunnen jullie een beta verwachten voor de horizon problemen. Mogelijk dat wij deze beta iets langer beta houden tot de andere issues getackeld zijn. Dit betekent niet dat deze beta niet stabiel is. Het verleden heeft bij horizon.tv ook geleerd dat deze issues tijdelijk kunnen zijn.  
