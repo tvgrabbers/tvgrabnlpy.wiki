@@ -17,6 +17,16 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+## 5 juli 2016
+Vanavond of morgen komt de finale alfa release van tv_grab_py_API uit.  
+ttvdb werkt en alles lijkt stabiel. Nog een weekje aan de details werken, zoals de log messages en dan gaat het beta. Inmiddels zit de [DataTree module](https://github.com/tvgrabbers/DataTree) aan versie 1.1.1 en gaat deze ook vanavond of morgen naar 1.1.2. Voor zij die zich ongerust maken, 2.2.* blijft nog zeker tot het einde van het jaar ondersteund. Maar met de nieuwe API verbeteren meerdere dingen en dat nog afgezien van dat het onderhoud gemakkelijker wordt.
+ * Het is aanzienlijk sneller geworden. Alleen vandaag en nog onbekende dagen worden van het net opgehaald. De rest komt uit de database.
+ * Het merge proces is slimmer geworden, al zal ik daar de komende maanden nog verder aan moeten bijslijpen.
+ * Caching gebeurt nu vóór het merge process, maar na de verwerking per bron. De afweging van de bronnen in het merge proces gebeurt dus elke keer weer volwaardig opnieuw. TheTVdb is daarin een volwaardige participant. Hopelijk verdwijnt daarmee het ongrijpbare fenomeen dat seizoen/episode info op het laatste moment verdwijnt.
+ * Alle ondersteunende data is naar aparte data bestanden op internet verhuisd. Bijna alle veranderingen bij de bronnen kunnen nu transparant opgevangen worden. Zoals nu bijvoorbeeld al de maandelijkse verandering van de url bij horizon. De grote uitzondering zijn veranderingen in hun lokale ID's voor de zenders. Maar ook daar wordt over nagedacht.
+
+En dan vergeet ik nog heel veel, zoals het stabielere fetch proces via de Requests module of de betere tijdzone ondersteuning...
+
 ##23 mei 2016
 Afgelopen weekend heb ik de [DataTree module](https://github.com/tvgrabbers/DataTree), die ik de afgelopen maanden heb ontwikkeld en het hart is van de nieuwe versie 3 API, een apart repository gegeven, gedocumenteerd, er een setup.py aan toegevoegd en in de Python library uitgebracht. Helaas was mijn naam al in gebruik en het heeft nu de naam DataTreeGrab gekregen. Kijk gerust eens, zeker als je ideeën hebt voor nieuwe bronnen.
 
