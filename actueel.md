@@ -25,7 +25,8 @@ ttvdb werkt en alles lijkt stabiel. Nog een weekje aan de details werken, zoals 
  * Caching gebeurt nu vóór het merge process, maar na de verwerking per bron. De afweging van de bronnen in het merge proces gebeurt dus elke keer weer volwaardig opnieuw. TheTVdb is daarin een volwaardige participant. Hopelijk verdwijnt daarmee het ongrijpbare fenomeen dat seizoen/episode info op het laatste moment verdwijnt.
  * Alle ondersteunende data is naar aparte data bestanden op internet verhuisd. Bijna alle veranderingen bij de bronnen kunnen nu transparant opgevangen worden. Zoals nu bijvoorbeeld al de maandelijkse verandering van de url bij horizon. De grote uitzondering zijn veranderingen in hun lokale ID's voor de zenders. Maar ook daar wordt over nagedacht.
 
-En dan vergeet ik nog heel veel, zoals het stabielere fetch proces via de Requests module of de betere tijdzone ondersteuning...
+En dan vergeet ik nog heel veel, zoals het stabielere fetch proces via de Requests module of de betere tijdzone ondersteuning...  
+Zie [3.0.0 alfa 4](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/alfa-3.0.0-p20160707)
 
 ##23 mei 2016
 Afgelopen weekend heb ik de [DataTree module](https://github.com/tvgrabbers/DataTree), die ik de afgelopen maanden heb ontwikkeld en het hart is van de nieuwe versie 3 API, een apart repository gegeven, gedocumenteerd, er een setup.py aan toegevoegd en in de Python library uitgebracht. Helaas was mijn naam al in gebruik en het heeft nu de naam DataTreeGrab gekregen. Kijk gerust eens, zeker als je ideeën hebt voor nieuwe bronnen.
