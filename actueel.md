@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+## 23 juli 2016
+Al weer een week zijn er problemen bij tvgids.tv. Tot nadere orde hebben we daarom deze bron uitgeschakeld. Wanneer deze weer stabiel is zullen we hem weer activeren.
+
 ## 5 juli 2016
 Vanavond of morgen komt de finale alfa release van tv_grab_py_API uit.  
 ttvdb werkt en alles lijkt stabiel. Nog een weekje aan de details werken, zoals de log messages en dan gaat het beta. Inmiddels zit de [DataTree module](https://github.com/tvgrabbers/DataTree) aan versie 1.1.1 en gaat deze ook vanavond of morgen naar 1.1.2. Voor zij die zich ongerust maken, 2.2.* blijft nog zeker tot het einde van het jaar ondersteund. Maar met de nieuwe API verbeteren meerdere dingen en dat nog afgezien van dat het onderhoud gemakkelijker wordt.
