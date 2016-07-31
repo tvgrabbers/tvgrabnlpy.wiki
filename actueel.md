@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+## 31 juli 2016
+De nieuwe versie [v2.2.15](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.15) is stabiel en tvgids.tv lijkt zijn problemen opgelost te hebben!
+
 ## 25 juli 2016
 Een nieuwe versie [v2.2.15 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.15-p20160725) met een fix voor een iets veranderd format op oorboekje.nl.  
 Ook bleek het centraal uitschakelen van de tvgids.tv bron een paar onverwachte problemen te veroorzaken. Dat is ook in deze versie verholpen, maar voor nu hebben we tvgids.tv weer ingeschakeld. We adviseren voor nu om:
