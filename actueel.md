@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+## 8 augustus 2016
+Het viel me op dat veel tvgids.tv detail pagina's faalden. Het lijkt er op dat ze een vrij domme zoek en vervang functie hebben om links in de beschrijving toe te voegen. Dit gaat fout bij paardensport en tafeltennis. paarden, sport, tafel en tennis worden apart herkent en er wordt een bizarre knoop van links in links gecreëerd. Aangezien Rio al weer snel voorbij is heb ik een snelle ad-hoc zoek en vervang gemaakt en deze direct stabiel gezet. Ondertussen ga ik nadenken hoe dit in de toekomst generiek te herkennen. Zie [versie 2.2.16](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.16)
+
 ## 31 juli 2016
 De nieuwe versie [v2.2.15](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.15) is stabiel en tvgids.tv lijkt zijn problemen opgelost te hebben!
 
