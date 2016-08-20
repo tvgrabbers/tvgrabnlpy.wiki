@@ -17,6 +17,9 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+## 20 augustus 2016
+Vpro.nl is verder met z'n format bezig geweest, waardoor ze opnieuw faalden. In [versie 2.2.17 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.17-p20160820) is dit verwerkt.
+
 ## 10 augustus 2016
 Vpro.nl heeft een attribuut iets verandert waardoor het filter op illegale karakters (", <, >) in titels niet meer werkte. Dit is in [2.2.17 beta](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.17-p20160810) aangepast.
 
