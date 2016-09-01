@@ -18,7 +18,12 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ## 29 augustus 2016
-Het lijkt er op dat nieuwsblad.be de wijzigingen weer teruggedraaid heeft.
+Het lijkt er op dat nieuwsblad.be de wijzigingen weer teruggedraaid heeft.  
+Toch niet. Voeg voor nu : 
+ ```
+disable_source = 8
+```
+toe aan de [configuration] sectie van je configuratie.
 
 ## 28 augustus 2016
 Op het laatste moment had ik nog een kleine url aanpassing voor nieuwsblad.be aan 2.2.17 toegevoegd ("vandaag" in plaats van bijvoorbeeld "zondag") en dat werkte. Ik had echter niet gekeken of er andere dingen veranderd waren, die door het falen van de url verborgen waren, alleen of de url werkte. Nu blijkt er ook iets aan het tijd format verandert te zijn, waardoor nieuwsblad.be nog steeds, maar nu iets luidruchtiger faalt. Voor het moment is de bron uitgeschakeld en een complete fix voor de bron volgt snel.
