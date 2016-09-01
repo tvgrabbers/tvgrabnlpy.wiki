@@ -18,7 +18,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
 ## 1 september 2016
-Irritant het ene moment werkt nieuwsblad.be goed en da weer niet. In de volgende, die met een week of zo komt zit een als het goed is definitieve fix.  
+Irritant het ene moment werkt nieuwsblad.be goed en dan weer niet. In de volgende release, die met een week of zo komt zit een als het goed is definitieve fix.  
 Ook vpro.nl blijft experimenteren met nieuwe format code. Ik heb een regex aan sourcematching toegevoegd, die werkt, alleen de aanroep staat iets verkeerd in de code. Wanneer je vpro.nl direct weer werkend wil hebben en niet wilt wachten op de volgende releas, kijk dan bij [issue 69](https://github.com/tvgrabbers/tvgrabnlpy/issues/69) welke kleine aanpassingen nodig zijn.
 
 ## 29 augustus 2016
