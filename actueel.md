@@ -20,6 +20,7 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 ## 1 september 2016
 Irritant het ene moment werkt nieuwsblad.be goed en dan weer niet. In de volgende release, die met een week of zo komt zit een als het goed is definitieve fix.  
 Ook vpro.nl blijft experimenteren met nieuwe format code. Ik heb een regex aan sourcematching toegevoegd, die werkt, alleen de aanroep staat iets verkeerd in de code. Wanneer je vpro.nl direct weer werkend wil hebben en niet wilt wachten op de volgende releas, kijk dan bij [issue 69](https://github.com/tvgrabbers/tvgrabnlpy/issues/69) welke kleine aanpassingen nodig zijn.  
+
 Ik heb toch maar even waar ik aan bezig was even uit de code gehaald en een [beta 2.2.18](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/beta-2.2.18-p20160901) met een paar kleine fixes gemaakt.
 * Een definitieve fix voor het probleem met het centraal deactiveren van een bron
 * Een fix voor nieuwsblad.be. Naast de weekdag-namen worden nu ook datums in allerlei formaten herkent
