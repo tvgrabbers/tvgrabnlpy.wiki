@@ -17,6 +17,20 @@ Als je op de hoogte gehouden wilt worden van belangrijke zaken: abonneer je dan 
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable versie](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
+## 15 oktober 2016
+[Versie 2.2.20](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.20) is uit. Vlak nadat twee weken geleden 2.2.29 uitkwam (met met name verbeterde gecombineerde zenders zoals Veronica), kwamen er weer storende veranderingen bij vpro.nl naar boven. Hopelijk kunnen we deze voortaan zonder een nieuwe versie verhelpen. In elk geval is vpro.nl op dit moment met de zendernamen aan het spelen, dus als Duitse zenders of Veronica gebruikt is een nieuwe configure aan te raden.  
+De nieuwe verbeterde gecombineerde zenders herken je door een chanid (xmltvid) dat met "11-" begint. Wanneer je geen zin hebt om in MythTV, TVheadend of wat je ook gebruikt je xmltvid aan te passen, dan kun je in je configuratie ook een [[xmltvid_alias|Over_de_configuratie#xmltvid_alias]] instellen. Bijvoorbeeld voor Veronica door onderaan toe te voegen:
+```
+[Channel 11-veronicadxd]
+xmltvid_alias = veronica
+```
+Of als je [[legacy_xmltvids|Over_de_configuratie#legacy_xmltvids]] niet gebruikt:
+```
+[Channel 11-veronicadxd]
+xmltvid_alias = 1-veronica
+```
+Vergeet niet ook `11-veronicadxd` in plaats van `1-veronica` te activeren!
+
 ## 9 september 2016
 [versie 2.2.18](https://github.com/tvgrabbers/tvgrabnlpy/releases/tag/stable-2.2.18) is uit.
 
