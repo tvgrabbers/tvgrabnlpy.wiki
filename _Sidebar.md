@@ -27,6 +27,7 @@
 [[group_active_channels|Over_de_configuratie#group_active_channels]] (NIEUW in 2.2.6)  
 [[help|Over_de_configuratie#help]]  
 [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]] (NIEUW in 2.2)  
+...deprecated in versie 3.0 gebruik ratingstyle  
 [[language|Over_de_configuratie#language]] (NIEUW in 3.0)  
 [[legacy_xmltvids|Over_de_configuratie#legacy_xmltvids]] (NIEUW in 2.2.8)
 [[log_level|Over_de_configuratie#log_level]]  
