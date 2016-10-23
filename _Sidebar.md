@@ -4,6 +4,7 @@
 [[add-ttvdb-title|Over_de_configuratie#add-ttvdb-title]] (NIEUW in 2.2)  
 [[always_use_json|Over_de_configuratie#always_use_json]] (NIEUW in 2.2.6)  
 [[append_tvgidstv|Over_de_configuratie#append_tvgidstv]]  
+...deprecated in 3.0  
 [[cache|Over_de_configuratie#cache]]  
 [[cache_save_interval|Over_de_configuratie#cache_save_interval]]  
 ...deprecated sinds 2.2  
@@ -26,6 +27,7 @@
 [[group_active_channels|Over_de_configuratie#group_active_channels]] (NIEUW in 2.2.6)  
 [[help|Over_de_configuratie#help]]  
 [[kijkwijzerstijl|Over_de_configuratie#kijkwijzerstijl]] (NIEUW in 2.2)  
+[[language|Over_de_configuratie#language]] (NIEUW in 3.0)  
 [[legacy_xmltvids|Over_de_configuratie#legacy_xmltvids]] (NIEUW in 2.2.8)
 [[log_level|Over_de_configuratie#log_level]]  
 [[logos|Over_de_configuratie#logos]]  
@@ -42,12 +44,14 @@
 [[nologos|Over_de_configuratie#logos]]  
 [[offset|Over_de_configuratie#offset]]  
 [[output_file|Over_de_configuratie#output_file]]  
+[[output_tz|Over_de_configuratie#output_tz]] (NIEUW in 3.0)  
 [[output-windows-codeset|Over_de_configuratie#output-windows-codeset]] (NIEUW in 2.2.2)  
 [[overlap_strategy|Over_de_configuratie#overlap_strategy]]  
 [[prefered_description|Over_de_configuratie#prefered_description]] (NIEUW in 2.1.5)  
 [[preferredmethod|Over_de_configuratie#preferredmethod]]  
 [[prime_source|Over_de_configuratie#prime_source]]  
 [[quiet|Over_de_configuratie#quiet]]  
+[[ratingstyle|Over_de_configuratie#kijkwijzerstijl]] (NIEUW in 3.0)  
 [[rtldays|Over_de_configuratie#rtldays]]  
 ...deprecated sinds 2.2 gebruik gewoon days  
 [[save_options|Over_de_configuratie#save_options]]  
@@ -61,8 +65,11 @@
 [[use_npo|Over_de_configuratie#use_npo]] (NIEUW in 2.1.7)  
 ...deprecated sinds 2.2  
 ...gebruik [[disable_source|Over_de_configuratie#disable_source]] 4  
+[[use-only-cache|Over_de_configuratie#use-only-cache]] (NIEUW in 3.0)  
 [[use_split_episodes|Over_de_configuratie#use_split_episodes]] (NIEUW in 2.2)  
 [[use_utc|Over_de_configuratie#use_utc]]  
+...deprecated sinds 3.0  
+[[utc|Over_de_configuratie#use_utc]]  (NIEUW in 3.0)   
 [[verbose|Over_de_configuratie#quiet]]  
 [[version|Over_de_configuratie#version]]  
 [[xmltvid_alias|Over_de_configuratie#xmltvid_alias]] (NIEUW in 2.2.8)  

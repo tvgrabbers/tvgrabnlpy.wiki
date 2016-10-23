@@ -172,6 +172,14 @@ wordt door MythTV gebruikt en retourneert:
 ```
 allatonce
 ```
+
+###language  
+ Locatie: Commandline  , Algemeen
+ Commandline: `--language, -l <lang>`  
+ Vanaf [versie 3.0.0](https://github.com/tvgrabbers/tvgrabpyAPI)  
+
+De taal om voor alle log en fout meldingen te gebruiken. Op dit moment Engels en Nederlands.
+
 ###show-sources
  Locatie: Commandline  
  Commandline: `--show-sources`  
@@ -333,6 +341,14 @@ Standaard wordt de xmltv output in utf-8 gecodeerd. Speciaal voor msWindows gebr
 Gebruik dit cache bestand. Wanneer je hier ‘None’ geeft, dan wordt de cache uitgeschakeld.  
 Voor de sqlite database, die vanaf versie 2.2 gebruikt wordt, wordt `.db` achter de opgegeven naam geplakt.
   
+###use-only-cache
+ Locatie: Commandline  
+ Commandline: `--use-only-cache, -U`  
+ Values: Boolean  
+ Vanaf [versie 3.0.0](https://github.com/tvgrabbers/tvgrabpyAPI)  
+ 
+ Vanaf [versie 3.0.0](https://github.com/tvgrabbers/tvgrabpyAPI) kun je er voor kiezen om uitsluitend op basis van al bekende data in de database een xmltv output bestand te creëren. Dit werkt heel snel en zal zeker voor TVheadend gebruikers, aangezien daar de programma gegevens niet in een database gebufferd worden, interesant zijn.
+
 ###clean_cache
  Locatie: Commandline  
  Commandline: `--clean_cache`  
@@ -417,12 +433,21 @@ Waarschijnlijk kiezen we er vanaf versie 2.2.8 ook voor om aan de uitzonderingsp
  
 ###use_utc
  Locatie: Commandline. Algemeen  
- Commandline: `-use_utc ,-u`  
+ Commandline: `--use_utc ,-u`  
  Waarden: Boolean  
- Default: True
+ Default: False
 
- Gebruik utc tijd voor de programma tijden in de xml output. Normaal wordt er een tijdsverschil van +0100 of +0200(zomertijd) toegevoeg voor de CET(= Central European Time: Berlijn/Amsterdam) tijdzone.
+ Gebruik utc tijd voor de programma tijden in de xml output. Normaal wordt er een tijdsverschil van +0100 of +0200(zomertijd) toegevoeg voor de CET(= Central European Time: Berlijn/Amsterdam) tijdzone.  
+ Voor versie 3.0 is de commandline optie veranderd in `--utc`of `-u` en terwijl `use_utc` in de configuratie nog wel herkend wordt, wordt een waarde van `output_tz = UTC` aanbevolen.
  
+###output_tz  
+ Locatie: Algemeen  
+ Waarden: Een valide tijzone string  
+ Default:  `Europe/Amsterdam`  
+ Vanaf [versie 3.0.0](https://github.com/tvgrabbers/tvgrabpyAPI)  
+ 
+ De tijdzone om voor de output te gebruiken. Voor de Vlaamse/Nedrlandse grabber is dit `Europe/Amsterdam` of CET
+
 ###max_simultaneous_fetches
  Locatie: Algemeen  
  Waarden: Integer  
@@ -740,7 +765,8 @@ Met deze optie kun je deze of algemeen of per kannaal uitzetten. Dit met name al
  Hiervoor is de nieuwe optie `single`. Deze geeft na de leeftijds aanduiding (AL, 6+, 9+, 12+ of 16+) de van toepassing zijnde letters (GASTHD) voor geweld, angst, seks, grof taalgebruik, druks en/of alcoholmisbruik en discriminatie.  
  `short` is hoe het in 2.1 wordt weergegeven met een korte tekst en het icoon per item. 
  `long` gebruikt een iets meer beschrijvende tekst
-`none` laat de gehele aanduidingen weg.
+`none` laat de gehele aanduidingen weg.  
+In [versie 3.0.0](https://github.com/tvgrabbers/tvgrabpyAPI) is dit veranderd in `ratingstyle` maar de oude waarde wordt ook herkent.
 
 ###use_split_episodes
  Locatie: Algemeen, Kanaal  
