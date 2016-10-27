@@ -4,7 +4,7 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 
 [[Home|Home]]  
 [[English|English]]  
-[De nieuwe tv_grab_py_API (tv_grab_nl_py versie 3)](https://github.com/tvgrabbers/tvgrabpyAPI/wiki)
+[De nieuwe tv_grab_py_API (tv_grab_nl_py versie 3)](https://github.com/tvgrabbers/tvgrabpyAPI/wiki)  
 [[Over de Installatie|Installatie]]  
 [[Over de configuratie|Over_de_configuratie]]  
 [[Een voorbeeld van een flexibel script (nieuw!)|Voorbeeld_flexibel_script]]  
