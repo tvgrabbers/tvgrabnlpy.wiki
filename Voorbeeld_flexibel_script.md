@@ -1,4 +1,4 @@
-#Voorbeeld Flexibel Script
+# Voorbeeld Flexibel Script
 Vanaf de volgende release 2.1.6 zal dit script in de download zitten.  
 Bij Versie 2.2.0 is deze aangepast!
 
@@ -17,7 +17,7 @@ In het script moet je zelf een aantal dingen aanpassen:
  - Vervolgens zes functies, die de eerder beschreven groepen van kanalen bevatten. Wanneer een groep geen kanalen bevat, dan begin je deze met `Chan_Cnt=$Chan_Cnt+0`. Staan er wel kanalen in dan met `Chan_Cnt=$Chan_Cnt+1`. Zo weet het script of een selectie kanalen bevat.
  - Als laatste functie is er `Add_Channel_Config`. Deze bevat de kanaal specifieke instellingen.
 
-###grab_epg.sh
+### grab_epg.sh
 ```
 #!/bin/bash
 

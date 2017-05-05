@@ -10,16 +10,16 @@
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-#Installatie Versie 2
+# Installatie Versie 2
 
-##Algemeen
+## Algemeen
 
   * Download de laatste versie en hernoem deze zo nodig naar: `tv_grab_nl_py`
   * Maak een backup van je bestaande grabber: `mv /usr/bin/tv_grab_nl /usr/bin/tv_grab_nl.backup`
   * Maak een symlink naar de nieuwe grabber: `ln -s /waar/ik/de/grabber/neerzet/tv_grab_nl_py /usr/bin/tv_grab_nl`
   * Maak de grabber executable: `chmod ugo+x /waar/ik/de/grabber/neerzet/tv_grab_nl_py`
 
-##Configuratie
+## Configuratie
 
   * Haal de lijst met tv kanalen op: `tv_grab_nl_py --configure of: tv_grab_nl --configure` al naar gelang hoe een en ander gesymlinked is. Doe dit als dezelfde user die ook gebruikt gaat worden bij het ophalen van de programmagegevens! Voor MythTV is dit doorgaans 'mythtv' en voor TVheadend 'tvheadend'. Wanneer je als root bent ingelogd, kun je eenvoudig van gebruiker veranderen met het `su` commando: `su mythtv` of `su tvheadend`.
   * De lijst wordt standaard neergezet in: `${HOME}/.xmltv/tv_grab_nl_py.conf`, als die directory niet bestaat dan wordt deze automatisch aangemaakt. Alternatief is de `--config-file` optie.
@@ -31,7 +31,7 @@
   * Edit de gedownloade lijst, haal voor de regels met kanalen die je wilt ophalen het '#' weg
   * ALLE KANALEN (176) VOLEDIG VOOR EEN DAG BINNENHALEN KOSTE MIJ CA. 2 UUR EN 20 MINUTEN! Kanalen die je niet belangrijk vindt, maar waarvan je wel de programmering wilt hebben, kun je individueel in FAST mode zetten. Je krijgt dan merendeels geen beschrijvingen en genre info, maar het gaat veel sneller.
 
-##Opties
+## Opties
 
   * Zie `tv_grab_nl_py --help`.
     Je kunt deze opties ook in het configuratie bestand instellen en verschillende configuraties maken. Met `--config-file <mijn_configuratie>` selecteer je welke configuratie je wilt gebruiken. Je kunt dan bijvoorbeeld een keer per nacht voor alle zenders een uitgebreide scan doen en aan het eind van de middag met een aangepaste configuratie in fast mode alleen voor die dag en voor de belangrijkste zenders. Voeg voordat je de configuratie gaat bewerken de beschikbare opties toe met: `tv_grab_nl_py --save-options --config-file <bestand>` (versie 2.0. Vanaf versie 2.1 staan deze er al)
@@ -49,7 +49,7 @@
     * rtldays   Aanvullend wordt er voor de rtl zenders informatie van rtl.nl opgehaald. Dit levert seizoen/episode informatie en betere start tijden op. Dit gebeurt in een keer en kost dus bijna geen tijd. Maximaal 14 dagen inclusief de offset.
     * tevedays  Voor een aantal zenders wordt aanvullende informatie van de belgische zuster-site teveblad.be gehaald. Dit levert o.a. seizoen/episode informatie op. Maximaal 8 dagen inclusief de offset.
 
-##Configuratie-opties
+## Configuratie-opties
 
   * Optioneel kun je cron gebruiken om dagelijks de informatie te verversen:
     * Save het volgende stukje in ~/bin/mythfilldatabasecron

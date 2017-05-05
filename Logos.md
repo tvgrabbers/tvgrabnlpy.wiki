@@ -9,7 +9,7 @@
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-#De ondersteunde logos  
+# De ondersteunde logos  
 In versie 2.1.6 beta van 10 mei zijn extra iconen toegevoegd. Om deze in je configuratie toe te voegen draai de configuratie optie een keer `tv_grab_nl.py --configure`. Als het goed is wordt je configuratie verder behouden. Maak voor alle zekerheid eerst een copy van je oude configuratie.  
 ## Lijst van logo's van <http://graphics.tudelft.nl/~paul/logos> (type 0 in de configuratie)  
 ![](http://graphics.tudelft.nl/~paul/logos/gif/64x64/ned1.gif)

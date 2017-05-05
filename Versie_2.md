@@ -9,11 +9,11 @@
  [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
  [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-#Introductie
+# Introductie
 
 Met trots kondigen wij de nieuwe versie 2 release aan.
 
-#Details
+# Details
 
 Versie 2 is geheel vernieuwd. Zo wordt informatie uit meerdere bronnen gehaald: tvgids.nl, tvgids.tv, rtl.nl en teveblad.be. Zie ook de --[[help|Over_de_configuratie#help]] en --[[long_descr|Over_de_configuratie#long_descr]] opties.
 Dit betekent naast vele ander zaken:

@@ -16,7 +16,7 @@ De WIKI is nu over maar je kunt nog steeds op de [oude Wiki](https://code.google
 [Vragen en opmerkingen](https://groups.google.com/forum/#!forum/tvgrabnlpy)  
 [Latest stable 2.1](https://github.com/tvgrabbers/tvgrabnlpy/releases/latest)  
 
-###Samenvatting
+### Samenvatting
 
 tv_grab_nl_py is een [XMLTV](http://xmltv.org)-compatibele grabber voor Nederlandse en Vlaamse televisie die [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [RTL.nl](http://www.rtl.nl), [NPO.nl](http://www.npo.nl), [Horizon.tv](http://www.horizon.tv), [Humo.be](http://www.humo.be), [VPRO.nl](http://www.vpro.nl), [NieuwsBlad.be](http://www.nieuwsblad.be) en [Primo.eu](http://www.primo.eu) als bron gebruikt.
 
@@ -33,7 +33,7 @@ Sinds versie 2:
   * tot 14 dagen programma informatie!
   * deels seizoen/episode informatie
 
-###English Summary
+### English Summary
 
 tv_grab_nl_py is an [XMLTV](http://xmltv.org)-compatible grabber for Dutch and Flemish television that uses [TVGids.nl](http://www.tvgids.nl), [TVGids.tv](http://www.tvgids.tv), [RTL.nl](http://www.rtl.nl), [NPO.nl](http://www.npo.nl), [horizon.tv](http://www.horizon.tv), [Humo.be](http://www.humo.be), [VPRO.nl](http://www.vpro.nl), [Nieuwsblad.be](http://www.nieuwsblad.be) and [Primo.eu](http://www.primo.eu) as a source.
 
